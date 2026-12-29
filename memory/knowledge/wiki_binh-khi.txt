@@ -1,0 +1,1400 @@
+Binh khí và chiêu thức — Bách khoa Bát Hoang Lục
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Nhập môn
+
+ 
+Nhiệm vụ
+
+ 
+Bản đồ
+
+ 
+Thí Kiếm Đài
+
+ 
+Xếp hạng
+
+ 
+
+ 
+
+ 
+Đăng nhập
+
+ 
+Đạo hữu 
+
+ 
+Đăng xuất
+
+ 
+Chơi ngay
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Cập nhật
+
+ 
+Hướng dẫn
+
+ 
+Bách khoa
+
+ 
+Xếp hạng
+
+ 
+Thí Kiếm Đài
+
+ 
+Tải app
+
+ 
+
+
+
+
+ 
+
+ 
+Trang chủ
+ › 
+Bách khoa
+ › Binh khí và chiêu thức
+
+ 
+Binh khí và chiêu thức
+
+ 
+Không chọn phái lúc tạo nhân vật: binh khí trên tay quyết định hệ, chỉ số gốc và bộ chiêu. Năm dòng ứng với ngũ hành; dòng thứ sáu, 
+Quạt
+, hệ Phong; dòng thứ bảy, 
+Bút
+, hệ Mặc. Cả bảy dòng ai cũng cầm được ngay từ Luyện Khí. Mỗi dòng luyện thuần thục riêng.
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Mười dòng binh khí
+
+ 
+Mỗi dòng có chỉ số gốc riêng (nhân với hệ số cảnh giới), một hệ và một 
+trạng thái
+ mà chiêu của nó gây ra. Binh khí tân thủ của bảy dòng (cả Quạt và Bút) nhận miễn phí một món ở Chấp sự Lý Mộc lúc nhập môn; các món khác mua ở Thợ rèn Thiết Ngưu giá 
+20
+ linh thạch. Quạt (hệ Phong) và Bút (hệ Mặc) cũng bán ở Thợ rèn và rơi ở mọi bậc như năm dòng kia: xem 
+cách lấy quạt
+, 
+cách lấy bút
+.
+
+ 
+
+ 
+Chỉ số gốc theo cảnh giới
+
+ 
+
+ 
+Mạng trễ có làm đánh thường chậm không?
+
+ 
+Từ bản 24/12, mạng trễ tới khoảng 
+100 mili giây
+ thì mọi binh khí vẫn đánh gần như đúng nhịp. Trước đó đòn sau phải chờ máy chủ báo xong đòn trước, nên đòn nào cũng mất thêm một vòng mạng, binh khí đánh càng nhanh càng thiệt.
+
+ 
+
+ 
+Đòn thường mỗi giây, mạng trễ 100 mili giây
+Trước 24/12
+Từ 24/12
+
+ 
+
+ 
+Kiếm
+1,65
+1,97
+
+ 
+Đao
+1,00
+1,11
+
+ 
+Trượng
+1,43
+1,67
+
+ 
+Quyền
+1,27
+1,43
+
+ 
+Cung
+2,22
+2,86
+
+ 
+Quạt
+2,44
+3,13
+
+ 
+Bút
+1,43
+1,67
+
+ 
+Thương
+0,93
+1,03
+
+ 
+Liêm
+1,31
+1,51
+
+ 
+Hồn Phiên
+1,51
+1,78
+
+ 
+Châm
+1,97
+2,38
+
+ 
+
+ 
+Đo khi giữ phím đánh, đồ không có tốc đánh. Cột sau cũng là nhịp chuẩn của từng dòng.
+
+ 
+
+ 
+
+ 
+Bù thế nào:
+ đòn tới máy chủ muộn không quá 0,2 giây thì đòn kế tính từ lúc đòn đó đáng ra phải ra. Muộn hơn thì tính lại từ đầu, nên nghỉ tay không để dành đòn được.
+
+ 
+Không ai đánh nhanh hơn nhịp chuẩn
+, bấm dồn cũng vậy.
+
+ 
+Mạng trễ trên 100 mili giây:
+ ở 150, binh khí đánh nhanh có nhiều tốc đánh (Cung, Quạt) còn khoảng 80% nhịp chuẩn. Ở 200, mọi binh khí đều hụt, còn khoảng 60 đến 95%.
+
+ 
+Áp dụng cả khi đánh quái lẫn đánh người. Sát thương mỗi đòn và hồi chiêu của các chiêu không đổi.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Đổi binh khí
+
+ 
+
+ 
+Mặc binh khí dòng khác vào ô Vũ khí (Hành trang 
+B
+) là đổi luôn chỉ số gốc, hệ, đòn thường và danh sách chiêu sang dòng đó.
+
+ 
+Mỗi dòng có 
+thuần thục
+ và 
+cấp chiêu
+ riêng: đổi qua dòng mới là bắt đầu từ tầng 1 của dòng đó, dòng cũ vẫn giữ nguyên.
+
+ 
+Chiêu 
+công pháp
+ không theo binh khí: đổi binh khí vẫn dùng được.
+
+ 
+Buff theo binh khí
+: đổi sang dòng khác thì buff do chiêu của dòng cũ bật (Pháp Tướng, Lục Kiếm Hộ Thân, Bách Xuyên Quy Trượng…) tắt ngay, cầm lại binh khí cũ cũng không có lại; phải bật lại. Buff của công pháp, buff đồng đội chia cho và đổi sang binh khí cùng dòng thì vẫn giữ.
+
+ 
+Tay không là "người phàm": chỉ có đòn Đấm. Cầm binh khí ngay khi có thể.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Thuần thục
+
+ 
+Hạ yêu thú khi đang cầm binh khí của dòng nào thì tu vi của trận đó cũng cộng vào thuần thục dòng ấy. Thuần thục có 
+36 tầng
+ chia bốn giai đoạn (Nhập môn, Tiểu thành, Đại thành, Viên mãn); mỗi tầng tốn 
+25%
+ tu vi của bậc tương ứng.
+
+ 
+
+ 
+Tầng thuần thục 
+không vượt quá bậc cảnh giới
+ của mình (Kim Đan Sơ là bậc 9 thì tối đa tầng 9). Riêng cả cõi Luyện Khí được tới tầng 4.
+
+ 
+Mọi dòng đều luyện đủ tốc độ, dù đã luyện cao bao nhiêu dòng khác (từ 15/11 bỏ luật dòng thứ tư trở đi chậm ×5).
+
+ 
+Chiêu mới mở theo tầng (cột "Mở ở" trong bảng chiêu). Khiếu 2 và 3 của chiêu cũng cần tầng thuần thục (xem 
+Khiếu
+).
+
+ 
+
+ 
+Điểm thuần thục cần cho từng tầng
+
+ 
+
+
+ 
+
+ 
+Thanh chiêu
+
+ 
+
+ 
+Space
+: đòn thường của dòng binh khí, không tốn linh lực, giữ phím để đánh liên tục. Mỗi đòn trúng hồi 
+3%
+ linh lực: đánh thường để nạp, rồi tung chiêu.
+
+ 
+1
+–
+6
+: sáu ô chiêu. Mở Kỹ năng (
+K
+), kéo chiêu đã mở lên ô. Chiêu công pháp cũng đặt vào đây.
+
+ 
+Z
+ 
+X
+: hai ô nhanh cho phù và mọi vật phẩm dùng được (đan, món ăn, Hồi Phủ Phù, cần câu…), chung cho mọi binh khí (trong 
+Tiên Khư
+ hai ô này dành cho bình sinh lực và linh lực).
+
+ 
+Chiêu đơn nhắm vào yêu thú đang chọn (nhấp chuột vào nó), không chọn thì nhắm con gần nhất trong tầm. Chiêu vùng trúng nhiều con quanh mình hoặc quanh mục tiêu.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Kiếm (hệ Kim)
+
+ 
+Dòng trâu nhất. Chiêu Kim chất 
+Tê
+ lên yêu thú (mỗi tầng nhận thêm 4% sát thương), sét lan từ con này sang con khác. Lối đánh: mở 
+Lôi thể
+ để đòn thường cũng gây Tê, rải Tê bằng 
+Lôi điện pháp
+, 
+Thiên lôi điện trảm
+, rồi xả 
+Bạch Long Lôi Trận
+; tầng cao có Pháp Tướng (Công, Thủ, +5% cả bốn kháng, Kiếm Khí Trảm thêm hai vầng) và các chiêu nổ Tê.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Đao (hệ Hỏa)
+
+ 
+Sát thương bùng nổ. Chiêu Hỏa chất 
+Thiêu
+ (đốt theo thời gian), rồi 
+Bạo viêm
+ kích nổ cả chồng Thiêu để ăn một đòn lớn. 
+Hoành Tảo Thiên Quân
+ quét ba vòng lửa quanh mình, vòng sau rộng hơn vòng trước, rẻ linh lực, hồi 2 giây, đủ 3 tầng Thiêu; 
+Cuồng nộ
+ tăng Công nhưng giảm Thủ, dùng khi chắc thắng.
+
+ 
+Từ 22/12/2026 dòng Đao vẽ lại bằng 
+lửa thuần
+: vầng lửa, dung nham, cột lửa, thiên thạch, núi lửa. Riêng 
+Vạn Long Nhập Trận
+ giữ nguyên như cũ, cả hình lẫn chỉ số: vẫn là mười con hỏa long.
+
+ 
+Đánh thường: liên kích bốn thế
+
+ 
+Đánh thường của Đao là một chuỗi bốn thế nối nhau. Lần đánh sau cách lần trước không quá 
+2,4 giây
+ thì ra thế kế tiếp, nên xen một chiêu vào giữa vẫn giữ được chuỗi; quá 2,4 giây thì về thế 1. Mỗi thế trúng tối đa 
+8 địch
+ (gần nhất trước). Đòn trúng đúng lúc lửa quét tới, địch chạy khỏi vùng trước đó thì không dính.
+
+ 
+
+ 
+Thế
+Vùng
+Sát thương
+Trúng sau
+Đến thế sau
+
+ 
+
+ 
+1. Liệt Hỏa Tảo
+Một vầng lửa quét hình quạt 150° trước mặt, 150 px
+120% Công
+0,24 giây
+0,70 giây
+
+ 
+2. Viêm Luân Hồi
+Hai lưỡi lửa cuốn một vòng quanh thân, 150 px
+120% Công
+0,28 giây
+0,74 giây
+
+ 
+3. Liệt Địa Phách
+Bổ dọc xẻ đất, dung nham phun lên theo khe: dài 240 px, rộng 84 px
+154% Công
+0,34 giây
+0,86 giây
+
+ 
+4. Phần Thiên Trảm
+Giáng đao, cầu lửa cuốn biển lửa ra hình quạt 110°, 240 px
+240% Công
+0,52 giây
+1,30 giây
+
+ 
+
+ 
+
+ 
+
+ 
+Đánh một con
+: cả chuỗi 634% Công trong 3,6 giây, tức 176% Công mỗi giây, ngang nhịp chém cũ (110% mỗi 0,62 giây). Cái được là tầm và bề rộng: trước chỉ quét 84 px.
+
+ 
+Thế 3 và 4 với tới 240 px
+ dù thế 1 chỉ 150 px: đã vào chuỗi thì địch lùi ra một chút vẫn ăn đòn.
+
+ 
+Hỏa thân
+ bật thì thế 1, 2 thêm 1 tầng Thiêu, thế 3, 4 thêm 2 tầng, lên mọi con trúng.
+
+ 
+Đánh boss
+: chiêu Đao (trừ Bạo viêm và Vạn Long Nhập Trận) được cộng riêng lên boss và quái mang dòng boss: +20% ở Luyện Khí, Trúc Cơ, +25% ở Kim Đan, +12% từ Nguyên Anh. Lên quái thường và người chơi thì không có phần này. Bạo viêm đứng ngoài vì ghép Linh Văn đỏ Liệt Diễm Bất Tức thì nó đã là chiêu mạnh nhất của dòng.
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Trượng (hệ Thủy)
+
+ 
+Đánh xa, nhiều linh lực nhất. Chiêu Thủy gây 
+Lạnh
+ làm yêu thú đi và đánh chậm lại; giữ khoảng cách mà thả băng. Có khiên 
+Hải Long Thuẫn
+ và suối hồi máu 
+Linh Tuyền Hồi Lưu
+ nên đi một mình rất bền. Lạnh gặp Vỡ giáp thành Đóng băng, gặp Thiêu thành Sốc nhiệt.
+
+ 
+Từ 22/12/2026 dòng Trượng vẽ lại bằng 
+nước biển và băng
+, bảy chiêu rộng hơn một chút, sát thương mỗi đòn giữ nguyên.
+
+ 
+Đánh thường: Thương Hải Tứ Thức
+
+ 
+Đánh thường của Trượng là một chuỗi bốn thế nối nhau. Lần đánh sau cách lần trước không quá 
+2 giây
+ thì ra thế kế tiếp; quá 2 giây thì về thế 1.
+
+ 
+
+ 
+Thế
+Vùng
+Lên mục tiêu chính
+Tối đa
+Đến thế sau
+
+ 
+
+ 
+1. Hàn Tinh
+Băng tinh phóng xuyên một đường dài 210 px, rộng 44 px
+112,5% Công, 1 đòn
+4 địch
+0,45 giây
+
+ 
+2. Song Triều
+Hai vầng sóng nối nhau quét hình quạt 100° trước mặt, 212 px
+112,5% Công, 2 đòn
+5 địch
+0,45 giây
+
+ 
+3. Băng Lăng
+Dãy băng trồi lên chạy dài 236 px, rộng 72 px, rồi vỡ
+150% Công, 2 đòn
+6 địch
+0,60 giây
+
+ 
+4. Hải Nguyệt
+Trăng băng giáng xuống mục tiêu, biển bung ra rồi đông thành hoa: 92 px quanh mục tiêu
+225% Công, 3 đòn
+8 địch
+0,90 giây
+
+ 
+
+ 
+
+ 
+
+ 
+Đánh một con
+: cả chuỗi 600% Công và 8 tầng Lạnh trong 2,4 giây, đúng bằng nhịp bắn cũ (75% mỗi 0,3 giây). Cái được là các con đứng quanh.
+
+ 
+Địch khác
+ trong vùng nhận 60% sát thương của đòn, vẫn dính Lạnh.
+
+ 
+Linh lực
+ chỉ hồi từ mục tiêu chính, nên đánh đàn không hồi nhanh hơn đánh một con.
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Quyền (hệ Thổ)
+
+ 
+Luyện thân như đá: né và chí mạng cao, nhiều buff phòng thủ (Kim cang thể, Chấn Mạch Phản Kính, Kim Chung Hộ Thể). 
+Cầm Quyền trên tay được sẵn +15% Kháng Nguyên Tố, Ma Khí, Âm Hồn và Thiên Uy
+; 
+Kim cang thể
+ cộng thêm +10% cả bốn kháng (cấp 10: khoảng +15%) cùng với Thủ. Kháng này tính như kháng trên đồ: bị phạt cảnh giới như thường và vẫn nằm dưới trần kháng, trong Kính Hoa Khư không tính. Chiêu Thổ gây 
+Vỡ giáp
+: mỗi tầng giảm 10% Thủ của yêu thú và làm mọi lần nổ tầng mạnh thêm, nên Quyền phối với dòng khác (hoặc công pháp hệ khác) rất mạnh.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Cung (hệ Mộc)
+
+ 
+Đánh xa nhất, chính xác nhất. Chiêu Mộc gây 
+Độc
+ (đốt theo thời gian, lâu hơn Thiêu); con mang Độc chết thì Độc lan sang con bên cạnh. Nội tại: đòn cung mạnh thêm 4% mỗi tầng Độc trên mục tiêu (tối đa 5 tầng). Bắn từ xa, để quái chạy tới thì lùi lại; 
+Thanh Phong Linh Ưng
+ gọi chim ưng bổ xuống kẻ địch giúp.
+
+ 
+
+ 
+Linh Lộc Phụ Thể tăng tốc đánh bao nhiêu?
+
+ 
+Có tăng.
+ Trong 14 giây, Bắn thường nhanh thêm 15% ở cấp 1, 23% ở cấp 10, cộng thêm 
+ngoài
+ trần 40% tốc đánh của đồ. Chỉ Bắn thường nhanh hơn, các chiêu khác không đổi. Tốc chạy +15% ở mọi cấp.
+
+ 
+
+ 
+Thời gian bắn đủ 6 phát
+Không buff
+Buff cấp 1
+Buff cấp 10
+
+ 
+
+ 
+Đồ không có tốc đánh
+2,10 giây
+1,83 giây
+1,71 giây
+
+ 
+Đồ đã đủ 40% tốc đánh
+1,50 giây
+1,35 giây
+1,29 giây
+
+ 
+
+ 
+
+ 
+
+ 
+Sao trước đây tưởng không tăng:
+ bảng Nhân vật (
+C
+) chỉ ghi tốc đánh và tốc chạy của đồ, bật buff số vẫn đứng yên. Từ bản 24/12, hai dòng này tính cả buff, rê chuột vào thấy tên buff. Thương Chiến Thế và Ngự Phong Quyết cũng vậy.
+
+ 
+Đồ càng nhiều tốc đánh thì càng khó thấy.
+ Đang có sẵn 40%, buff cấp 1 chỉ làm nhịp bắn nhanh thêm khoảng 11%, cấp 10 khoảng 17%.
+
+ 
+Mạng trễ từng ăn mất một phần buff.
+ Mạng trễ 100 mili giây, đồ 40%: trước 24/12 bật buff cấp 10 chỉ từ 2,9 lên 3,2 phát mỗi giây. Nay máy chủ 
+bù trễ mạng
+, được khoảng 3,9 lên 4,3.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Quạt (hệ Phong)
+
+ 
+Dòng binh khí thường từ 16/11
+ (trước đó là binh khí chân truyền của 
+Ngự Phong Tông
+; tông nay dạy 
+tuyệt kỹ
+ cho mọi binh khí)
+. Số chiêu Quạt đặt theo Kim Đan: ở Luyện Khí sát thương Quạt còn 70%, ở Trúc Cơ 75%, từ Kim Đan đủ 100%. Tầm trung (đòn thường bay xa 230 px), ra chiêu nhanh, gom quái giỏi nhất, có chiêu buff cho cả tổ đội. Hệ Phong không thuộc ngũ hành: chiêu Quạt không gây Thiêu, Tê, Lạnh hay Độc mà gây trạng thái riêng 
+Cuồng Phong
+, và dùng phản ứng 
+Phong Quyển
+ lan trạng thái của người khác sang cả bầy.
+
+ 
+
+ 
+Cuồng Phong
+ (chủ game 06/11): mỗi lượt trúng của chiêu Quạt gây 1 tầng (tối đa 5, mỗi tầng 4 giây): mỗi tầng chậm đi 4% và chậm đánh 3%. Đủ 5 tầng thì yêu thú bị cuốn lên 0,8 giây rồi mất hết tầng (mỗi con 8 giây một lần); boss không bị cuốn mà lộ sơ hở, chịu thêm 10% sát thương trong 4 giây. Đòn hệ ngũ hành của bất kỳ ai trúng con đang mang Cuồng Phong thì nổ 
+phản ứng Phong
+ (Hỏa Long Quyển, Lôi Bạo, Băng Phong, Độc Vụ, Sa Bạo), 60% sát thương đòn × tầng / 5, tối đa 150% Công.
+
+ 
+Phong Quyển
+: đòn quạt trúng một yêu thú đang mang Thiêu, Tê, Lạnh hoặc Độc thì gây thêm 1 tầng của trạng thái sâu nhất trên nó cho 4 con gần nhất trong 130 px, và gây thêm 40% sát thương của đòn (tối đa 120% Công) lên con bị trúng và cả 4 con đó, theo hệ của trạng thái (tính kháng hệ ấy). Mỗi con kích hoặc chịu Phong Quyển nhiều nhất một lần mỗi 1,5 giây; Vỡ giáp không lan. Tầng được lan sang vẫn gây 
+phản ứng
+ như thường.
+
+ 
+Dòng trang bị riêng
+ (12/11): quạt, giới chỉ và hạng liên lăn được "+% sát thương hệ Phong"; riêng quạt còn lăn được "+% sát thương Phong Quyển", "+1 kẻ bị Phong Quyển cuốn" (hiếm, chỉ cấp IV–V) và "+% phạm vi chiêu Quạt". Ba dòng này không ra trên binh khí khác. Xem 
+Dòng Linh tính
+.
+
+ 
+Nội tại đông quái
+: đòn quạt mạnh thêm 3% cho mỗi yêu thú trong 150 px quanh mục tiêu, tối đa 5 con (+15%). Gom càng đông đánh càng đau.
+
+ 
+Bộ
+: quạt không thuộc bộ ngũ hành nào; cầm cùng áo và nón của một bộ thì quạt tính là món thứ ba của bộ đó (xem 
+Trang bị
+).
+
+ 
+Tự đánh
+ (từ 05/11): khi treo Tự đánh, 
+Phiêu Hoa Bộ
+ và 
+Thoái Phong Lưu Ảnh
+ nổ ngay chỗ đang đứng, không lướt hay lùi, nên không kéo nhân vật ra khỏi chỗ treo. Tự bấm phím thì vẫn lướt và lùi như mô tả.
+
+ 
+
+ 
+Lối đánh
+: gom bầy bằng 
+Phong Nhãn Tụ Hồn
+ hoặc 
+Thu Phong Trận
+, bật 
+Phong Hoa Chúc Phúc
+ (Công và chí mạng cho cả tổ), rồi xả 
+Cửu Thiên Cương Phong
+, 
+Bách Hoa Phong Bạo
+. Ba chiêu mới từ 05/11: 
+Bát Phương Thôi Phong
+ (tầng 3) hất văng và làm choáng mọi yêu thú quanh mình khi bị vây; 
+Thoái Phong Lưu Ảnh
+ (tầng 9) lùi xa, né đòn trong chốc lát và để lại hư ảnh dụ yêu thú; 
+Vạn Hoa Hộ Linh Trận
+ (tầng 10) cắm trận khiên hoa che cả tổ, giảm sát thương tầm xa. Cùng đợt đó mọi chiêu Quạt mạnh thêm 25% và các chiêu hồi lâu nhất hồi nhanh hơn 25%.
+
+ 
+Mạnh
+: đánh bầy và cày quái rất nhanh, nhiều chiêu dịch chuyển, buff tổ đội, né đòn tầm xa tốt. 
+Yếu
+: sinh lực và Thủ gốc thấp hơn năm dòng kia; đứng một mình thì Phong Quyển không có gì để lan, nên mạnh nhất khi có đồng đội gây trạng thái, hoặc tự rải bằng chiêu 
+công pháp
+ có hệ hay phù (Hỏa Cầu Phù gây Thiêu). Chiêu Quạt khắc được Linh Văn Chuyển hệ: đòn đổi sang hệ mới, mỗi lần thi triển gây 1 tầng trạng thái của hệ đó lên mỗi kẻ trúng, nhưng mất Cuồng Phong và Phong Quyển.
+
+ 
+Cách lấy quạt
+
+ 
+
+ 
+Từ Luyện Khí
+ (16/11): chọn 
+Thanh Trúc Phiến
+ làm binh khí tân thủ ở Chấp sự Lý Mộc, hoặc mua ở Thợ rèn Thiết Ngưu như năm dòng kia. Không cần học lỏm, không cần vào tông; đủ 14 chiêu từ tầng 1 tới tầng 10. Thử binh khí (Giáo đầu Lôi Chấn) vẫn là năm dòng ngũ hành.
+
+ 
+Tàn Phong Khách
+ (Thanh Vân Thành, từ Trúc Cơ): ba việc của ông (lấy lại cây quạt cũ ở Vân Tiêu Phế Tông, hạ một Phong Vũ Yêu tinh anh ở Thạch Xà Lĩnh, mang 3 vò Thiêu Đao Tửu) vẫn cho một 
+Thanh Trúc Phiến
+ (khóa) và tu vi.
+
+ 
+Đệ tử Ngự Phong hạ sơn
+: mỗi ngày 10:30, 17:00 và 21:30 (thứ Bảy, Chủ nhật lượt tối lúc 22:45), đệ tử tông xuống luyện quạt 10 phút ở Tùng Phong Nhai, Vạn Niên Đài hoặc Luyện Võ Trường. Ai cũng đứng trong 200 px quanh đệ tử mà xem được (từ 16/11): 1 Ngộ mỗi 6 giây; cứ 6 Ngộ thành 1 điểm thuần thục của 
+binh khí đang cầm
+ khi lượt kết thúc (tay không thì thành tu vi). Chấp pháp đi tuần, bị nhìn thấy là mất Ngộ của lượt đó. 
+Phong Ngữ Tàn Quyển
+ (hiếm rơi từ Phong Vũ Yêu, Thực Thi Thứu, Huyết Bức, Phế Tông Khôi Lỗi) đem cho Tàn Phong Khách được 40 Ngộ, mỗi ngày một quyển. Hạ yêu thú khi cầm quạt lên thuần thục như mọi dòng.
+
+ 
+Tàng Bảo đường
+: đệ tử Ngự Phong Tông từ Ngoại môn đổi 
+Ngọc Cốt Phiến · Kim Đan
+ (quạt bậc 3) ở Tàng Bảo đường, 500 Môn công, mỗi tuần một cây (khóa). Truyền công trưởng lão đổi Môn công lấy thuần thục Quạt (tới tầng 9). Chi tiết ở 
+Tông môn
+.
+
+ 
+Rơi ở mọi bậc
+: quạt của mỗi bậc rơi từ yêu thú và boss như mọi binh khí cùng bậc (từ 16/11; 12/11 tới 16/11 chỉ rơi ở khu vực Kim Đan).
+
+ 
+Lên bậc
+: quạt rèn lên bậc mới bằng 
+Rèn từ phôi
+ ở Thợ rèn như binh khí khác.
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Thương (hệ Kim)
+
+ 
+Cận chiến tầm trung, vùng rộng, nhiều nhát; chiêu Kim chất 
+Tê
+ như Kiếm. Hai bộ 4 món riêng, cần cầm Thương: 
+Thanh Long Chiến Giáp
+ (áo, nón, hộ thủ, vân hài: lối đánh thường) và 
+Nghịch Lân Long Hồn
+ (áo, nón, hạng liên, giới chỉ: lối chịu đòn). Ba quyển trấn: Kinh Trập (bậc 5), Thanh Long Hồi Toàn (bậc 9), Cửu Thiên Ứng Long (bậc 13).
+
+ 
+
+ 
+Tê theo chiêu, không theo nhát
+: mỗi chiêu chỉ thêm Tê ở 
+đòn cuối
+, thường là 1 tầng. Bốn chiêu hồi lâu thêm 
+2 tầng
+: Vạn Lôi Long Vực, Xích Long Liệt Thiên, Cửu Long Trấn Thiên, Lôi Long Hống. Cửu Tiêu Long Kiếp không thêm Tê mà kích nổ Tê ở đòn cuối.
+
+ 
+Liên kích đánh thường
+: bốn thế nối nhau nếu lần đánh sau cách lần trước không quá 
+2,4 giây
+ (Đạp Vân Long Ngoa thêm 0,6 giây), nên xen một chiêu vào giữa vẫn giữ được chuỗi.
+
+ 
+Long Thế
+ (Thanh Long 4 món): thế thứ 4 của đánh thường trúng đích tích 1 tầng (tối đa 3, giữ 12 giây). 
+Chiêu Thương gây sát thương có hồi chiêu gốc từ 8 giây
+ dùng hết số tầng: mọi đòn Thương, cả đánh thường, +8% mỗi tầng (× phẩm: Bích Lân 9,2%, Kim Lân 10,4%) trong 7 giây. Không tốn tầng: Kinh Lôi Nhất Thương, Thanh Long Phá Vân, Tứ Long Liên Trảm (hồi dưới 8 giây), chiêu buff, chiêu công pháp, và mọi chiêu trong 7 giây đang tăng, nên cứ xoay chiêu thoải mái, tầng mới vẫn tích cho lượt sau. Chưa mở Bàn Long Tụ Lôi thì chiêu nào gây sát thương cũng dùng được tầng.
+
+ 
+Lôi Khí
+ (Nghịch Lân 4 món): tích 30% sát thương nhận vào, tối đa 400% Công (× phẩm). Xả bằng 
+Xích Long Liệt Thiên
+ (hồi 16 giây), 
+Nghịch Lân Long Giáp
+ (28 giây) hoặc 
+Lôi Long Hống
+ (42 giây): sét nổ quanh người, hồi sinh lực, rồi 
+Nghịch Lân Nộ
+: chiêu Thương + tới 24% sát thương (× phẩm) trong 10 giây, Lôi Khí càng đầy càng nhiều. Lối đánh: chịu đòn cho đầy, xả bằng Xích Long rồi dồn chiêu mạnh vào 10 giây đó.
+
+ 
+Long Lân Hộ Thể
+ (Nghịch Lân 2 món): chiêu Thương +6% sát thương và cộng 15% Thủ vào Công (× phẩm; xem 
+Trang bị
+).
+
+ 
+Linh Văn giảm hồi chiêu
+ (Nhanh tay, Tuần Hoàn) có tác dụng với chiêu Thương như mọi dòng, nhưng cộng chung với dòng hồi chiêu trên đồ, Ấn Tốc Thủ và Trí dưới 
+một mức sàn −25%
+: đồ và Trí đã đủ −25% thì Linh Văn không giảm thêm (xem 
+Khiếu và Linh Văn
+).
+
+ 
+Quyển trấn Cửu Thiên Ứng Long
+ là hệ Thủy: chiêu của quyển (Vũ Lạc, Long Quyển, Cửu Thiên Ứng Long) gây 
+Lạnh
+; Binh Ý Long Ngâm nhận cả mục tiêu đang Tê hoặc Lạnh; Tê gặp Lạnh thành Dẫn Điện.
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Chiêu Bút (hệ Mặc)
+
+ 
+Dòng binh khí mới nhất. Đòn thường 
+Điểm Mặc
+ đánh xa 380 px, các chiêu tầm trung, linh lực và Thủ phép cao, sinh lực thấp. Mỗi chiêu viết một chữ lên kẻ trúng (Nhập, Câu, Triều, Long…). Hệ Mặc không thuộc ngũ hành: không có trạng thái riêng, không tương sinh, không Mạch Cục, không Tinh Hoa.
+
+ 
+
+ 
+Ngũ sắc
+: mỗi chiêu Bút giữ trạng thái của riêng nó. 
+Nhập Mộc Tam Phân
+, 
+Băng Lãng Lôi Bôn
+, 
+Bát Phương Mặc Lãng
+ gây 
+Lạnh
+; 
+Thiết Hoạch Ngân Câu
+, 
+Bút Tẩu Long Xà
+, 
+Ngự Bút Phá Không Chưởng
+, 
+Bát Hoang Bút Phong
+ gây 
+Tê
+; 
+Mãnh Hổ Hạ Sơn
+ gây 
+Vỡ giáp
+; 
+Hàn Mai Ngạo Tuyết
+ gây 
+Độc
+, 
+Không Cốc U Lan
+ kéo dài Độc trên kẻ địch. Một mình Bút gây được cả Lạnh lẫn Tê nên tự kích được 
+Dẫn điện
+; Dẫn điện do chiêu Bút gây chỉ xóa một nửa số tầng Tê (làm tròn xuống, ít nhất 1), nên Tê còn lại cho lần sau. 
+Vĩnh Tự Bát Pháp
+ (Nguyên Anh) nổ hết tầng Lạnh, Tê và Độc trên mục tiêu.
+
+ 
+Nội tại Liền nét
+: dùng một chiêu Bút khác chiêu Bút vừa dùng, trong 4 giây, thì +3% sát thương, tối đa 4 tầng (+12%). Dùng lại đúng chiêu vừa dùng, hoặc 4 giây không ra chiêu, thì mất hết tầng; đòn thường không tính. Số tầng hiện trên HUD.
+
+ 
+Chiêu vẽ trên dòng
+: 
+Mãnh Hổ Hạ Sơn
+ (tầng 3, 6 con hổ lần lượt vồ quanh mục tiêu, mỗi lần cào một vòng nhỏ, tổng sát thương như một cú cũ) và 
+Hàn Mai Ngạo Tuyết
+ (tầng 6, 5 cây mai đứng 6 giây như cột tổ: một cây ở mục tiêu, bốn cây quanh mình) vừa là chiêu Bút vừa nằm trong sách 
+Giang Sơn Như Họa Kinh
+ / 
+Tứ Quân Tử Họa Phổ
+. Bản dòng tính số theo dòng Bút, có cấp chiêu và khiếu. Đã lĩnh ngộ bản dòng thì bản trong sách tạm khóa (ô hiện "trùng dòng"): không dùng hai bản một lúc. Đổi sang binh khí khác thì bản sách dùng lại được.
+
+ 
+Đòn thường Điểm Mặc
+: chuỗi bốn nét 
+Tứ Bút Thành Tự
+, không gây trạng thái, không tính vào Liền nét.
+
+ 
+Mục tiêu chính
+: đòn thường, 
+Nhập Mộc Tam Phân
+ và 
+Thiết Hoạch Ngân Câu
+ đánh đủ sát thương lên mục tiêu chính, địch khác trong vùng nhận 60%. Các chiêu vùng còn lại đánh đủ lên mọi địch.
+
+ 
+Bộ Văn Phòng Tứ Bảo
+: bộ riêng của Bút, bật khi cầm Bút; bốn món không hệ (hạng liên, nón, áo, giới chỉ), mỗi món một dòng cố định. Bút không tính là binh khí của chín bộ hệ (khác Quạt, Liêm, Hồn Phiên, Châm); bộ 2 món (áo + nón) của mọi hệ vẫn bật như với mọi binh khí. Mỗi lúc chỉ một bộ chạy. Bảng ở dưới và ở 
+Trang bị
+.
+
+ 
+Hợp binh
+: Bút hợp binh khi chủ tu là quyển Bút, 
+Tứ Quân Tử Họa Phổ
+ (Hoàng, Mộc) hoặc 
+Giang Sơn Như Họa Kinh
+ (Địa, Thổ). Hai quyển này là sách thường: rơi như mọi sách cùng phẩm và hệ, ai cầm binh khí gì cũng học được, chiêu sách đặt lên phím 1–6 cạnh chiêu binh khí.
+
+ 
+
+ 
+Lối đánh
+: bật 
+Bút Hàm Mặc Bão
+ (Công) và 
+Không Cốc U Lan
+ (chính xác, né), rải Lạnh bằng 
+Nhập Mộc Tam Phân
+, 
+Băng Lãng Lôi Bôn
+, chen 
+Thiết Hoạch Ngân Câu
+ để nổ Dẫn điện, rồi quét bầy bằng 
+Bát Phương Mặc Lãng
+, 
+Bát Hoang Bút Phong
+; quái vây quanh mục tiêu thì thả 
+Mãnh Hổ Hạ Sơn
+, 
+Hàn Mai Ngạo Tuyết
+. Đừng bấm một chiêu hai lần liền kẻo mất Liền nét. Nguyên Anh: 
+Vĩnh Tự Bát Pháp
+ (tầng 13) nổ trạng thái, 
+Thiên Lý Giang Sơn
+ (tầng 14) cho núi mực trồi dưới mọi kẻ địch trên bản đồ trong 15 giây.
+
+ 
+Mạnh
+: một mình tự gây phản ứng, nhiều chiêu diện, Thủ phép cao. 
+Yếu
+: sinh lực và Thủ thấp; phải xoay chiêu đều tay mới giữ được Liền nét.
+
+ 
+Đòn của Bút là sát thương gì?
+
+ 
+Đòn thường và mọi chiêu Bút đều là 
+hệ Mặc
+. Khi trúng mục tiêu, đòn chia thành các loại sát thương để Thủ và kháng của họ cắt:
+
+ 
+
+ 
+Đánh người
+: 40% Thiên Uy, 20% Vật lý, 20% Nguyên tố, 10% Ma Khí, 10% Âm Hồn. Muốn đỡ Bút thì lo Kháng Thiên Uy trước.
+
+ 
+Đánh boss có Thủ và kháng riêng
+ (như boss Nguyên Anh): chiêu là 30% Vật lý, 70% Nguyên tố; đòn thường 40% Vật lý, 60% Nguyên tố. Không có phần Thiên Uy.
+
+ 
+Phản ứng do Bút kích
+ (Dẫn điện, Sốc nhiệt…) và 
+Độc
+: toàn Nguyên tố.
+
+ 
+Dòng tăng sát thương ăn cho Bút
+: % Công, % sát thương hệ Mặc, % sát thương hệ của chiêu, % sát thương chiêu. Dòng % hệ Kim, Thủy, Hỏa… không ăn, dù chiêu Bút gây Lạnh hay Tê. Không có dòng nào tăng riêng "sát thương Thiên Uy"; Ấn Thiên Uy gắn binh khí là tăng sát thương chí mạng.
+
+ 
+
+ 
+Đánh thường: Tứ Bút Thành Tự
+
+ 
+Đánh thường của Bút là một chuỗi bốn nét nối nhau (từ 22/12/2026), nét nào cũng với tới 
+380 px
+. Lần đánh sau cách lần trước không quá 
+2 giây
+ thì ra nét kế tiếp; quá 2 giây thì về nét 1.
+
+ 
+
+ 
+Nét
+Vùng
+Lên mục tiêu chính
+Tối đa
+Đến nét sau
+
+ 
+
+ 
+1. Hoành
+Nét ngang phóng xuyên một đường dài 380 px, rộng 52 px
+95,63% Công, 1 đòn
+4 địch
+0,45 giây
+
+ 
+2. Phiệt
+Hai nét lưỡi liềm đan chéo, đường dài 380 px, rộng 116 px
+95,63% Công, 2 đòn
+5 địch
+0,45 giây
+
+ 
+3. Điểm
+Ba giọt mực rơi, 66 px quanh mục tiêu
+127,5% Công, 3 đòn
+6 địch
+0,60 giây
+
+ 
+4. Khuyên
+Vòng tròn mực khép lại rồi bung lên, 104 px quanh mục tiêu
+191,25% Công, 2 đòn
+8 địch
+0,90 giây
+
+ 
+
+ 
+
+ 
+
+ 
+Đánh một con
+: cả chuỗi 510% Công, 8 đòn trong 2,4 giây, đúng bằng nhịp cũ (63,75% mỗi 0,3 giây). Cái được là các con đứng quanh.
+
+ 
+Địch khác
+ trong vùng nhận 60% sát thương của đòn.
+
+ 
+Linh lực
+: mỗi đòn hồi từ tối đa 2 địch, nên đánh từ hai con trở lên hồi gấp đôi đánh một con.
+
+ 
+
+ 
+Cách lấy bút
+
+ 
+
+ 
+Từ Luyện Khí
+: chọn 
+Dương Hào Bút
+ làm binh khí tân thủ ở Chấp sự Lý Mộc, hoặc mua ở Thợ rèn Thiết Ngưu như các dòng khác. Thử binh khí (Giáo đầu Lôi Chấn) vẫn là năm dòng ngũ hành.
+
+ 
+Mọi bậc
+: Dương Hào, Kiêm Hào, Tử Hào, Ngọc Quản, Hắc Đàn, Long Tu, Phượng Vũ, Tinh Hà, Thiên Thư Bút rơi từ yêu thú và boss cùng bậc, Thợ rèn bán, rèn lên bậc bằng 
+Rèn từ phôi
+ như binh khí khác.
+
+ 
+Hộp Trang Bị Tân Thủ
+: chọn Bút thì nhận Dương Hào Bút cùng Tuyên Chỉ Văn Bào và Tùng Yên Mặc Quan bậc 1 (bộ Văn Phòng), kèm hộ thủ, vân hài, giới chỉ, hạng liên và binh khí bậc 1 của các dòng khác.
+
+ 
+
+ 
+Bộ Văn Phòng Tứ Bảo
+
+ 
+
+ 
+
+ 
+Ba dòng Ma
+
+ 
+Chỉ 
+ma tu
+ cầm được (Tiên tu giữ trong túi, mua bán được). Tẩy ma thì binh khí Ma tự tháo, thuần thục và cấp chiêu giữ nguyên. Một người học được cả ba. Ba trưởng lão ở Vạn Ma Thành tặng binh khí bậc 1 mỗi dòng một lần; thợ rèn ma bán bậc 1; bậc cao rơi ở Ma Vực, và từ 09/12 đổi được ở 
+Bảo Khố
+ (phôi Tốt / Hiếm của bậc mình). Hệ, trạng thái, phản ứng: 
+Trạng thái › Ba hệ Ma
+. Lối chơi: 
+hướng dẫn Ba phái Ma
+.
+
+ 
+Chiêu Liêm (hệ Huyết · Huyết Sát Tông)
+
+ 
+Cận chiến, quét rộng, sống bằng hút máu. Chiêu ghi 
+Huyết tế
+ trả bằng sinh lực đang có, không bao giờ tự giết.
+
+ 
+
+ 
+Chiêu Hồn Phiên (hệ Âm · Cửu U Hồn Tông)
+
+ 
+Đánh xa, gọi hồn binh lao vào đánh rồi tan. Hồn Thuẫn Binh đứng chắn và kéo quái (một con, đứng 
+20
+ giây hoặc tới khi vỡ khiên), oan hồn chồng Nhiếp Hồn.
+
+ 
+Đánh thường: Tứ Quỷ Dạ Hành
+
+ 
+Đánh thường của Hồn Phiên là một chuỗi bốn thế nối nhau (từ 23/12/2026), thế nào cũng với tới 
+280 px
+. Lần đánh sau cách lần trước không quá 
+2 giây
+ thì ra thế kế tiếp; quá 2 giây thì về thế 1.
+
+ 
+
+ 
+Thế
+Vùng
+Lên mục tiêu chính
+Tối đa
+Đến thế sau
+
+ 
+
+ 
+1. Tống Hồn
+Một oan hồn phóng xuyên một đường dài 280 px, rộng 56 px
+80% Công, 1 đòn
+4 địch
+0,45 giây
+
+ 
+2. Phiên Phong
+Quất phiên, vành gió hồn xuyên một đường dài 280 px, rộng 132 px
+80% Công, 1 đòn
+5 địch
+0,45 giây
+
+ 
+3. Tam Quỷ
+Ba oan hồn vồ từ ba phía, 76 px quanh mục tiêu
+106,67% Công, 1 đòn
+6 địch
+0,60 giây
+
+ 
+4. Quỷ Phệ
+Quỷ diện khổng lồ trồi lên ngậm hàm rồi nổ, 112 px quanh mục tiêu
+133,33% Công, 2 đòn
+8 địch
+0,75 giây
+
+ 
+
+ 
+
+ 
+
+ 
+Đánh một con
+: cả chuỗi 400% Công, 5 đòn trong 2,25 giây, đúng bằng nhịp cũ (80% mỗi 0,45 giây), mỗi đòn +1 Nhiếp Hồn như trước. Cái được là các con đứng quanh.
+
+ 
+Địch khác
+ trong vùng nhận 60% sát thương của đòn, không bị thêm Nhiếp Hồn.
+
+ 
+Linh lực
+ chỉ hồi từ mục tiêu chính, nên đánh đàn không hồi nhanh hơn đánh một con.
+
+ 
+Hồn binh nổ lan
+: 
+Hồn Thương Đột Kích
+, 
+Âm Tiễn Liên Xạ
+ (mũi cuối mỗi loạt), 
+Hồn Thuẫn Binh
+ (đập khiên), 
+Tứ Phương Hồn Thương
+ và bộ binh của 
+Âm Phủ Điểm Binh
+ cho kẻ đứng cạnh nhận 30%; kỵ binh nổ cho 50%. Kẻ đứng cạnh không bị thêm Nhiếp Hồn.
+
+ 
+Bốn chiêu nhắm một kẻ mạnh thêm 30%
+ (từ 24/12/2026, lên cả quái, boss lẫn người chơi, cộng thêm vào mức tăng chung của dòng): 
+Âm Tiễn Liên Xạ
+ 18% → 23,4% Công mỗi mũi, 
+Oán Hồn Tỏa Liên
+ 220% → 286%, 
+Hồn Thuẫn Binh
+ 400% → 520% mỗi cú đập khiên, 
+Tứ Phương Hồn Thương
+ 72% → 93,6% và đợt cuối 112% → 145,6% mỗi con (số ở cấp 1). Phần lan và phần nảy của bốn chiêu này tăng theo. Đánh thường, cú nổ lúc khiên binh tan và các chiêu đánh nhiều kẻ giữ nguyên.
+
+ 
+
+ 
+
+ 
+Chiêu Châm (hệ Cổ · Vạn Độc Cốc)
+
+ 
+Đánh xa, dồn Cổ Trùng tới khi trùng vỡ lan bầy; mạnh nhất lên boss khi đủ tầng, giòn, lên tay chậm.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Tay không
+
+ 
+
+ 
+
+
+ 
+
+ 
+Cấp chiêu
+
+ 
+Chiêu vừa mở là cấp 1. Nâng tới cấp 
+10
+ bằng điểm kỹ năng ở cửa sổ Kỹ năng (
+K
+). Điểm kỹ năng nhận khi lên kỳ (
+2
+) và đột phá (
+3
+). Đòn thường và phù không có cấp.
+
+ 
+
+ 
+Mỗi cấp trên 1: sát thương, lượng hồi và khiên +
+6%
+, thời gian buff +
+5%
+.
+
+ 
+Chiêu buff
+ (từ 23/10): mọi chỉ số buff cho cũng nhân theo sức chiêu, +
+6%
+ mỗi cấp. Ví dụ Pháp Tướng cấp 10: Công +30,8%, Thủ +46,2%, bốn kháng +7,7% (cấp 1: +20%, +30%, +5%). Chí mạng, chính xác, né, bỏ qua Thủ, thời gian trạng thái thêm, khiên Kim Chung, phần đỡ của Chấn Mạch Phản Kính (tối đa 80%), linh lực Hải Long Thuẫn tốn mỗi điểm (ít đi), sinh lực sống lại của Chu Tước Hộ Hồn (tối đa 60%) và lượng hồi mỗi nhịp của Linh Tuyền, Thanh Long đều tăng như vậy. Phi kiếm, chim ưng, vòng quét bên trong buff đánh theo cấp của chiêu buff. Cái giá giữ nguyên (Cuồng nộ vẫn Thủ −15%). Phẩm công pháp chỉ nhân sát thương và hồi máu, không nhân chỉ số buff. Chí mạng và né tổng vẫn có trần 50% và 40% (Linh Văn Chí Mạng cũng không vượt trần: 
+Chí Mạng và trần 50%
+).
+
+ 
+Chiêu vùng
+ ở cấp 1 chỉ trúng 
+40%
+ số mục tiêu tối đa (ít nhất 2), tăng đều tới đủ ở cấp 10. Cột "Số mục tiêu" trong bảng chiêu ghi cả hai mức.
+
+ 
+Cấp 10: chiêu gây thêm 1 tầng trạng thái mỗi lần trúng.
+
+ 
+Vài đòn của Cung không mạnh lên theo cấp chiêu
+: 
+Bích Lôi Phá Không Tiễn
+ (cả bấm nhanh lẫn tụ lực), các nhịp lốc của 
+Thiên Diệp Phong Bạo
+, nhịp vùng của 
+Đằng mạn triền
+ (đòn đầu vẫn tăng), và các đợt tên đầu, tên rẽ, chỗ tên găm nổ của 
+Vạn Tiễn Diệt Vong
+ (đợt cuối vẫn tăng). Vùng của 
+Đằng mạn triền
+ và 
+Thiên Diệp Phong Bạo
+ đánh mọi kẻ địch trong vùng, không giới hạn số mục tiêu.
+
+ 
+Lên cấp 9 và cấp 10 cần thêm một 
+Tinh thạch
+ mỗi lần (rơi từ tinh anh bậc 9 trở lên, bí cảnh, hoặc mua).
+
+ 
+Một chiêu từ 1 lên 10 tốn 
+16
+ điểm.
+
+ 
+
+ 
+
+ 
+Tẩy Tủy Đan
+ (Dược sư Liễu Nhi bán) trả lại mọi điểm kỹ năng đã nâng (Tinh thạch không trả). Viên đầu 
+2.000
+ linh thạch, mỗi lần tẩy viên sau đắt thêm chừng ấy.
+
+ 
+
+
+ 
+
+ 
+Phù
+
+ 
+Phù là vật phẩm dùng một lần, đặt vào ô 
+Z
+/
+X
+ (kéo từ Hành trang, hoặc chuột phải vào lá phù). Dùng được với mọi binh khí, không tốn linh lực. Hai lá cực hiếm 
+Phật Nộ Hỏa Liên Phù
+ và 
+Thiên Tru Địa Diệt Phù
+ chỉ rơi từ tinh anh và rất hiếm trong bí cảnh; lá đầu có một tấm làm thưởng nhiệm vụ 
+Lũ Sơn Tiêu
+.
+
+ 
+
+ 
+
+
+ 
+
+
+
+
+ 
+bathoangluc.online · Bách khoa
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Tài khoản
+
+ 
+Chơi ngay
+
+ 
+Bảo mật
+
+ 
+Điều khoản

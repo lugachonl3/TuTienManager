@@ -1,0 +1,33 @@
+{
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    ".venv",
+    "memory",
+    "assets"
+  ],
+  "extraPaths": [
+    "src"
+  ],
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows",
+  "typeCheckingMode": "basic",
+  "reportUndefinedVariable": "error",
+  "reportUnboundVariable": "error",
+  "reportMissingImports": "warning",
+  "reportAttributeAccessIssue": "none",
+  "reportOptionalMemberAccess": "none",
+  "reportOptionalSubscript": "none",
+  "reportOptionalOperand": "none",
+  "reportArgumentType": "none",
+  "reportAssignmentType": "none",
+  "reportReturnType": "none",
+  "reportIndexIssue": "none",
+  "reportOperatorIssue": "none",
+  "reportCallIssue": "error",
+  "reportGeneralTypeIssues": "warning"
+}

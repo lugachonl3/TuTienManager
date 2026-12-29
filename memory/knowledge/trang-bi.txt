@@ -1,0 +1,680 @@
+Trang bị mới — Bát Hoang Lục 
+
+Trang bị 
+Trang bị mới: đọc một món đồ 
+Mỗi món đồ giờ có phôi (loại đồ gốc, quyết định phòng thủ, hình dáng và một dòng gốc ), cấp đồ (quái nào rơi ra), phẩm đếm theo số dòng, tối đa sáu dòng Linh tính chia hai bên Cương và Nhu, ô Phúc Duyên và các ô Ấn . Trên cùng là đồ đỏ Truyền Kỳ , mỗi món bẻ một luật chơi. Bài này giúp đạo hữu đọc một món trong vài giây và biết món nào đáng giữ. Cách dùng đá ở bài Chế tác . 
+Ô và bậc 
+Đọc tooltip 
+Phôi, dòng gốc 
+Thủ, Né, Hộ Thể 
+Cấp đồ, nơi rơi 
+Phẩm 
+Linh tính 
+Truyền Kỳ 
+Ấn 
+Cường hóa 
+Bộ trang bị 
+Khóa 
+So sánh 
+Hành trang 
+Đồ cũ 
+Nguyên Anh 
+Lỗi hay gặp Màu khung là phẩm : xám Thường, lam Tốt, vàng Hiếm, cam Cực phẩm, đỏ Truyền Kỳ. Hàng dưới: Huyền Thiết Giáp, Thất Tinh Cổ Kiếm, Ảnh Vân Hài ở ba dáng phàm khí, linh khí, tiên khí. 
+1 
+
+Bảy ô và chín bậc 
+Nhân vật mặc bảy món. Mở C (Nhân vật) hoặc B (Hành trang): chuột phải (hoặc nhấp đúp) món trong túi để mặc, chuột phải hoặc kéo món đang mặc vào túi để cởi. Điện thoại: nút Sử dụng (Mặc / Tháo) trong tooltip. 
+
+ | Ô trong Hành trang  | Tên món  | Chỉ số của ô  | Thuộc bộ trang bị 
+ | Vũ khí  | Binh khí  | Công  | Có 
+ | Nón  | Nón (quan, khôi, cân)  | Sinh lực  | Có 
+ | Áo  | Áo (giáp, y, bào)  | Sinh lực  | Có 
+ | Găng  | Hộ thủ  | Công, chí mạng  | Không 
+ | Giày  | Vân hài  | Sinh lực  | Không 
+ | Nhẫn  | Giới chỉ  | Công  | Không 
+ | Dây chuyền  | Hạng liên  | Linh lực  | Không Áo, nón, hộ thủ, vân hài còn cho Thủ, Né hoặc Hộ Thể theo phôi ( mục 4 ); đồ Phôi cổ giữ Thủ, Thủ phép, Né cũ của ô. Pháp bảo có ô và luật riêng: xem Pháp bảo . 
+
+Bậc của món đi theo cảnh giới: bậc 1 Luyện Khí, bậc 2 Trúc Cơ, bậc 3 Kim Đan, rồi Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa, tới bậc 9 Độ Kiếp. Tooltip ghi "Bậc 3 · Kim Đan". 
+Mặc cần đủ cảnh giới : dòng Cần trong tooltip ghi Sơ kỳ của cảnh giới đó (đồ bậc 3 cần Kim Đan Sơ kỳ). Chữ đỏ là chưa đủ. 
+Ẩn hình mũ, áo (từ 03/12): nút mắt cạnh ô Nón, ô Áo trong Hành trang ẩn hình món đó trên người, chỉ số giữ nguyên. Đang mặc ngoại trang thì ngoại trang che, theo mắt riêng ở ô Ngoại trang. 
+Ẩn trang bị (Cài đặt › Chung, hoặc công tắc cạnh "Hạng của ta" ở Bảng xếp hạng): khi người khác Xem thông tin, mọi ô trang bị, pháp bảo và linh thú xuất chiến bị che; người khác vẫn bấm xem được, vẫn thấy ngoại trang, thú cưỡi và chỉ số tổng. 
+Chỉ số của ô và phòng thủ của phôi gấp lên theo bậc: đồ bậc trên luôn hơn đồ bậc dưới cùng phẩm. 
+Từ khi mở Nguyên Anh, đồ rơi tới bậc 4 ; ở đất Nguyên Anh (Thượng Giới) đồ rơi ra luôn là bậc 4. Bậc 5–9 mở cùng các cảnh giới sau. 
+Cùng một phôi có ba dáng: phàm khí (bậc 1–3), linh khí (4–6), tiên khí (7–9). Áo, nón, binh khí mặc lên người hiện đúng hình phôi, trừ khi đạo hữu mặc ngoại trang. Áo, nón của sáu bộ ( mục 11 ) có dáng riêng của bộ trên mọi loại phôi (từ 24/11). Áo, nón của ba bộ Ma có hình riêng của bộ trong túi, ở ô đang mặc và ở chợ, phôi nào cũng vậy. Phôi bậc 4–6 gọi là Linh phẩm và có tên riêng; đồ phàm phẩm không tự lên Linh phẩm được ( mục 16 ). 
+
+2 
+
+Đọc tooltip từ trên xuống 
+Rê chuột lên món (điện thoại: chạm một lần). Tooltip luôn theo cùng một thứ tự. Quen rồi chỉ cần liếc ba chỗ: dòng phôi và cấp đồ , dòng gốc , và cấp của từng dòng Linh tính . 
+
+Tên : tên phôi (đồ Truyền Kỳ: tên riêng), sau là nấc cường hóa (+8…). Màu tên là màu phẩm. 
+Nhãn phẩm (Thường, Tốt, Hiếm, Cực phẩm, Truyền Kỳ), rồi ô và bậc. Binh khí ghi thêm dòng binh khí và hệ. 
+Dòng phôi , ví dụ "Phôi Thủ · cấp đồ Kim Đan Hậu kỳ (dòng tới cấp V)". Câu trong ngoặc là cấp cao nhất một dòng Linh tính ra được trên món này ( mục 5 ). Đồ Truyền Kỳ có thêm "Truyền Kỳ · hạng S/A/B". 
+Chỉ số của món : Công, sinh lực, Thủ, Né, Hộ Thể… số trong ngoặc nhỏ là phần cường hóa thêm. Dưới đó là dòng xanh "Cường hóa +N: …" ( mục 10 ). 
+Cần : cảnh giới để mặc. 
+Dòng gốc chữ lam (dòng gốc Tà thì chữ đỏ). Đồ Truyền Kỳ có dòng đỏ ngay dưới. 
+Linh tính · Cương rồi Linh tính · Nhu : mỗi dòng có ô cấp I…VI ở đầu. Dòng Tà có ô Tà đỏ. 
+Phúc Duyên chữ lục, hoặc "Ô Phúc Duyên: trống (dùng Phúc Duyên Thạch)". 
+Uyên Văn chữ lam ngọc (từ 08/12): một dòng thêm, không tính vào 6 dòng. Ô đã khắc mà chưa hiện thì ghi "Uyên Văn: phong ấn". Khắc ô bằng Uyên Tinh, hiện dòng ở giếng Uyên Nhãn ( Bách khoa · Uyên ). 
+Ấn : từng ô, Ấn đang gắn và tác dụng của nó trên món này, hoặc "Ô Ấn trống". Ấn cũ ghi "(Ấn cũ)". 
+Bộ : "Bộ Liệt Hỏa Phượng Vũ · Xích Diễm (2/3)", hai hiệu ứng của bộ, cái nào đang có tác dụng thì xanh ( mục 11 ). 
+Món đã Tà Hóa có chữ đỏ TÀ HÓA ; đồ Truyền Kỳ có luật riêng của nó (dòng đỏ). 
+Cuối cùng: "Giữ Alt để so sánh" (điện thoại: nút Chi tiết / So sánh ), gợi ý thao tác và giá bán ở cửa hàng. 
+
+Huyền Thiết Giáp +8 
+Hiếm Áo   Bậc 3 · Kim Đan 
+Phôi Thủ · cấp đồ Kim Đan Hậu kỳ (dòng tới cấp V) 
+
+Thủ (+…) … 
+Sinh lực (+…) … 
+Cường hóa +8: +…% sinh lực, +…% Thủ 
+Cần Kim Đan Sơ kỳ 
+Dòng gốc 
++…% sinh lực 
+Linh tính · Cương 
+IV +… Thủ 
+III +…% phòng thủ của món 
+II +… sinh lực 
+Linh tính · Nhu 
+IV +…% Kháng Nguyên Tố 
+II +…% Kháng Ma Khí 
+Phúc Duyên 
+II +…% linh thạch rơi 
+Ấn 
+Ấn Kim Cương Trung · +…% Thủ của món 
+Ô Ấn trống 
+Bộ Liệt Hỏa Phượng Vũ · Xích Diễm (2/3) 
+2 món · Hỏa Thế : giết kẻ đang Thiêu hoặc nổ ≥ 3 tầng Thiêu thì +1 Hỏa Thế… 
+3 món · Phượng Vũ Hóa Thân : kích nổ đủ 20 tầng Thiêu thì hóa phượng… 
+Giữ Alt để so sánh 
+Chuột phải để mặc Bán … linh thạch Sơ đồ thứ tự các phần, không phải ảnh chụp; số để "…" vì trong game giữ Alt là thấy. 
+3 
+
+Phôi và dòng gốc 
+Phôi là loại đồ gốc của món, chọn lúc rơi và không bao giờ đổi : đá chế tác không đụng tới phôi, rèn lên bậc mới giữ đúng loại phôi. Phôi quyết định tên món, hình, phòng thủ (hoặc Công, tốc đánh của binh khí) và dòng gốc : một dòng có sẵn trên mọi món, kể cả đồ Thường, số lăn trong một khoảng khi rơi. 
+Áo, nón, hộ thủ, vân hài: 12 phôi mỗi ô 
+
+Ba loại thuần : Thủ (giáp trụ), Né (khinh y), Hộ Thể (pháp bào). Mỗi loại có ba phôi Sơ, Trung, Hậu : phôi sau cho nhiều phòng thủ hơn và dòng gốc nhỉnh hơn một nấc. 
+Ba phôi lai : Thủ + Né, Thủ + Hộ Thể, Né + Hộ Thể. Mỗi loại được một phần nhỏ hơn phôi thuần nhưng có cả hai; phôi lai tính là phôi Hậu. 
+Áo cho nhiều phòng thủ nhất, rồi tới nón, hộ thủ và vân hài ít hơn. 
+
+ | Áo  | Sơ  | Trung  | Hậu  | Dòng gốc 
+ | Thủ  | Đồng Lân Giáp  | Thiết Lân Giáp  | Huyền Thiết Giáp  | +% sinh lực 
+ | Né  | Bố Y  | Dạ Hành Y  | Ảnh Vân Y  | +% tốc đánh 
+ | Hộ Thể  | Thanh Bào  | Đạo Bào  | Tử Phủ Đạo Bào  | Hộ Thể hồi nhanh, chờ ngắn 
+ | Lai  | Lân Ảnh Giáp (Thủ + Né) · Huyền Văn Giáp (Thủ + Hộ Thể) · Vân Lưu Bào (Né + Hộ Thể)  | Phản đòn · Kháng Nguyên Tố · linh lực 
+
+ | Ô  | Thủ (Sơ · Trung · Hậu)  | Né  | Hộ Thể  | Lai (Thủ + Né · Thủ + Hộ Thể · Né + Hộ Thể)  | Dòng gốc 
+ | Nón  | Đồng Lân Khôi · Thiết Lân Khôi · Huyền Thiết Khôi  | Bố Cân · Dạ Hành Cân · Ảnh Vân Cân  | Thanh Quan · Đạo Quan · Tử Phủ Quan  | Trấn Tà Khôi · Trấn Hồn Khôi · Thiên Quan Khôi  | Phôi thuần: Kháng Nguyên Tố. Lai: Kháng Ma Khí · Âm Hồn · Thiên Uy 
+ | Hộ thủ  | Đồng Lân Thủ · Thiết Lân Thủ · Huyền Thiết Thủ  | Bố Thủ Sáo · Dạ Hành Thủ Sáo · Ảnh Vân Thủ Sáo  | Thanh Ty Thủ · Đạo Ty Thủ · Tử Phủ Ty Thủ  | Lân Ảnh Thủ · Huyền Văn Thủ · Vân Lưu Thủ  | Thủ: % Công. Né: chí mạng. Hộ Thể: sát thương chí mạng. Lai: % Công 
+ | Vân hài  | Đồng Lân Hài · Thiết Lân Hài · Huyền Thiết Hài  | Bố Hài · Dạ Hành Hài · Ảnh Vân Hài  | Thanh Ngoa · Đạo Ngoa · Tử Phủ Ngoa  | Lân Ảnh Hài · Huyền Văn Hài · Vân Lưu Hài  | Mọi phôi: tốc chạy Vân hài là chỗ duy nhất có tốc chạy trong phần chiến đấu: chạy nhanh để ra khỏi vùng đỏ của boss. 
+Binh khí: bốn phôi mỗi dòng 
+
+ | Dòng  | Phôi chí mạng (Sơ)  | Phôi tốc độ (Trung)  | Phôi nặng (Trung)  | Phôi hiếm (Hậu) 
+ | Kiếm  | Thanh Phong Kiếm  | Lưu Vân Kiếm  | Huyền Thiết Trọng Kiếm  | Thất Tinh Cổ Kiếm 
+ | Đao  | Liệt Phong Đao  | Truy Vân Đao  | Khai Sơn Đại Đao  | Xích Long Cổ Đao 
+ | Trượng  | Thanh Mộc Trượng  | Lưu Thủy Trượng  | Huyền Băng Trọng Trượng  | Thái Huyền Cổ Trượng 
+ | Quyền  | Thiết Quyền Sáo  | Phong Lôi Quyền Sáo  | Bá Vương Quyền Sáo  | Kim Cang Cổ Quyền 
+ | Cung  | Liễu Diệp Cung  | Truy Phong Cung  | Bá Vương Cung  | Hậu Nghệ Cổ Cung 
+ | Quạt  | Thanh Phong Phiến  | Lưu Vân Phiến  | Thiết Cốt Phiến  | Ngự Phong Cổ Phiến 
+ | Bút  | Tiêm Phong Bút  | Lưu Vân Bút  | Đề Đấu Bút  | Long Hàm Cổ Bút 
+ | Liêm  | Huyết Nha Liêm  | Phong Ảnh Liêm  | Trảm Cốt Đại Liêm  | Huyết Ma Cổ Liêm 
+ | Hồn Phiên  | Tang Mộc Phiên  | U Phong Phiên  | Trấn Hồn Đại Phiên  | Cửu U Cổ Phiên 
+ | Châm  | Thiết Châm  | Phi Ảnh Châm  | Thực Cốt Trọng Châm  | Vạn Độc Cổ Châm 
+ | Phôi cho  | Công gốc thấp hơn một chút  | Đánh nhanh hơn  | Công gốc cao nhất, đánh chậm hơn  | Công gốc khá 
+ | Dòng gốc  | +chí mạng  | +% tốc đánh (Quạt, Bút: +% sát thương hệ của chiêu)  | +% sát thương lên tinh anh và boss  | +1 cấp mọi chiêu của dòng (trừ đòn thường) Binh khí quyết định bộ chiêu: mỗi phôi thuộc đúng một dòng. Quạt và Bút rơi ở mọi bậc như các dòng khác (Quạt từ 16/11, Bút từ 02/12); quạt bậc 3 còn đổi ở Ngự Phong Tông ( cách lấy quạt ). Bút là dòng hệ Mặc: chiêu Bút . Liêm, Hồn Phiên, Châm là ba dòng của ma tu (từ 06/12): chỉ ma tu cầm được, rơi ở các bản đồ Ma Vực, Bảo Khố cũng đổi được ( ba dòng Ma ). 
+Giới chỉ và hạng liên 
+
+ | Ô  | Phôi và dòng gốc 
+ | Giới chỉ  | Ngũ Hành Giới: Kháng Nguyên Tố · Kim Cương Giới: % Công · Huyết Ngọc Giới: hút huyết · Tịch Tà Giới: Kháng Ma Khí 
+ | Hạng liên  | Hộ Mệnh Liên: % sinh lực · Trấn Hồn Liên: Kháng Âm Hồn · Thiên Uy Phù: Kháng Thiên Uy · Linh Tuyền Liên: linh lực tối đa và hồi linh lực · Thông Huyền Liên: % sát thương chiêu Giới chỉ, hạng liên không có phôi Sơ / Trung / Hậu: mọi phôi rơi từ mọi cấp đồ. 
+Phôi cổ. Đồ cũ đã chuyển sang luật mới ( mục 15 ) và đồ được tặng sẵn (binh khí tân thủ, quà) mang Phôi cổ : giữ tên món, chỉ số như món cũ, không có dòng gốc . Vẫn dùng đá, gắn Ấn, cường hóa bình thường. 
+4 
+
+Thủ, Né, Hộ Thể: chọn phôi theo lối chơi 
+Ba loại phòng thủ chặn những thứ khác nhau. Bảng Nhân vật ( C ) cho biết Thủ của đạo hữu cắt được bao nhiêu đòn boss, tỉ lệ né và Hộ Thể tối đa. 
+
+Thủ Đồng Lân, Thiết Lân, Huyền Thiết 
+Cắt phần Vật lý của mỗi đòn: đòn nhỏ cắt nhiều, đòn to cắt ít, có trần. Hợp người đứng sát boss chịu đòn. Không cắt Nguyên tố, Ma Khí, Âm Hồn, Thiên Uy. 
+Né Bố, Dạ Hành, Ảnh Vân 
+Cơ hội né đòn đánh và đạn của quái. Không né chiêu vùng của boss, không né sát thương theo thời gian, Thiên Uy xuyên qua. Né đều đặn: vừa né liền mấy lần thì lần sau khó né hơn. 
+Hộ Thể Thanh, Đạo, Tử Phủ 
+Lớp khiên hiện trên thanh máu , đỡ trước sinh lực mọi loại sát thương trừ Ma Khí , đỡ cả đòn tính theo phần sinh lực. Một lúc không trúng đòn thì tự hồi. Có Hộ Thể thì thanh máu đóng khung băng xanh nhạt, ghi số còn lại và sáng lên khi đang hồi, đầy, vỡ ( xem hình ). 
+
+Né tính thế nào : tỉ lệ né = Né ÷ (Né + Chính xác của kẻ đánh) , tối đa 60% . Chính xác của yêu thú, boss và người chơi đi theo cảnh giới: Luyện Khí Sơ kỳ 2.000, mỗi kỳ ×1,19, mỗi đại cảnh giới gấp đôi (Sơ kỳ: Trúc Cơ 4.000, Kim Đan 8.000, Nguyên Anh 16.000). Ví dụ Né 8.000: trước quái Kim Đan Sơ kỳ né 50%, trước quái Nguyên Anh Sơ kỳ còn 33%; muốn chạm trần 60% cần Né gấp rưỡi Chính xác của đối thủ. Tinh anh mang dòng Chính xác có Chính xác gấp đôi. Vì vậy cùng một bộ đồ, lên vùng cảnh giới cao hơn thì né ít đi. Nguồn Né : phôi Né và dòng +Né trên áo, nón, hộ thủ, vân hài. Điểm "Né tránh" kiểu cũ (gốc của dòng binh khí, thú cưỡi, buff như Không Cốc U Lan, đồ Phôi cổ) cộng lại tối đa 40 điểm rồi đổi sang Né: nếu chỉ có chừng ấy điểm thì tỉ lệ né trước quái Trung kỳ cùng cảnh giới với mình đúng bằng số điểm. Né được : đòn đánh và đạn của quái, đòn thường của boss, chiêu của người chơi khác. Không né : vùng chiêu boss báo trước, sát thương theo thời gian, phản ứng ngũ hành. Né đều đặn chứ không hên xui: né 50% nghĩa là cứ khoảng hai đòn né một, không có chuỗi dài toàn trúng hay toàn né. Đòn đã né không làm Hộ Thể ngừng hồi. Chính xác của mình (cảnh giới, buff, dòng Chính xác trên binh khí, hộ thủ, hạng liên) chỉ có tác dụng khi đánh người: nó hạ tỉ lệ né của đối thủ theo đúng công thức trên; yêu thú và boss không né. Ví dụ kẻ đánh có Chính xác 20.000: người có Né 5.000 né 20%, Né 10.000 né 33%, Né 20.000 né 50%, phải có Né 30.000 mới chạm trần 60%. Chính xác cao chỉ làm tỉ lệ né thấp dần, không bao giờ đưa về 0. Bảng Nhân vật ( C ) ghi sẵn tỉ lệ né trước yêu thú cùng cảnh giới và trước yêu thú cao hơn một đại cảnh giới. 
+Điểm Né từ đâu ra : mỗi bậc đồ có một đơn vị Né , bằng một phần tám Chính xác của quái Trung kỳ cùng cảnh giới: bậc 1 (Luyện Khí) 297, bậc 2 (Trúc Cơ) 595, bậc 3 (Kim Đan) 1.189, bậc 4 (Nguyên Anh) 2.378, mỗi bậc gấp đôi. Né gốc của phôi = đơn vị × phần của ô (áo 100%, nón 45%, hộ thủ 35%, vân hài 35%) × phần của phôi (Sơ 70%, Trung 85%, Hậu 100%, phôi lai 60%). Né của món = Né gốc × cường hóa × (1 + các nguồn "% phòng thủ của món"), như phòng thủ của một món ; dòng +Né cộng thẳng vào sau. Điểm "Né tránh" kiểu cũ đổi thành Né = 8 đơn vị của cảnh giới mình × điểm ÷ (100 − điểm): 8 điểm bằng khoảng 0,7 đơn vị, 20 điểm bằng 2 đơn vị, 40 điểm (trần) bằng 5,3 đơn vị. Ví dụ ở Kim Đan: đủ bốn phôi Né Hậu, chưa cường hóa, là 2,15 đơn vị ≈ 2.557 Né, né 21% trước quái Kim Đan Trung kỳ (Chính xác 9.514); cả bốn món +10 là khoảng 5.063 Né, né 35%; muốn 60% cần 12 đơn vị ≈ 14.270 Né. 
+Phôi lai cho hai loại cùng lúc. Nón lai còn mang dòng gốc kháng riêng (Ma Khí, Âm Hồn, Thiên Uy): đáng giữ khi đi vùng có loại sát thương đó. 
+Bốn kháng : Kháng Nguyên Tố (ngũ hành, Thiêu, Độc…), Kháng Ma Khí, Kháng Âm Hồn, Kháng Thiên Uy (đòn theo phần sinh lực, Thiên Kiếp). Lên cảnh giới cao thì kháng bị phạt, phải bù bằng đồ; bảng Nhân vật ghi kháng sau phạt. 
+Đánh người (PvP) : mỗi dòng binh khí đánh người theo một hỗn hợp riêng, dòng nào cũng mang đủ năm loại nên Thủ và cả bốn kháng đều cắt được một phần đòn của mọi đối thủ (Vật lý · Nguyên tố · Ma Khí · Âm Hồn · Thiên Uy): Kiếm 30 · 20 · 10 · 10 · 30, Đao 35 · 20 · 25 · 10 · 10, Trượng 20 · 35 · 10 · 20 · 15, Quyền 45 · 15 · 20 · 10 · 10, Cung 30 · 25 · 10 · 10 · 25, Quạt 20 · 25 · 10 · 30 · 15, Bút 20 · 20 · 10 · 10 · 40, Liêm 35 · 10 · 35 · 10 · 10, Hồn Phiên 20 · 15 · 10 · 40 · 15, Châm 25 · 10 · 35 · 20 · 10; Phù 10 · 90, công pháp 20 · 80 (chiêu lôi / độc riêng vẫn kèm Thiên Uy / Ma Khí). Thiếu một kháng là nhận thêm khoảng 12–60% sát thương từ người chơi khác, tùy dòng họ cầm. Trước đòn và sát thương theo thời gian của người chơi, mọi kháng tối đa 50% (dòng Tà, Hồn Ấn nâng thêm bao nhiêu thì trần này lên bấy nhiêu, tối đa 55%); đánh quái và boss vẫn trần 75% (80%). Bảng Nhân vật ghi cả hai, ví dụ "92% (đánh quái 75%, đấu người 50%)". Xuyên Thủ: các nguồn nhân nhau, có lợi suất giảm, tối đa bỏ qua 50% Thủ. 
+Kháng của giáp (từ 16/11): mọi món giáp tự có kháng theo bậc, không cần dòng, đồ cũ cũng có. Áo và nón có hệ cho Kháng hệ đó : bậc 1 4%, Trúc Cơ 6%, Kim Đan 8%, mỗi bậc thêm 2% (bậc 9 20%); chỉ tính với đòn yêu thú và boss của hệ đó. Hộ thủ, vân hài (và áo, nón không hệ) cho Kháng Nguyên Tố : Trúc Cơ 3%, Kim Đan 4%, mỗi bậc thêm 1%. Tooltip món ghi dòng "Kháng của giáp". 
+Kháng của Quyền, Kiếm (Quyền từ 22/12): cầm Quyền trên tay được sẵn +15% Kháng Nguyên Tố, Ma Khí, Âm Hồn và Thiên Uy; Kim cang thể cộng thêm +10% cả bốn (cấp 10 khoảng +15%). Kiếm (từ 24/12): đang có Pháp Tướng thì +5% cả bốn (cấp 10 khoảng +7,7%). Cộng chung với kháng trên đồ, vẫn nằm dưới trần, tính cả khi đánh người. 
+Yêu thú đánh theo hệ của vùng : từ Trúc Cơ, một phần đòn của yêu thú là Nguyên tố theo hệ của nó, con không hệ thì theo hệ của bản đồ (Trúc Cơ 42%, Kim Đan trở lên 50%; Luyện Khí như cũ). Kháng âm làm phần đó đau hơn (−40% thì phần đó ×1,4), kháng dương làm nhẹ đi. Số sát thương nổi trên đầu có màu theo hệ của đòn. Bảng Nhân vật, ô Kháng Nguyên Tố, ghi hệ của vùng đang đứng và kháng với hệ đó. Hệ các vùng: Hỏa: Liệt Dương Sa Mạc, Long Uyên Phong, Địa Hỏa Ma Uyên, Huyết Nguyệt Cốc · Kim: Kim Sa Hạp Cốc, Vân Tiêu Phế Tông, Vong Hồn Cổ Thành, Phong Hồng Đạo, Vân Hải Thạch Lâm, Cổ Thần Chiến Trường · Mộc: Thiên Niên Cổ Lâm, Hắc Vụ Trạch, Lục Chướng Trạch, U Minh Trạch, Âm Thủy Động, Vạn Khuẩn Linh Quật, Tử Trúc Lâm · Thủy: Cửu U Chiểu, Ngọc Liên Trạch, Lạc Hà Khẩu, Hàn Băng Nguyên, Băng Phách Động · Thổ: Thạch Xà Lĩnh, Lam Tinh Hạp, Tinh Vẫn Khư. 
+Chiêu đặc trưng của boss : boss Kim Đan trở lên (boss bản đồ, boss tái hiện, world boss, Hộ Dược Yêu Vương) có một chiêu thuần một loại : Nguyên tố một hệ, Ma Khí, Âm Hồn hoặc Thiên Uy. Chiêu báo lâu hơn (×1,5, tối đa 1,5 s) và hiện thông báo tên chiêu cùng kháng cần có. Đứng trong vùng thì mất 70% sinh lực tối đa × (1 − kháng loại đó) : kháng −40% mất 98%, 0% mất 70%, +40% mất 42%, trần 75% mất 18%. Hộ Thể đỡ trước (trừ Ma Khí), Thủ và "−% sát thương từ boss" không giảm. Ra khỏi vùng thì không mất gì. Ví dụ: Sa Tặc Thủ Lĩnh (Hỏa Long Bạo, Hỏa), U Minh Quỷ Vương (Vạn Quỷ Triều Tông, Âm Hồn), Huyết Nguyệt Đọa Tiên (Huyết Phong Toàn, Ma Khí), Long Uyên Hắc Long (Long Uyên Trụy Địa, Thiên Uy). 
+Dòng kháng ra gấp đôi trên giáp và trang sức (áo, nón, hộ thủ, vân hài, giới chỉ, hạng liên) từ 16/11; pháp bảo giữ như cũ. Đánh người (PvP) không đổi: không theo hệ vùng, kháng hệ của áo / nón không tính. 
+Dòng +Thủ, +Né, +Hộ Thể chỉ ra trên phôi có loại phòng thủ đó; dòng "+% phòng thủ của món" nhân lên phòng thủ gốc của chính phôi. 
+Phòng thủ của một món (Thủ, Né, Hộ Thể ghi trên món) = phòng thủ gốc của phôi × cường hóa × (1 + tổng các nguồn "% phòng thủ của món"). Cường hóa: mỗi cấp thêm 8%, rồi nhân thêm 1% mỗi cấp (+10 là khoảng ×1,98); đồ Nguyên Anh tinh luyện Bản Thể nhân thêm đúng số phần trăm tinh luyện. Các nguồn "% phòng thủ của món" cộng với nhau rồi mới nhân : dòng "+% phòng thủ của món" (áo, nón, hộ thủ, vân hài; cấp I 10–14%, II 15–24%, III 25–34%, IV 35–49%, V 50–64%; đá Tinh Hoa Thuẫn thêm được dòng này), dòng ấy trong ô Uyên Văn, và Ấn gắn trên giáp: Kim Cương (Thủ), Phong Ảnh (Né), Huyền Quang (Hộ Thể), mỗi viên 3,6–15% tùy phẩm và độ tốt. Ví dụ: áo 100 Thủ gốc, +10, dòng 40%, Ấn Kim Cương 10% → 100 × 1,98 × 1,5 ≈ 297 Thủ. Phần trăm này chỉ nhân phòng thủ gốc của chính món đó, không nhân dòng +Thủ / +Né / +Hộ Thể cộng thẳng, không nhân món khác; phôi lai có hai loại thì nhân cả hai. Phôi cổ: nhân Thủ gốc cũ của món (có cường hóa). 
+5 
+
+Cấp đồ: quái nào rơi ra, rơi ở đâu 
+Cấp đồ là cảnh giới (kể cả kỳ) của con quái rơi ra món; boss cao hơn chính nó một kỳ. Cấp đồ chặn hai thứ: cấp cao nhất của dòng Linh tính và phôi nào rơi được. Đá chế tác cũng đọc cấp đồ của món, không đọc cảnh giới của người dùng. 
+
+ | Cấp đồ trong cảnh giới của món  | Dòng tới cấp  | Phôi giáp rơi được  | Phôi binh khí rơi được 
+ | Sơ kỳ (hoặc quái thấp hơn cảnh giới của món)  | III  | chỉ phôi Sơ  | chỉ phôi chí mạng 
+ | Trung kỳ  | IV  | Sơ, Trung  | chí mạng, tốc độ, nặng 
+ | Hậu kỳ, Viên mãn, hoặc quái cao hơn  | V  | Sơ, Trung, Hậu và phôi lai  | thêm phôi hiếm (Cổ Kiếm, Cổ Đao…) Không vượt trần của bậc: đồ bậc 1 tối đa cấp III, bậc 2 tối đa cấp IV , từ bậc 3 mới có cấp V. Cấp VI chỉ có từ Tà Hóa. 
+
+ | Nguồn  | Cấp đồ  | Ghi chú 
+ | Yêu thú  | đúng kỳ của con quái  | Ra cả đồ Thường. Đi bản đồ Hậu kỳ, Viên mãn của cảnh giới mình để có dòng cấp V và phôi Hậu. 
+ | Tinh anh  | đúng kỳ của con quái  | Ra đồ Tốt, Hiếm. 
+ | Boss (bản đồ, thế giới, bí cảnh, thú triều, sự kiện)  | cao hơn boss một kỳ  | Nơi rơi Cực phẩm ( mục 6 ) và đồ Truyền Kỳ ( mục 8 ). 
+ | Quái trong bí cảnh  | đúng kỳ của con quái  | Từ Tốt trở lên. 
+ | Rương bí cảnh, rương sự kiện Kết Đan, thưởng nhiệm vụ, cửa hàng  | Trung kỳ của bậc  | Rương sự kiện Kết Đan có thể ra Cực phẩm. 
+ | Bảo Khố (Chiến Lợi Bài)  | Trung kỳ của bậc  | Phôi Tốt 10 Bài, phôi Hiếm 15 Bài, chọn ô theo bậc của mình (cả Liêm, Hồn Phiên, Châm của ma tu); hàng khóa. Xem Boss . Hạ yêu thú thấp hơn cảnh giới mình vẫn rơi trang bị (bậc của con quái). Bảng nơi rơi theo bản đồ ở Bách khoa · Rơi đồ . 
+Đồ trắng chưa chắc là rác. Một món Thường nhưng phôi Hậu, dòng gốc cao, cấp đồ Hậu kỳ trở lên là nguyên liệu tốt để chế tác, đáng giữ hơn một món Tốt phôi Sơ cấp đồ thấp. 
+6 
+
+Phẩm: đếm số dòng 
+Phẩm của đồ mới luôn theo số dòng Linh tính chiến đấu đang có, tính lại sau mỗi viên đá, mỗi lần Tà Hóa, mỗi lần rèn. Dòng gốc, dòng Phúc Duyên và dòng Tà không tính. 
+
+ | Phẩm  | Số dòng  | Khi rơi 
+ | Thường (xám)  | 0  | chỉ có dòng gốc 
+ | Tốt (lam)  | 1–2  | 1 hoặc 2 dòng 
+ | Hiếm (vàng)  | 3–5  | 3 hoặc 4 dòng; dòng thứ 5 thêm bằng đá 
+ | Cực phẩm (cam)  | 6  | đủ 6 dòng, 3 Cương 3 Nhu, mọi dòng từ cấp II 
+ | Truyền Kỳ (đỏ, khung xoay)  | cố định  | dòng riêng của từng món, có dòng đỏ ( mục 8 ) Đồ Sử thi cũ được tính là Hiếm. 
+Cực phẩm 
+
+Cực phẩm là món đủ 6 dòng. Khi rơi, mọi dòng ít nhất cấp II. 
+Rơi từ : boss (bản đồ, thế giới, thú triều, Yêu Vương Tuần Sơn, boss Kim Đan, boss bí cảnh) và rương sự kiện Kết Đan. Quái thường, tinh anh không rơi Cực phẩm. 
+Làm ra : một món Hiếm 5 dòng thêm dòng thứ 6 bằng đá cũng thành Cực phẩm. Bỏ một dòng (Hóa Cốt…) thì món về Hiếm 5 dòng. Cách làm ở Chế tác . 
+Nhặt Cực phẩm từ bậc 3 trở lên thì cả máy chủ được báo. 
+Phẩm còn ảnh hưởng chỗ khác: cường hóa hỏng ở Cực phẩm tụt 2 nấc ( mục 10 ); rèn Cực phẩm lên bậc mới tốn hơn và chỉ giữ 5 dòng; tách Cực phẩm ra nhiều quặng hơn (nút Tất cả ở Tách đồ không chọn Cực phẩm, phải bấm riêng). 
+7 
+
+Dòng Linh tính: Cương và Nhu 
+Linh tính là các dòng ngẫu nhiên của món, chia hai bên như tiền tố và hậu tố: Cương (công, sinh lực, phòng thủ) và Nhu (chí mạng, tốc đánh, kháng, hồi phục, tiện ích). Có 41 dòng chung, thêm 4 dòng riêng của Quạt, 1 dòng riêng của Bút và 3 dòng riêng của ba dòng binh khí Ma. Ba dòng chỉ có trên đồ Nguyên Anh ở mục 16 . 
+
+Tối đa 3 dòng mỗi bên , cả món tối đa 6. Món Tốt tối đa 2 dòng. Một món không có hai dòng cùng loại. 
+Cấp dòng I tới V (VI chỉ từ Tà Hóa). Cấp cao hiếm hơn, và không vượt mức cấp đồ cho phép ( mục 5 ). Mỗi cấp có một khoảng số; giữ Alt trên tooltip để thấy khoảng đó. 
+Dòng phần trăm có cùng khoảng ở mọi bậc (chỉ cấp tối đa khác); dòng cộng điểm (+Công, +sinh lực, +Thủ, +Né, +Hộ Thể) lớn dần theo bậc. 
+Mỗi dòng chỉ ra ở một số ô (bảng bên). Chí mạng, tốc đánh, hồi chiêu, hút huyết, phản đòn, mỗi kháng… cộng chung mọi nguồn đều có trần; số trần xem ở bảng Nhân vật. Các dòng % sát thương (Công, hệ, chiêu, tinh anh/boss, hệ riêng) không còn trần chung từ 12/11; số của chúng theo ô: binh khí ×0,7, pháp bảo ×0,5. 
+"% sát thương hệ của chiêu" ăn theo hệ của chiêu đang dùng (cả Phong của Quạt): một dòng dùng cho mọi hệ. "% sát thương chiêu" áp cho chiêu của mọi dòng binh khí. 
+Dòng riêng của Quạt : "+% sát thương hệ Phong" ra trên quạt, giới chỉ và hạng liên (to hơn dòng "hệ của chiêu" một chút vì chỉ tính đòn hệ Phong; như mọi dòng % sát thương, không có trần chung). Ba dòng chỉ ra trên quạt, không bao giờ ra trên binh khí khác: "+% sát thương Phong Quyển", "+1 kẻ bị Phong Quyển cuốn" (hiếm, chỉ cấp IV–V) và "+% phạm vi chiêu Quạt". Phong Quyển cần kẻ địch đang mang trạng thái của người khác, nên hai dòng Phong Quyển mạnh nhất khi đi tổ đội. 
+Dòng riêng của Bút (từ 02/12): "+% sát thương hệ Mặc" ra trên bút, giới chỉ và hạng liên, cùng khoảng số với dòng hệ Phong của Quạt; chỉ tính đòn hệ Mặc (chiêu Bút). 
+Dòng riêng của ba dòng Ma (từ 06/12): dòng tăng sát thương hệ Huyết ra trên Liêm, hệ Âm trên Hồn Phiên, hệ Cổ trên Châm, cùng giới chỉ và hạng liên; cùng khoảng số với dòng hệ Phong, hệ Mặc; chỉ tính đòn đúng hệ đó. 
+Dòng một hệ ngũ hành (Kim, Hỏa, Thủy, Thổ, Mộc, mỗi hệ một dòng) chỉ ra trên giới chỉ và hạng liên, cùng khoảng số với các dòng trên, chỉ tính đòn đúng hệ đó. 
+
+ | Dòng  | Bên  | Ô ra được 
+ | +Công  | Cương  | B G R 
+ | +% Công  | Cương  | B R 
+ | +% sát thương hệ của chiêu  | Cương  | B R L 
+ | +% sát thương chiêu  | Cương  | B L 
+ | +% sát thương lên tinh anh và boss  | Cương  | B R L 
+ | +sinh lực  | Cương  | B N A G H R L 
+ | +% sinh lực  | Cương  | N A L 
+ | +Thủ · +Né · +Hộ Thể  | Cương  | N A G H 
+ | +% phòng thủ của món  | Cương  | N A G H 
+ | −% sát thương nhận từ tinh anh và boss  | Cương  | N A 
+ | Bỏ qua % Thủ của mục tiêu  | Cương  | B G 
+ | +% sát thương hệ Kim · Hỏa · Thủy · Thổ · Mộc (mỗi hệ một dòng)  | Cương  | R L 
+ | +% chí mạng  | Nhu  | B G R 
+ | +% sát thương chí mạng  | Nhu  | B G L 
+ | +% tốc đánh  | Nhu  | B G 
+ | −% hồi chiêu  | Nhu  | N G L 
+ | +% Kháng Nguyên Tố  | Nhu  | N A G H R L 
+ | +% Kháng Ma Khí · Kháng Âm Hồn  | Nhu  | N A H R L 
+ | +% Kháng Thiên Uy  | Nhu  | N A L 
+ | Hút huyết  | Nhu  | B G R 
+ | Hồi % sinh lực tối đa mỗi 5 s  | Nhu  | B A H R L 
+ | +% linh lực tối đa và hồi linh lực  | Nhu  | B N H R L 
+ | +% thời gian buff  | Nhu  | N H L 
+ | Phản đòn (cận chiến)  | Nhu  | A G 
+ | Kiên Tâm: bớt thời gian, tầng trạng thái phải chịu  | Nhu  | B N A H R 
+ | Hộ Thể hồi: chờ ngắn hơn, hồi nhanh hơn  | Nhu  | N A H L 
+ | Hạ yêu thú: hồi % sinh lực tối đa  | Nhu  | B A H R 
+ | Hạ yêu thú: hồi % linh lực tối đa  | Nhu  | N R L 
+ | +% tỉ lệ gây thêm một tầng trạng thái  | Nhu  | B G R 
+ | +% thời gian trạng thái gây ra  | Nhu  | B N H L 
+ | +% sát thương lên mục tiêu đang chịu trạng thái  | Nhu  | G R L 
+ | +% sát thương phản ứng ngũ hành  | Nhu  | N R L 
+ | Lấy lại % sát thương bị áp chế cảnh giới  | Nhu  | N L 
+ | Trúng đòn khi sinh lực dưới 35%: dựng khiên % sinh lực tối đa trong 4 s (30 s một lần)  | Nhu  | N A H 
+ | +% sát thương hệ Phong  | Cương  | Q R L 
+ | +% sát thương Phong Quyển  | Nhu  | Q 
+ | +1 kẻ bị Phong Quyển cuốn (chỉ cấp IV–V)  | Nhu  | Q 
+ | +% phạm vi chiêu Quạt  | Nhu  | Q 
+ | +% sát thương hệ Mặc  | Cương  | Bt R L 
+ | +% sát thương hệ Huyết · Âm · Cổ (mỗi hệ một dòng)  | Cương  | M R L Ô: B binh khí · Q chỉ quạt · Bt chỉ bút · M chỉ binh khí Ma đúng hệ (Liêm: Huyết, Hồn Phiên: Âm, Châm: Cổ) · N nón · A áo · G hộ thủ · H vân hài · R giới chỉ · L hạng liên. 
+Ô Phúc Duyên và dòng Tà 
+
+Ô Phúc Duyên : dòng farm 
+Mỗi món có một ô riêng , không chiếm chỗ Cương / Nhu, không tính vào phẩm. Món Tốt, Hiếm, Cực phẩm rơi ra có khi mang sẵn một dòng; đồ Thường thì không. 
+Tám dòng: +% tu vi nhận khi đánh quái, +% linh thạch rơi, +tầm nhặt ( cả Tự nhặt lẫn bấm tay ), +% cơ hội nhặt gấp đôi thảo dược và quặng, +% Căn Cơ nhận, +% tu vi bế quan, +% hiệu lực đan dược, +% tốc chạy (chỉ vân hài). 
+Phúc Duyên Thạch thêm dòng vào ô trống hoặc đổ lại dòng đang có, dùng cả trên đồ Thường. 
+
+Dòng Tà : dòng thứ bảy 
+Chỉ ra từ Tà Hóa . Chữ đỏ, ô cấp ghi "Tà". Không tính vào 6 dòng, không bị đá bỏ dòng lấy mất. 
+Năm dòng: +cấp một chiêu của dòng binh khí · chiêu vùng thêm mục tiêu và bán kính · hạ yêu thú có cơ hội làm mới hồi chiêu mọi chiêu · +% Công, sinh lực, Thủ · nâng trần mọi kháng. 
+Dòng hiếm của đồ cũ thành dòng Tà khi món sang luật mới. 
+Đổ dòng ở đâu? Mọi đá kéo thẳng lên món trong Hành trang, hoặc dùng ở thẻ Chế tác của Thợ rèn (mọi đá, Phù, Tinh Hoa có ô riêng, đếm cả hộp Chế tác): Khai Linh, Ngưng Linh, Thăng Phẩm, Điểm Kim, Phụ Linh, Tẩy Luyện, Hóa Cốt, Định Tính, Quy Nguyên, Tạo Hóa, Tinh Hoa, Phù và Tà Hóa Huyết Ngọc. Mỗi viên làm gì, rơi ở đâu, cách đi từ đồ trắng lên Cực phẩm: Chế tác . 
+8 
+
+Đồ Truyền Kỳ và dòng đỏ 
+Truyền Kỳ là đồ đỏ có khung xoay đỏ vàng. Mỗi món mang một dòng đỏ : một luật chơi bị bẻ, đọc một dòng là hiểu, thường có cái giá đi kèm. Nay có 97 món đỏ đánh số ( 52 món mặc , 36 Linh Văn đỏ , 9 Kinh Văn đỏ ) và 9 Thượng Cổ pháp bảo . Trước 16/11 là 36 món (14 món mặc, 22 Linh Văn đỏ) cùng 6 Thượng Cổ; đợt 16/11 thêm 32 món ( bảng cuối mục ). Nguyên Anh thêm 10 món, #66–#75 ( mục 16 ). Từ 26/11 tới 06/12 thêm #76–#97: Kinh Văn đỏ, đồ đỏ của Bút và Linh Văn đỏ của ba dòng Ma ( bảng cuối mục ). 14 món Truyền Kỳ mặc được trước 16/11 , theo thứ tự bảng dưới. 25 món mới ở bảng 16/11 . 
+
+Rơi ngẫu nhiên (từ 14/11): món đỏ rơi ra là bất kỳ Truyền Kỳ, Linh Văn đỏ hay Thượng Cổ pháp bảo nào hợp cảnh giới của mình, không theo boss. Boss có lượt đỏ (boss bản đồ, boss thế giới, Yêu Vương, boss tái hiện, boss sự kiện) xem ở tab Boss của cửa sổ Sự kiện; yêu thú, tinh anh trên bản đồ của các boss đó cũng rơi được nhưng cực hiếm (từ 04/12 còn hiếm hơn nhiều). 
+Hạng S, A, B ghi trên tooltip: hạng S hiếm nhất. 
+Ở boss (từ 30/11): lượt đệ nhất và kết liễu rất hiếm ra một món đỏ; lượt góp sức và lượt vô chủ cực hiếm (trước 30/11 dễ hơn nhiều). Góp sức là đánh đều tay tới lúc boss gục, cứ 10 giây ít nhất một đòn (từ 01/12). Phần lớn món đỏ là hạng A / B, hạng S ít hơn hẳn. Người ở đại cảnh giới thấp hơn boss: khó ra hơn. Người ở đại cảnh giới cao hơn boss thuộc Thiên Đạo hạ giới (đi Hộ đạo): không có lượt đỏ. Khí vận cao thì may hơn một chút ( Khí vận ). Xem thêm: Bách khoa · Đồ đỏ . 
+Thiện duyên : mỗi lượt boss không ra đồ đỏ cộng điểm (boss bản đồ +1; Yêu Vương, boss tái hiện, boss thế giới +2; boss sự kiện +3; Hộ đạo +1). Đủ 300 : lượt boss tới chắc chắn được một món đỏ ngẫu nhiên hợp cảnh giới (Truyền Kỳ, Linh Văn đỏ hoặc Thượng Cổ pháp bảo; không bao giờ là Vạn Đan Huyết Mạch Liên), rồi thanh trừ 300. Xem thanh ở Đồ giám (phím U) và bảng Nhân vật. 
+Ngoài dòng đỏ, mỗi món có vài dòng chỉ số lăn trong khoảng : cùng một món có bản đẹp, bản xấu. 
+Chế tác : chỉ dùng được Định Tính Thạch (đổ lại số các dòng trong khoảng) và Tà Hóa Huyết Ngọc (có thể nâng một dòng lên cấp Tà, có thể hỏng làm các dòng đổ lại kém hơn; dòng đỏ luôn giữ). Không rèn, không mở thêm ô Ấn. Riêng Vạn Đan Huyết Mạch Liên nhận thêm Huyết Tinh Thạch ( bên dưới ); đồ tân thủ (Kim Cô Quan, Bạch Y Vô Văn) không Tà Hóa được. 
+Nhặt được thì cả máy chủ được báo. Hành trang đầy thì món gửi vào thư. Truyền Kỳ thắng trong Tiên Khư vào thẳng túi, chết trong Khư không mất. 
+Món Truyền Kỳ có ô buff riêng trên màn hình khi đang có tác dụng, và người khác cũng thấy hiệu ứng. 
+
+ | Món  | Ô  | Hạng  | Dòng đỏ, nói gọn 
+ | Huyết Nguyệt Vô Thân Y  | Áo  | S  | Sinh lực tối đa còn 1, mọi sinh lực thành Hộ Thể, miễn Ma Khí. 
+ | Bất Động Minh Vương Giáp  | Áo  | A  | Thủ giảm cả Nguyên tố, Ma Khí, Âm Hồn (nửa hiệu lực). 
+ | Lưu Ảnh Hài  | Vân hài  | A  | Né được cả chiêu vùng và phép, đổi lại trần Né thấp hơn. 
+ | Thôn Thiên Giới  | Giới chỉ  | S  | Hút huyết không trần tỉ lệ, hồi cả Hộ Thể; không dùng được đan hồi sinh lực. 
+ | Nghịch Mệnh Liên  | Hạng liên  | B  | Kháng không bị phạt theo cảnh giới, đổi lại trần kháng thấp hơn. 
+ | Lưỡng Nghi Thần Binh  | Binh khí  | S  | Binh khí thuộc hai dòng: dùng thêm tối đa 2 chiêu của dòng thứ hai. 
+ | Đoạt Thời Luân  | Binh khí  | A  | Đòn thường không gây sát thương; mỗi đòn trúng rút hồi chiêu mọi chiêu. 
+ | Thiên Vương Hộ Pháp Khôi  | Nón  | A  | Boss, tinh anh gần đó quay sang đánh mình; nhận ít sát thương từ boss hơn. Tắt ở Tiên Khư, Công thành, PvP. 
+ | Định Tâm Tử Kim Quan  | Nón  | B  | Miễn khống chế (trừ kéo, đẩy của tuyệt sát); mỗi khống chế thành sát thương Thiên Uy lên mình. 
+ | Đoạt Phách Thủ  | Hộ thủ  | A  | Hạ một tinh anh thì nhận mọi mod tinh anh của nó trong 20 s, đoạt sức tinh anh ( xem dưới ). 
+ | Tu La Huyết Thủ  | Hộ thủ  | A  | Sinh lực không hồi quá một nửa; còn nửa máu trở xuống thì đánh và hồi chiêu nhanh hẳn. Từ 23/12 thanh máu đứng yên ở mức đó, không còn nhích lên tụt xuống làm hỏng việc mở rương, đào khoáng, câu cá. 
+ | Phiêu Miểu Vân Hài  | Vân hài  | B  | Đang di chuyển thì Hộ Thể hồi ngay, không phải chờ. 
+ | Thất Khiếu Linh Lung Giới  | Giới chỉ  | S  | Dùng được 3 Linh Văn đỏ khác tên cùng lúc thay vì 2. 
+ | Vạn Hồn Liên  | Hạng liên  | B  | Yêu thú mình hạ thành Âm Binh theo mình đánh giúp một lúc. Món nào cũng có thể rơi ở bất kỳ lượt đỏ nào hợp cảnh giới, không theo boss. Riêng trong Tiên Khư, Khư Chủ (Thái Hư Thủ Khư Chân Quân) và rương Khư vẫn rơi hai món của nó: Huyết Nguyệt Vô Thân Y và Thất Khiếu Linh Lung Giới (từ 16/11 rương Khư Chủ còn có thể ra Vạn Đan Huyết Mạch Liên). Câu chữ đầy đủ của dòng đỏ đọc trong tooltip. 
+
+Linh Văn đỏ. 36 viên (26 viên tới 16/11; #74, #75 ở Nguyên Anh; #90, #91 của Bút; #92–#97 của ba dòng Ma) không mặc mà khắc vào khiếu của một chiêu như Linh Văn thường; dòng đỏ của chúng đổi hẳn cách chiêu đó vận hành (Ngũ Hành Hỗn Nguyên, Lôi Đình Vô Tận, Phong Sơn Ấn, Nghịch Chuyển Quang Âm…). Mỗi chiêu chỉ một viên, mỗi nhân vật mang 2 viên khác tên (đeo Thất Khiếu Linh Lung Giới: 3). Cách khắc: Chế tác và Bách khoa · Khiếu và Linh Văn . 
+Mua bán. Mỗi món Truyền Kỳ là một món riêng với dòng của nó, rao ở Chợ, giao dịch tay hay đấu giá được nếu món không khóa. So bản của mình với bản trên Chợ bằng Alt . 
+Đoạt Phách Thủ: đoạt sức tinh anh 
+#29 Đoạt Phách Thủ (hộ thủ, hạng A): hạ một tinh anh thì nhận mọi mod tinh anh của nó trong 20 s , ví dụ mỗi đòn đặt Thiêu, +25% tốc đánh và tốc chạy, +50% Thủ, tiểu yêu theo đánh, Linh Tráo cho cả tổ đội. Ô buff trên màn hình ghi mod đang có và số giây còn lại. Đợt 16/11 không thêm món nào khác đoạt mod tinh anh. 
+#37 Vạn Đan Huyết Mạch Liên: đan ấn luôn bật 
+
+Vạn Đan Huyết Mạch Liên : hạng liên (dây chuyền), hạng S, cực hiếm . 
+Mỗi chiếc có 4 Đan Ấn , bốc ngẫu nhiên từ 12 Ấn ở bảng bên lúc rơi (có thể trùng nhau). Đeo vào là Ấn luôn có tác dụng , không cần uống đan. 
+Trùng thì mạnh lên : mỗi chiếc có một hệ số trùng riêng, 25–40%. Mỗi Ấn trùng tên (bản thứ hai trở đi) làm mọi Ấn trên món mạnh thêm một lần hệ số đó: một cặp trùng ×1,25–1,4; 4 Ấn giống hệt nhau tới ×2,2 . Mỗi Ấn vẫn có trần riêng. 
+Tắt trong Công thành, Tiên Khư và trận Võ Đài, giống buff đan. 
+Cái giá : đeo vào thì Đan độc luôn ít nhất 70 , nên mọi buff đan chỉ còn ×0,75. 
+Rơi ở đâu : chỉ từ boss lớn Long Uyên Hắc Long , Huyền Tinh Chu Mẫu , Tâm Ma , Cấm Thư Ma Quân (Tàng Kinh Các) và rương Khư Chủ (Tiên Khư). Trong các món hạng S, nó hiếm gấp 4 lần món khác. Không bao giờ ra từ Thiện duyên. 
+Huyết Tinh Thạch đổ lại 1 trong 4 Ấn (ngẫu nhiên, có thể ra lại Ấn cũ). Chỉ rơi ở bốn boss lớn trên (Long Uyên Hắc Long, Huyền Tinh Chu Mẫu, Tâm Ma, Cấm Thư Ma Quân), rất hiếm theo lượt quay loot; không bán ở đâu, giao dịch được, nằm trong Rương Chế Tác. 
+Định Tính Thạch trên món này chỉ đổ lại hệ số trùng , không bao giờ đổi Ấn. 
+
+ | Đan Ấn  | Tác dụng 
+ | Bá Vương  | +% Công 
+ | Huyền Giáp  | +% Thủ và thêm sinh lực 
+ | Ngưng Thần  | Hồi linh lực nhanh hơn 
+ | Thanh Tâm  | Trạng thái xấu trên mình ngắn hơn; mỗi 10 s tự giải 1 trạng thái 
+ | Cửu Chuyển  | Hồi sinh lực khi còn dưới 50% máu 
+ | Kim Tủy  | +chí mạng 
+ | Hỏa Linh  | +% sát thương hệ 
+ | Bích Thủy  | +% mọi kháng 
+ | Hậu Thổ  | +Hộ Thể, Hộ Thể hồi sớm hơn 
+ | Phong Hành  | +% tốc chạy; Lạnh không làm chậm 
+ | Cương Khí  | Giảm sát thương nhận từ tinh anh và boss 
+ | Thất Sắc  | Nâng trần mọi kháng Số của từng Ấn (sau hệ số trùng) ghi trong tooltip món; Ấn trùng hiện "×2", "×3"… 
+Đồ đỏ 16/11: 32 món mới 
+
+ | #  | Món  | Ô  | Hạng  | Dòng đỏ, nói gọn  | Cái giá, giới hạn 
+ | 37  | Vạn Đan Huyết Mạch Liên  | Hạng liên  | S  | 4 Đan Ấn luôn bật, Ấn trùng làm mọi Ấn mạnh thêm ( xem trên ).  | Cực hiếm. Đan độc luôn ≥ 70; tắt ở Công thành, Tiên Khư, Võ Đài. 
+ | 38  | Thiên Xảo Linh Lung Liên  | Hạng liên  | A  | Dòng của giới chỉ đang đeo ×1,6.  | Không có dòng riêng (chỉ dòng gốc). 
+ | 39  | Long Tuyền Hồ Lô Bào  | Áo  | B  | Uống hồi đan thì nổ 300% Công hệ Thủy trong 120 px, và 3 s giảm 15% sát thương nhận; mỗi 3 s một lần.  | Hồi đan hồi ít đi 20%. 
+ | 40  | Huyền Vũ Trì Huyết Liên  | Hạng liên  | A  | 30% sát thương nhận thành mất máu dần trong 4 s (PvP 15%).  | Phần mất dần vẫn có thể hạ bạn. 
+ | 41  | Cửu Thiên Lôi Kích  | Binh khí  | A  | Chí mạng gọi Thiên Lôi 220% Công + 1 tầng Tê, tối đa 2 lần/s.  | Công gốc ×0,9. 
+ | 42  | Linh Hải Phần Thiên  | Binh khí  | A  | +1% sát thương chiêu cho mỗi 1% linh lực tiêu trong 4 s, tối đa +60%.  | Chiêu tốn linh lực ×1,5. 
+ | 43  | Bàn Cổ Thần Giáp  | Áo  | S  | +1 000 sinh lực (ở bậc 3).  | Pháp bảo bản mệnh không xuất trận. 
+ | 44  | Quang Âm Đạo Bào  | Áo  | A  | Mọi chiêu −0,8 s hồi chiêu, tính sau sàn; 10% sát thương nhận hồi lại thành máu trong 4 s.  | Không dưới nửa hồi chiêu gốc, không dưới 1 s. 
+ | 45  | U Hồn Đạo Bào  | Áo  | B  | 40% sinh lực thành Hộ Thể.  | Ma Khí xuyên Hộ Thể. 
+ | 46  | Thiên Vũ Kim Quan  | Nón  | A  | Phòng thủ của nón ×2,5; +12 chí mạng, trần chí mạng 55.  | Không mặc được áo. 
+ | 47  | Hoàng Sa Mê Nhãn Khôi  | Nón  | B  | Kẻ địch trong 220 px bị Mù: 20% đòn trượt; bạn +5 chí mạng lên chúng.  | — 
+ | 48  | Kim Cô Quan  | Nón  | B  | +30% mọi kháng.  | Không dòng khác. Đồ tân thủ: chỉ cho người Luyện Khí. 
+ | 49  | Huyết Ảnh Thủ  | Hộ thủ  | A  | Hút huyết từ chí mạng hồi ngay, không theo trần 8% (tối đa 20%/s).  | Đòn không chí mạng không hút. 
+ | 50  | Tam Tài Thủ  | Hộ thủ  | B  | Mỗi 5 Lực +1% tốc đánh; mỗi 5 Trí +1% sát thương hệ.  | — 
+ | 51  | Truy Phong Lữ Hài  | Vân hài  | B  | +12% tốc chạy, không bị làm chậm.  | Đồ tân thủ, rơi ở mọi bậc. 
+ | 52  | Đạp Vân Thần Hành Ngoa  | Vân hài  | A  | Mỗi 200 px đi được +3% sát thương, tối đa 10 tầng.  | Đứng yên 1,5 s mất hết; trúng đòn mất 2 tầng. 
+ | 53  | Vạn Độc Quy Tông Giới  | Giới chỉ  | A  | Mọi hệ thành Mộc; mọi trạng thái thành Độc, chồng tới 10 tầng.  | Không kích được phản ứng. 
+ | 54  | Kính Tượng Giới  | Giới chỉ  | A  | Chép dòng của hạng liên đang đeo, 60% hiệu lực.  | Không có dòng riêng. 
+ | 55  | Huyền Băng Toái Ngọc Giới  | Giới chỉ  | B  | Kẻ có từ 3 tầng Lạnh của bạn mà chết thì vỡ băng, gây 15% máu tối đa của nó; Lạnh +1 tầng tối đa.  | — 
+ | 56  | Bách Binh Giới  | Giới chỉ  | B  | Khi chiến đấu, thuần thục mọi dòng binh khí ít nhất 70% dòng cao nhất.  | — 
+ | 57  | Tam Thanh Ngọc Bội  | Hạng liên  | A  | +7 Lực, +7 Thể, +7 Trí, tính như điểm tiềm năng.  | Tắt ở Tiên Khư, Công thành. 
+ | 58  | Ngũ Hành Đồng Quy Liên  | Hạng liên  | A  | Mọi kháng nâng lên bằng kháng cao nhất, mỗi kháng tối đa +15.  | Trần kháng còn 70%. 
+ | 59  | Thiên Thư Ngọc Giản  | Hạng liên  | S  | +2 cấp cho một chiêu ghi trên món, vượt trần tới cấp 12.  | PvP chỉ +1. 
+ | 60  | Song Tu Đạo Tâm Bội  | Hạng liên  | B  | Tính là Chuyên tu dù có phụ tu: nội tại ×1,3.  | Chuyên tu thật vẫn ×1,5. 
+ | 61  | Bạch Y Vô Văn  | Áo  | B  | Mọi chiêu thêm ô Linh Văn thứ 4 khi mặc, ngoài 3 khiếu (khai khiếu không đổi; luật Linh Văn như khiếu thường, cả Linh Văn đỏ). Cởi áo: Linh Văn trong ô tự về Hành trang (từ 23/12), mặc lại thì khắc lại.  | Áo không phòng thủ. Đồ tân thủ: chỉ bậc 1–2. 
+ | 62  | Lôi Ứng Thiên Cơ  | Linh Văn đỏ  | A  | Chí mạng của chiêu khác tự tung chiêu này lên mục tiêu, 75% sát thương.  | Không tự tung được; chờ ít nhất 70% hồi chiêu của nó (tối thiểu 0,7 s). 
+ | 63  | Ảnh Độn Phản Kích  | Linh Văn đỏ  | B  | Né được đòn thì chiêu tự tung lên kẻ vừa đánh, 80% sát thương.  | Mỗi 1 s một lần. 
+ | 64  | Thiên Lý Hành Vân  | Linh Văn đỏ  | B  | Mỗi 250 px đi được, chiêu tự tung tại chỗ, 70% sát thương. Chiêu tụ lực tung ra luôn đầy lực.  | Chiêu tụ lực: lần sau cách lần trước ít nhất bằng thời gian tụ đầy. 
+ | 65  | Hồn Khế Ngự Linh  | Linh Văn đỏ  | A  | Dùng chiêu là triệu Linh Khôi (tối đa 3), mỗi con tung chiêu đó mỗi 4 s, 32% sát thương.  | Không tự tung chiêu đó nữa. 
+ | TC 7  | Tử Kim Hồng Hồ Lô  | Thượng Cổ  | A  | Gom hồn; đủ 24–30 hồn thì khi dưới 40% máu tự hồi 35% và giải trạng thái.  | — 
+ | TC 8  | Chiêu Hồn Phiên  | Thượng Cổ  | B  | Mỗi 4–6 s gọi một Hồn Binh, tối đa 3, 40% uy lực.  | Pháp bảo không tự đánh. 
+ | TC 9  | Bát Quái Tử Kim Kính  | Thượng Cổ  | A  | Đồng đội trong 300 px +6–10% sát thương, +5% kháng.  | Bản thân không nhận. "Hồi đan" là đan hồi sinh lực, linh lực. Thượng Cổ (TC) không mặc mà dung luyện vào bản mệnh: xem Pháp bảo . Số đầy đủ và luật đánh người (PvP) đọc trong tooltip. 
+Đồ đỏ từ 26/11: Kinh Văn đỏ, đồ của Bút, Linh Văn đỏ của ba dòng Ma (#76–#97) 
+
+Kinh Văn đỏ (#76–#78, 26/11; #84–#89, 01/12) không khắc vào chiêu mà vào khiếu của một quyển công pháp , mỗi quyển một viên; chung trần Linh Văn đỏ mỗi nhân vật và luật một món một tên. #84–#89 chỉ khắc vào quyển Bút (Tứ Quân Tử Họa Phổ, Giang Sơn Như Họa Kinh). Rơi ở đất Nguyên Anh từ bảng đỏ chung (như #74, #75; #84–#89 mỗi viên nửa trọng số), có trong Truyền Kỳ Bảo Hạp. Xem Bách khoa · Kinh Văn đỏ . 
+Đồ mặc của Bút (#79–#83, 01/12): chỉ tác dụng với chiêu Bút (chiêu dòng Bút và chiêu của Tứ Quân Tử, Giang Sơn), không khóa theo binh khí. Rơi ở Yêu Vương ghi trong bảng (cả yêu thú trên bản đồ của nó), và từ lượt đỏ ngẫu nhiên khi đồ rơi từ bậc 3 (Kim Đan) trở lên. 
+Linh Văn đỏ của Bút (#90, #91, 03/12) khắc vào đúng một chiêu Bút như Linh Văn đỏ thường. 
+Linh Văn đỏ của ba dòng Ma (#92–#97, từ 06/12): Liêm, Hồn Phiên, Châm mỗi dòng hai viên, khắc vào đúng một chiêu như Linh Văn đỏ thường, kèm dòng tăng sát thương của chính chiêu đó. Rơi từ bảng đỏ chung ở mọi cảnh giới. Hai boss phe Tiên ở Tiên Ma Chiến Trường mà chỉ ma tu đánh được (Trấn Ma Thiên Tướng, Thanh Loan Hộ Giới) cũng có lượt đỏ. 
+
+ | #  | Món  | Ô  | Hạng  | Dòng đỏ, nói gọn  | Giới hạn, nơi rơi riêng 
+ | 76  | Ngũ Hành Luân Chuyển  | Kinh Văn đỏ  | A  | Chiêu công pháp khác hệ chiêu công pháp vừa dùng (trong 6 s) +10–16% sát thương; hệ trước sinh ra hệ này thì phần tăng thêm 30–50%.  | Chỉ chạy khi quyển là chủ tu. 
+ | 77  | Hộ Đạo Kinh Luân  | Kinh Văn đỏ  | B  | Mỗi lần dùng chiêu của quyển: +1 Kinh Luân (tối đa 5, giữ 6 s), mỗi cái −3–4% sát thương nhận. Dưới 30% sinh lực thì tiêu hết, mỗi cái hồi 4–6% sinh lực.  | Hồi 30 s; lên người chơi một nửa. 
+ | 78  | Vô Tự Thiên Thư  | Kinh Văn đỏ  | S  | Dùng chiêu của quyển thì các chiêu khác của quyển bớt 45–60% hồi chiêu còn lại; chiêu của quyển −10–20% linh lực.  | Tối đa 2 lần mỗi giây, không dưới nửa hồi chiêu; PvP một nửa. 
+ | 79  | Thần Bút Mã Lương  | Hạng liên  | S  | 20% số lần dùng chiêu Bút: 0,4 s sau chữ được viết lại tại chỗ cũ, 50% sát thương, không tốn linh lực.  | Không gây lại trạng thái; PvP một nửa. Oán Kiếm Vương. 
+ | 80  | Ngũ Sắc Mặc Hoàn  | Giới chỉ  | S  | Mỗi loại trạng thái Bút trên mục tiêu (Độc, Lạnh, Vỡ giáp, Tê) +7% sát thương chiêu Bút (tối đa +28%); đủ cả 4 thì phản ứng nổ +50%.  | PvP một nửa. Hoàng Sa Thi Tôn. 
+ | 81  | Đoan Khê Cổ Nghiên  | Giới chỉ  | A  | Lạnh, Vỡ giáp của chiêu Bút +1 tầng; đóng băng do chiêu Bút vỡ ra khi hết: 40% Công hệ Thủy trong 60 px.  | Tối đa 8 mục tiêu; PvP một nửa. Thạch Giáp Thú Vương. 
+ | 82  | Mặc Long Quan  | Nón  | A  | Chiêu Bút nổ Tê mạnh hơn 20%; Dẫn điện do chiêu Bút gây lan thêm tới 2 kẻ gần nhất.  | PvP một nửa. Liệt Dương Hạt Vương. 
+ | 83  | Thiên Thu Tuyên Chỉ Bào  | Áo  | B  | Bị đánh trúng: 12% viết chữ Hộ, khiên 8% sinh lực tối đa trong 4 s; mỗi chiêu Bút dùng giảm hồi 1 s.  | Hồi 12 s; PvP khiên một nửa. Độc Thiềm Vương. 
+ | 84  | Mặc Ảnh Hồi Âm  | Kinh Văn đỏ (quyển Bút)  | S  | Chiêu gây sát thương của quyển có 50–70% tự viết lại sau 1 s tại chỗ cũ, 35–45% sát thương, không tốn linh lực.  | Không gây lại trạng thái; PvP một nửa. 
+ | 85  | Ngũ Sắc Hỗn Mặc  | Kinh Văn đỏ (quyển Bút)  | S  | Đòn của quyển thêm 1 tầng trạng thái của quyển Bút kia đang vận và 1 tầng Lạnh khi cầm Bút; +4–6% sát thương mỗi trạng thái Bút trên mục tiêu, phản ứng +20–35%.  | Mỗi kẻ 1 lần mỗi giây; PvP một nửa. 
+ | 86  | Bút Linh Phân Thân  | Kinh Văn đỏ (quyển Bút)  | A  | Dùng chiêu của quyển thì một cây bút linh quang đứng lại 15 s (thêm 2–5 s), tự viết lại chiêu đó mỗi khi hồi xong.  | Tối đa 1 bút; tắt ở Tiên Khư, Công thành. 
+ | 87  | Mặc Trì Vô Biên  | Kinh Văn đỏ (quyển Bút)  | A  | Độc của quyển chồng tới 12–20 tầng; Lạnh, Vỡ giáp, Tê của quyển trần 7; trạng thái của quyển lâu thêm 10–20%.  | Lên người chơi trần vẫn 5. 
+ | 88  | Lạc Khoản Thiên Thành  | Kinh Văn đỏ (quyển Bút)  | B  | Mỗi lần chí mạng, chiêu hồi ngắn nhất của quyển tự viết lên mục tiêu, 55–64% sát thương, không tốn linh lực.  | Chờ ít nhất 60–70% hồi chiêu (tối thiểu 0,7 s); PvP một nửa. 
+ | 89  | Văn Phòng Tứ Bảo Ấn  | Kinh Văn đỏ (quyển Bút)  | A  | Quyển Bút kia đang phụ tu, và binh khí Bút đang cầm: mỗi thứ cho chiêu của quyển +3–4% sát thương, −2–3% hồi chiêu.  | Chỉ khi quyển là chủ tu; PvP một nửa. 
+ | 90  | Vạn Bút Tề Phát  | Linh Văn đỏ  | B  | Ngự Bút Phá Không Chưởng thêm 2–4 bút, mỗi bút một kẻ; bút thừa giáng chưởng thứ hai (40%) lên kẻ đã trúng.  | Tối đa 16 bút. Bạch Cốt Tướng Quân. 
+ | 91  | Thập Phương Bút Phong  | Linh Văn đỏ  | A  | Bát Hoang Bút Phong thêm 2–4 nan; kẻ địch trong 110 px quanh bạn luôn trúng.  | Tối đa 12 nan, 20 kẻ. Độc Thiềm Vương. 
+ | 92  | Huyết Luân Phệ Nguyệt  | Linh Văn đỏ  | A  | Huyết Luân Trảm (Liêm): mỗi lượt chém trúng thêm 1–2 tầng Xuất Huyết; chiêu +15–25% sát thương.  | Tối đa 3 tầng mỗi lượt, chồng vẫn tối đa 5. Huyết Nguyệt Đọa Tiên. 
+ | 93  | Huyết Hà Đảo Quyển  | Linh Văn đỏ  | B  | Huyết Hà Trảm (Liêm): sáu vòng sóng máu chạy xa thêm 20–40%; chiêu +15–25% sát thương.  | Trấn Ma Thiên Tướng. 
+ | 94  | Câu Hồn Đoạt Phách  | Linh Văn đỏ  | A  | Hồn Thương Đột Kích (Hồn Phiên): hồn bộ binh đầu tiên lao vào mỗi kẻ gây thêm 1 tầng Nhiếp Hồn; chiêu +15–25% sát thương.  | Tối đa 2 tầng mỗi lần. Cửu U Câu Hồn Sứ. 
+ | 95  | Bách Quỷ Liên Tiễn  | Linh Văn đỏ  | B  | Âm Tiễn Liên Xạ (Hồn Phiên): mỗi cung binh bắn thêm 1–2 mũi, mỗi mũi một loạt; đội cung đứng lâu thêm 0,8 s mỗi loạt; chiêu +15–25% sát thương.  | Tối đa 9 loạt. Thanh Loan Hộ Giới. 
+ | 96  | Vạn Châm Quy Tông  | Linh Văn đỏ  | A  | Mãn Thiên Hoa Vũ (Châm): thêm 2–4 châm, mỗi châm thêm một kẻ địch; chiêu +15–25% sát thương.  | Tối đa 16 châm, mỗi kẻ vẫn tối đa 3 châm. Độc Thiềm Vương. 
+ | 97  | Thực Cốt Tán Vụ  | Linh Văn đỏ  | B  | Thực Cốt Yên (Châm): đám khói độc lan rộng thêm 10–30%; chiêu +15–25% sát thương.  | Số kẻ mỗi nhịp như cũ. Trấn Ma Thiên Tướng. Số ở bậc 3 (Kinh Văn đỏ ở bậc 4), lăn trong khoảng như mọi đồ đỏ. Câu chữ đầy đủ đọc trong tooltip. 
+Rơi đồ đỏ từ 16/11 
+
+Mỗi lượt quay loot ở boss có bảng đỏ: xem đầu mục (từ 30/11: rất hiếm ở lượt đệ nhất, kết liễu; cực hiếm ở lượt góp sức, vô chủ). Hạng S ít hơn hẳn hạng A / B. 
+Món rơi ra bốc ngẫu nhiên trong mọi món đỏ hợp cảnh giới của người nhận, không theo boss. 
+5 boss mới có bảng đỏ : Bạch Cốt Tướng Quân, Vạn Niên Ngưu Ma (Hồn Thú Luyện Khí), Độc Thiềm Vương, Đà Trư Vương (thú triều), Xích Mục Lang Vương (thêm đồ tân thủ). 
+Đồ tân thủ chỉ rơi cho đúng bậc: Kim Cô Quan cho người Luyện Khí, Bạch Y Vô Văn cho bậc 1–2, Truy Phong Lữ Hài mọi bậc. 
+Vạn Đan Huyết Mạch Liên chỉ rơi ở bốn boss lớn (Long Uyên Hắc Long, Huyền Tinh Chu Mẫu, Tâm Ma, Cấm Thư Ma Quân) và rương Khư Chủ, không từ Thiện duyên ( xem trên ). 
+Không bán đồ đỏ hay Đan Ấn bằng Tiên Thạch. 
+9 
+
+Ấn và Hồn Ấn 
+Ấn là vật phẩm gắn vào ô Ấn của món. Mỗi loại Ấn có một tác dụng khi gắn binh khí và một tác dụng khác khi gắn giáp hoặc trang sức. Gắn ngay trong Hành trang, không cần Thợ rèn, không tốn phí; gắn rồi không tháo được . 
+Ô Ấn 
+
+ | Ô  | Tối đa  | Khi rơi 
+ | Binh khí, áo  | 2  | có thể có 0, 1 hoặc 2 ô 
+ | Nón, hộ thủ, vân hài  | 1  | có thể có 0 hoặc 1 ô 
+ | Giới chỉ, hạng liên  | 1  | luôn 0 ô; chỉ mở bằng Khai Ấn Thạch Đồ Thường rơi ra không có ô; phẩm càng cao càng dễ có ô. Tà Hóa có thể cho thêm một ô vượt tối đa. 
+
+Khai Ấn Thạch mở thêm 1 ô, tới tối đa của ô đó. 
+Mảnh Khai Ấn : đủ 10 mảnh trong Hành trang thì tự ghép thành 1 Khai Ấn Thạch. Có từ tách đồ ở Thợ rèn, và Thợ rèn bán 2 mảnh mỗi ngày , giá 2.000 linh thạch một mảnh. 
+Đồ đang mặc hiện cột ô Ấn dọc mép ô đồ trong Hành trang; rê chuột lên từng ô để xem Ấn trong đó. 
+Mười loại Ấn 
+
+ | Ấn  | Gắn binh khí  | Gắn giáp, trang sức 
+ | Ngũ Hành  | +% sát thương hệ của chiêu  | +% Kháng Nguyên Tố 
+ | Kim Cương  | +% Công  | +% Thủ của món (cần phôi có Thủ) 
+ | Phong Ảnh  | +% tốc đánh  | +% Né của món (cần phôi có Né) 
+ | Huyền Quang  | +chí mạng  | +% Hộ Thể của món (cần phôi có Hộ Thể) 
+ | Huyết Ngọc  | +hút huyết  | +% sinh lực 
+ | Trấn Ma  | +% sát thương lên tinh anh / boss  | +% Kháng Ma Khí 
+ | Tịnh Hồn  | −% hồi chiêu  | +% Kháng Âm Hồn 
+ | Thiên Uy  | +% sát thương chí mạng  | +% Kháng Thiên Uy 
+ | Cộng Hưởng  | +% sát thương phản ứng  | +Kiên Tâm và kháng mọi trạng thái 
+ | Linh Tuyền  | +% linh lực và hồi linh lực  | Hộ Thể hồi nhanh hơn Ấn gắn vào món không có loại phòng thủ nó cần thì tooltip ghi "không có tác dụng trên món này". 
+
+Phẩm Ấn : Hạ, Trung, Thượng (tên ghi luôn, ví dụ Ấn Kim Cương Trung ). Phẩm sau mạnh hơn hẳn phẩm trước. Ấn không ghép lên phẩm được. 
+Nhìn ô là biết phẩm (từ 13/11): Ấn vẽ thành con dấu đá có núm như Ấn cũ (Hồn Ấn là đại ấn đai vàng), không còn lẫn với Linh Văn tròn dẹt. Ô của Ấn và Linh Văn có 1 / 2 / 3 hạt kim cương ở góc trên trái cho Hạ / Trung / Thượng; ô Trung nền xanh, ô Thượng nền vàng có góc sáng. Linh Văn thường tính là Hạ, Linh Văn thượng phẩm là Thượng. Tên Ấn, Linh Văn trong tooltip cũng tô màu theo phẩm. 
+Độ tốt : mỗi viên lăn số riêng lúc rơi (tooltip ghi "Độ tốt: …"); gắn vào món vẫn giữ đúng độ tốt đó. Định Tính Thạch lăn lại độ tốt của Ấn chưa gắn (có thể ra thấp hơn, tốn phí linh thạch). 
+Rơi từ : tinh anh, boss và rương. Từ 06/12 yêu thú thường (cả trong bí cảnh) rất hiếm khi rơi Ấn. Quái bậc càng cao càng dễ ra phẩm cao; tinh anh và boss ra phẩm cao hơn quái thường. Ấn là món riêng từng viên, rao bán ở Chợ được. 
+Bậc đồ thấp nhất : tooltip Ấn ghi "Phẩm … · gắn lên đồ bậc … trở lên". Ấn Hạ, Trung gắn từ đồ bậc 1; Ấn Thượng từ đồ bậc 2 (Trúc Cơ). Hàng trên: Ấn mới hình con dấu đá, phẩm Hạ (1 hạt), Trung (2 hạt, nền xanh), Thượng (3 hạt, nền vàng). Hàng dưới: Linh Văn thường và thượng phẩm. 
+Hồn Ấn 
+
+Sa Tặc Hồn Ấn Sa Tặc Thủ Lĩnh Binh khí: chí mạng gây Vỡ giáp. Giáp: tăng Thủ toàn thân. 
+U Minh Hồn Ấn U Minh Quỷ Vương Giáp: một phần sát thương Âm Hồn nhận hồi lại thành linh lực. 
+Huyết Nguyệt Hồn Ấn Huyết Nguyệt Đọa Tiên Binh khí: +1% hút huyết. Giáp, trang sức: +4% sinh lực. Cả hai: hút huyết dư khi sinh lực đầy hồi Hộ Thể. 
+Hắc Long Hồn Ấn Long Uyên Hắc Long Giáp: nâng trần Kháng Nguyên Tố. 
+Tinh Long Hồn Ấn Thanh Tiêu Tinh Long Giáp: Hộ Thể bắt đầu hồi sớm hơn. 
+
+Hồn Ấn chỉ rơi từ đúng boss của nó, luôn là phẩm Thượng, mỗi món tối đa 1 Hồn Ấn , gắn từ đồ bậc 2. Gắn như Ấn thường. 
+Gắn Ấn, gắn đè, lấy lại 
+Kéo Ấn lên món Trong Hành trang, cả món đang mặc; hoặc chuột phải Ấn rồi bấm vào món. Điện thoại: chạm Ấn hai lần rồi chạm món. Viền xanh là gắn được. 
+Vào ô trống Ấn vào ô trống đầu tiên, không tốn linh thạch. 
+Hết ô: gắn đè Chọn ô muốn thay. Game hỏi lại: "… sẽ mất. Gắn …?" Ấn cũ trong ô đó mất hẳn. 
+Muốn lấy giá trị lại Tách món ở Thợ rèn: mỗi ô ra 1 Mảnh Khai Ấn (ô trống cũng tính), Ấn đang gắn cho thêm mảnh. Ấn mất. 
+
+ | Thứ trong ô khi tách đồ  | Mảnh Khai Ấn thêm 
+ | Ô trống  | 0 (chỉ 1 mảnh của ô) 
+ | Ấn Hạ · Trung · Thượng  | 1 · 2 · 4 
+ | Hồn Ấn  | 6 
+ | Ấn cũ · Ấn cũ bí cảnh  | 1 · 2 Thẻ Tách đồ của Thợ rèn có nút Giữ Ấn : chọn loại Ấn muốn giữ thì món có Ấn đó không bị chọn khi tách hàng loạt. Chi tiết tách đồ: Chế tác . 
+Gắn Ấn tốt vào món sắp thay là phí. Ấn không tháo được, và món Tà Hóa vẫn bị gắn đè như thường. Gắn Ấn Thượng, Hồn Ấn vào món định mặc lâu (phôi Hậu, cấp đồ cao, dòng ưng ý). 
+10 
+
+Cường hóa +1 tới +15 
+Kéo Quặng cùng bậc với món lên món trong Hành trang (hoặc dùng thẻ Cường hóa của Thợ rèn): mỗi lần là một lần thử lên nấc kế. Quặng bậc trên kéo lên món bậc dưới là rèn , không phải cường hóa. 
+
+Mỗi nấc tăng chỉ số gốc của ô và phòng thủ gốc của phôi. Binh khí còn tăng sát thương cuối của mọi đòn; giáp và trang sức tăng thêm sinh lực, Thủ. Tooltip ghi dòng xanh "Cường hóa +N: …". 
++1 tới +6 chắc thành. Từ +7 có thể hỏng: mất vật liệu, giữ nấc. Từ +9 hỏng có thể tụt 1 nấc , càng lên càng dễ tụt; từ +12 hỏng là tụt. Món Cực phẩm tụt 2 nấc. 
+Ở nấc có thể hỏng, hộp xác nhận ghi tỉ lệ thành của lần thử và hỏng thì tụt mấy nấc. Thẻ Cường hóa của Thợ rèn có cả thang +1…+15 ghi tỉ lệ từng nấc (nấc có thể tụt viền đỏ) và phí từng nấc. 
+Hộ Khí Phù : hỏng thì không tụt. Kéo Quặng trong Hành trang thì ở nấc có thể tụt, hộp hỏi lại cho chọn dán phù; ở Thợ rèn thì tick ô Dán Hộ Khí Phù một lần, game nhớ cho cả tài khoản. Phù mất dù thành hay bại. Cửa hàng Tiên Thạch bán 5 Tiên Thạch một lá. 
+Thần sa cần từ +12; boss thế giới và bí cảnh rơi, Cửa hàng Tiên Thạch bán 5 Tiên Thạch (3 hạt mỗi tuần). 
+Đồ bậc 2 (Trúc Cơ) cần thêm Địa bảo (loại nào cũng được) từ +7. 
+Đồ Tà Hóa và đồ Truyền Kỳ vẫn cường hóa được. Rèn món lên bậc mới thì cường hóa về +0; số của các dòng giữ như cũ, nên dòng cộng điểm (+Công, +sinh lực…) nằm dưới khoảng của bậc mới cho tới khi Định Tính ( Chế tác · Rèn ). 
+
+ | Lên nấc  | Quặng  | Linh thạch  | Thêm 
+ | +1 … +6  | 1  | 50 × bậc × nấc  | — 
+ | +7 · +8  | 1  | 350 · 400 × bậc  | bậc 2: 1 Địa bảo 
+ | +9  | 2  | 675 × bậc  | bậc 2: 2 Địa bảo 
+ | +10  | 2  | 1.000 × bậc  | bậc 2: 4 Địa bảo 
+ | +11  | 3  | 1.650 × bậc  | bậc 2: 6 Địa bảo 
+ | +12 · +13 · +14 · +15  | 4  | 2.400 · 2.600 · 2.800 · 3.000 × bậc  | 4 Thần sa; bậc 2: 8 Địa bảo Vật liệu mỗi lần thử. Ví dụ món bậc 3 lên +10: 2 Quặng bậc 3 và 3.000 linh thạch mỗi lần. Tỉ lệ từng nấc: Bách khoa · Cường hóa . 
+11 
+
+Bộ trang bị (từ 17/11) 
+Chín bộ: sáu bộ hệ và ba bộ Ma (từ 06/12). Mỗi bộ = binh khí của dòng + áo + nón cùng bộ (thêm bộ riêng của Bút, Văn Phòng Tứ Bảo, ở hàng cuối bảng). Mỗi bộ có hai hiệu ứng riêng: bộ 2 món dùng được với mọi binh khí, bộ 3 món cần binh khí của dòng. Tên món hiện tên phôi; tooltip ghi "Bộ … · cấp (n/3)" và hai hiệu ứng, cái đang bật thì xanh. 
+
+ | Bộ  | Binh khí  | Bộ 2 món  | Bộ 3 món 
+ | Canh Kim Kiếm Cốt 
+Kim  | Kiếm  | Kiếm Cương Hộ Thân : mỗi 5 s, đòn đầu tiên trúng bạn bị đỡ −35% và phản một luồng kiếm cương 80% Công hệ Kim + 1 tầng Tê.  | Đoạn Hồn : chiêu Kiếm chém đứt yêu thú còn ≤ 15% sinh lực (+1% mỗi tầng Tê, tối đa +5%; tinh anh một nửa); chém đứt thì Kiếm Cương sẵn sàng ngay, hồi 2% linh lực. Boss dưới 50% sinh lực nhận thêm 1% từ chiêu Kiếm cho mỗi 1% máu đã mất, tới +30%. 
+ | Liệt Hỏa Phượng Vũ 
+Hỏa  | Đao  | Hỏa Thế : giết kẻ đang Thiêu của bạn hoặc kích nổ ≥ 3 tầng Thiêu: +1 tầng (tối đa 5, 5 s). Mỗi tầng +2% sát thương chiêu, +3% tốc chạy, +2% tốc đánh.  | Phượng Vũ Hóa Thân : mỗi tầng Thiêu bạn kích nổ là 1 Phượng Vũ (tối đa 5 mỗi 0,5 s). Đủ 20: hóa phượng 8 s, chiêu Đao +30%, nổ Thiêu +50% và chỉ tiêu nửa số tầng, Hỏa Thế đứng ở 5. 
+ | Huyền Thủy Hàn Uyên 
+Thủy  | Trượng  | Hàn Uyên Linh Giáp : 5,5% sát thương nhận (sau Thủ, kháng, Hộ Thể) trừ vào linh lực theo nửa tỷ lệ thanh; tắt dưới 15% linh lực, bật lại ở 30%. +10% hồi linh lực.  | Huyền Băng Phong Ấn : Lạnh của bạn đủ 5 tầng trên yêu thú thì đóng băng 1,5 s (tinh anh 0,75 s; mỗi con 8 s một lần). Chiêu Trượng trúng con đang đóng băng: vỡ băng 70% Công hệ Thủy, nửa số đó lan 80 px, giữ tầng Lạnh. Boss: Hàn Ấn 5 s, chiêu Trượng kế tiếp vỡ ấn, boss nhận thêm 30% sát thương từ bạn trong 4 s (mỗi boss 10 s một lần). Mỗi lần vỡ: hồi 3% linh lực. 
+ | Hậu Thổ Định Sơn 
+Thổ  | Quyền  | Thạch Bì : né được đòn thì Hộ Thể +7% sinh lực tối đa (0,5 s một lần); không còn chỗ thì thành lớp Thạch Bì riêng, tối đa 12%, mất sau 5 s không né. Vỡ giáp bạn đặt lâu thêm 2 s.  | Định Sơn Thế : chiêu Quyền đánh trúng (đòn đánh thường không tính) hoặc né được đòn thì +1 tầng Sơn Thế, tối đa 5 tầng, mỗi 0,5 s được 1 tầng (PvP 1 s). Mỗi tầng −2,4% sát thương nhận, đủ 5 tầng −12%. Từ 3 tầng: chiêu thường của yêu thú và boss không kéo hay đẩy được bạn (tuyệt sát vẫn đẩy); chí mạng của chiêu Quyền phát Sơn Hống: sóng 90 px, 350% Công hệ Thổ + 1 tầng Vỡ giáp, tối đa 1 lần mỗi giây. Di chuyển không mất tầng; 4 s không đánh trúng và không né được đòn nào thì cứ 2 s mất 1 tầng. 
+ | Thanh Mộc Thần Thụ 
+Mộc  | Cung  | Sinh Cơ : mỗi kẻ địch đang mang Độc của bạn trong 400 px hồi 0,25% sinh lực mỗi giây (tinh anh, boss tính 3; tối đa 2% mỗi giây). Độc lan khi chết xa thêm 32 px và sang thêm 1 kẻ.  | Thần Thụ Linh Chủng : mỗi 8 s, mũi tên đầu tiên của chiêu Cung trúng địch trồng một Thần Thụ 8 s. Mỗi giây cây bắn một lá vào kẻ gần nhất trong 260 px (160% Công hệ Mộc + 1 tầng Độc); bạn và tổ đội đứng trong 120 px quanh cây hồi 0,5% sinh lực mỗi giây. 
+ | Phù Diêu Cửu Vạn 
+Phong · mới  | Quạt  | Thuận Phong : bạn và tổ đội trong 350 px +6% tốc chạy, −4% hồi chiêu (nhiều người đeo thì đồng đội nhận mức cao nhất).  | Côn Bằng Triển Dực : mỗi tầng Cuồng Phong, Phong Quyển hay phản ứng Phong bạn gây cho 1 Bằng Vũ (tối đa 1 mỗi 0,5 s). Đủ 9: Cửu Vạn Lý Phong 8 s cho bạn và tổ đội trong 400 px: +10% sát thương, +10% tốc chạy; riêng bạn, đòn hệ Phong đặt thêm 1 tầng Cuồng Phong. Sau đó nghỉ 20 s. 
+ | Huyết Hải Tu La 
+Huyết · bộ Ma  | Liêm  | Huyết Khế : 7% máu bạn hiến trả lại thành Huyết Giáp (khiên 5 s, tối đa 1,5% sinh lực tối đa, không kéo thanh máu lên); Xuất Huyết bạn đặt lâu thêm 1 s.  | Tu La Huyết Hải : hiến đủ 30% sinh lực hiện tại trong 10 s (cộng dồn phần trăm từng chiêu) thì nở Huyết Hải 6 s quanh chân (bán kính 140 px, đi theo bạn): mỗi giây +1 tầng Xuất Huyết cho tối đa 8 kẻ địch; trong biển máu Huyết Cuồng mạnh thêm, tối đa từ 25% lên 40%. Hồi 15 s. 
+ | Cửu U Hoàng Tuyền 
+Âm · bộ Ma  | Hồn Phiên  | Âm Binh Hộ Giá : Hồn Thuẫn −3,5% mỗi kẻ mang Nhiếp Hồn (tối đa −17,5%); khiên binh chặn thêm 40% máu.  | Vạn Hồn Triều Bái : yêu thú chết khi mang đủ 5 tầng Nhiếp Hồn hóa oán hồn theo bạn 8 s (tối đa 3), mỗi giây lao vào kẻ gần: 100% Công hệ Âm + 1 tầng Nhiếp Hồn. Tinh anh, boss đủ 5 tầng bị Câu Hồn 5 s: nhận thêm 12% sát thương từ bạn (mỗi kẻ hồi 10 s). 
+ | Vạn Cổ Thiên Tằm 
+Cổ · bộ Ma  | Châm  | Cổ Mẫu Dưỡng Trùng : Cổ Trùng bạn gây lâu thêm 2 s, chồng tới 7 tầng trên yêu thú (Phệ Cốt tới +28%); nhịp cắn của Cổ Trùng +25%.  | Kim Tàm Phệ Thiên : mỗi lần Cổ Trùng của bạn vỡ đẻ 1 Kim Tàm bay quanh bạn (tối đa 6, mỗi con 8 s); chiêu Châm đánh kế tiếp phóng hết vào mục tiêu: mỗi con 50% Công hệ Cổ + 1 tầng Cổ Trùng. Tinh anh, boss: mỗi con trúng +2% sát thương nhận từ bạn (tối đa +4%, 5 s). 
+ | Văn Phòng Tứ Bảo 
+không hệ · 4 món  | Bút  | Văn Tâm (2 món, cầm gì cũng bật): chiêu Bút +8% sát thương. Mỗi món còn một dòng cố định dù mặc lẻ: hạng liên chiêu Bút +4%, nón trạng thái của chiêu Bút lâu thêm 1 s, áo +8% Thủ và +5% kháng Kim / Thủy / Thổ / Mộc, giới chỉ +8% linh lực tối đa và chiêu Bút −6% linh lực.  | Nhất Khí Thành Văn (đủ 4 món , cầm Bút, không món nào đỏ): dùng 3 chiêu Bút khác nhau trong 5 s thì chiêu Bút kế viết chữ Văn: 140% Công lên mọi kẻ trong 80 px quanh mục tiêu chính (tối đa 8), thêm 1 tầng trạng thái của chiêu; hồi 8 s. 
+
+Binh khí của dòng : chỉ Kiếm là binh khí của Canh Kim, Đao của Liệt Hỏa… Quạt là binh khí của Phù Diêu, không còn là "món thứ ba của mọi bộ". Liêm là binh khí của Huyết Hải Tu La, Hồn Phiên của Cửu U Hoàng Tuyền, Châm của Vạn Cổ Thiên Tằm; ba binh khí này chỉ ma tu cầm được. Bút không là binh khí của bộ hệ nào: Bút có bộ riêng Văn Phòng Tứ Bảo (hạng liên, nón, áo, giới chỉ; bật khi cầm Bút; mỗi lúc một bộ, bằng món thì bộ hệ giữ). Áo + nón cùng bộ cầm binh khí gì cũng bật bộ 2 món. 
+Số theo cấp đồ : số ở bảng là cấp Phàm (bậc 1–3). Linh (bậc 4–6) ×1,15, Tiên (7–9) ×1,3, lấy cấp của món thấp nhất đang tính cho bộ. Ngưỡng, thời gian, số tầng giữ nguyên. 
+Không cần cùng bậc : Đao bậc 3 với áo, nón Liệt Hỏa bậc 2 vẫn là đủ 3 món (cấp theo món thấp nhất). 
+Đồ đỏ nằm trên mẫu đồ của một bộ vẫn đếm cho bộ 2 món ; bộ 3 món cần cả 3 món không đỏ . Áo, nón đỏ rơi ra mang một trong 9 bộ, tooltip ghi rõ bộ. 
+Áo, nón hiếm (Xích Viêm, Bích Diệp, Hàn Băng, Thanh Minh, U Minh, Ngự Vân của Phù Diêu, và Xích Huyết , Minh Hỏa , Thanh Hạt của ba bộ Ma) tính như món của bộ hệ mình, chỉ số ×1,15. 
+Bộ Thiên Long (Thiên Long Kiếm, Đạo Bào, Kim Quan) là bộ Canh Kim bậc 4 : chỉ số đúng bằng kiếm, áo, nón Canh Kim bậc 4, mặc từ Nguyên Anh Sơ kỳ , phôi, dòng gốc và Linh tính theo phẩm như mọi đồ rơi. Cái khác là hình: đạo bào phát sáng và ngự kiếm phi hành, đủ 3 món thì linh long hộ thân, kiếm cương phản đòn hóa đầu rồng vàng. Rơi ở sáu vùng săn Thượng Giới (41–46): từ yêu thú, tinh anh, mỗi lượt của boss map Nguyên Anh và lượt đệ nhất của Huyết Anh Lão Tổ, Tử Tiêu Tinh Long. Bán được ở Hoán Bảo Đài (Trang bị, theo ô). 
+Áo, nón Phù Diêu có Kháng Nguyên Tố mọi hệ (1 + bậc)% thay cho kháng một hệ (không yêu thú nào mang hệ Phong). Rơi như các bộ hệ khác, rèn được sang Phong. 
+PvP (tỷ thí, đồ sát, Công thành, Võ Đài, Tiên Khư): phần bộ cộng thêm, hồi máu, giảm sát thương ×0,5. Không chém đứt, không đóng băng người chơi. Tiên Khư không có Thần Thụ, hào quang Phù Diêu chỉ cho bản thân; Công thành, Võ Đài thì phần cho đồng đội ×0,5. 
+Bộ chỉ đọc hệ của mẫu đồ, không đọc phôi: áo Liệt Hỏa có thể là Huyền Thiết Giáp hay Tử Phủ Đạo Bào. Từ 24/11 mỗi bộ có dáng riêng trên mọi loại phôi (giáp Thủ, khinh y Né, đạo bào Hộ Thể, phôi lai) ở cả ba dáng phàm, linh, tiên, không còn là một kiểu áo nhuộm sáu màu. Muốn đổi bộ của một áo, nón: Hoán Bộ ở Thợ rèn . 
+Thanh buff hiện các tầng và thế của bộ: Kiếm Cương sẵn sàng, Hỏa Thế n/5, Phượng Vũ n/20, Định Sơn Thế n/5, Bằng Vũ n/9, Thuận Phong, Cửu Vạn Lý Phong. 
+12 
+
+Hai kiểu "khóa" 
+Game dùng chữ khóa cho hai việc khác nhau. Đừng nhầm. 
+
+Khóa tay ( Ctrl + nhấp) 
+Đạo hữu tự bật để bảo vệ món. Tooltip ghi Đang khóa · không bán, tách, vứt, giao dịch, làm vật liệu hay dùng hết; vẫn mặc được . 
+Ctrl + nhấp lần nữa để mở. Điện thoại: nút Khóa / Mở khóa dưới tooltip. 
+Cởi món đang khóa ra vẫn khóa. Món khóa tay không bị chọn khi tách đồ hàng loạt. 
+
+Đồ khóa (không giao dịch) 
+Tooltip ghi Khóa · không lên chợ, không trao đổi . Món đổi ở Bảo Khố, quà tặng, phần thưởng khóa… là đồ khóa. 
+Dùng đá khóa hay Ấn khóa lên món thì món cũng thành khóa . Từ 05/12 hộp Chế tác và thẻ Chế tác của Thợ rèn có công tắc Nguyên liệu: Chưa khóa / Khóa : để Chưa khóa thì chỉ lấy đá chưa khóa, món vẫn bán được ( Chế tác ). Kéo đá từ túi thả lên món thì dùng đúng chồng đang kéo trước, rồi tới viên chưa khóa, sau cùng mới tới viên khóa. Gắn Ấn khóa lên món chưa khóa thì game hỏi trước. 
+Tách món khóa ra quặng, mảnh khóa. Ấn cũ rời đổi sang Ấn mới giữ đúng trạng thái khóa. 
+13 
+
+So sánh đồ 
+Rê chuột lên món trong Hành trang (hoặc món đang bày trên Chợ) rồi giữ Alt (điện thoại: nút Chi tiết / So sánh trong tooltip). Từ 22/11 tooltip không tự so với đồ đang mặc nữa, chỉ so khi giữ Alt hay bấm nút. 
+
+Mỗi dòng Linh tính hiện thêm khoảng số của cấp đó : biết dòng của mình đang ở đầu hay cuối khoảng. 
+Phần Tóm tắt nếu mặc so với món đang mặc cùng ô: từng chỉ số tăng giảm, rồi hai dòng cuối Sát thương và Sống sót : câu trả lời nhanh món mới làm đạo hữu đánh đau hơn hay sống lâu hơn. 
+Bảng báo khi mặc vào thì kích hoạt bộ hay mất hiệu ứng bộ . Đổi sang binh khí dòng khác thì ghi "kỹ năng khác, không so sát thương được". 
+Dùng đá xong, cửa sổ Trước / Sau hiện món trước và sau viên đá (tắt được tới lần vào game sau). 
+Số đầy đủ (Thủ cắt bao nhiêu, né, Hộ Thể, bốn kháng sau phạt, các trần) xem ở bảng Nhân vật C . 
+Chiến lực (bảng Nhân vật, Bảng xếp hạng, bang hội; tính lại 03/12) là điểm tổng hợp từ trang bị, cường hóa, tinh luyện, pháp bảo, linh thú, công pháp, chiêu và Linh Văn đang mang cùng cảnh giới. Phần trang bị chấm theo độ hiếm, giá trị của món (bậc, phẩm, dòng và độ đẹp của số, đồ đỏ, Ấn), không phải sát thương thật: muốn biết món nào đánh đau hơn thì so bằng Alt . Tooltip chỉ hiện tổng điểm. 
+14 
+
+Hành trang và rương 
+Cách dùng Hành trang ( B ) đã đổi nhiều từ 13/11; đủ chi tiết ở Hướng dẫn Hành trang . Tóm tắt phần liên quan tới trang bị: 
+
+Túi 300 ô , một lưới chung. Muốn thêm ô thì đeo nhẫn trữ vật , hoặc đổi Mở rộng Hành trang ở Cửa hàng › Rương đồ (mỗi lần thêm 10 ô, 5 Tiên Thạch, tối đa 10 lần mỗi nhân vật). Cả túi tối đa 1.000 ô. Nút "+" mở rộng bằng Tu Di Thạch đã bỏ. Xem Nhẫn trữ vật . 
+Tab là túi xếp sẵn ( các tab ): đồ mới tự vào đúng tab; ngay trong tab vẫn mặc, cường hóa, đổ dòng, gắn Ấn, rèn, giao dịch, bán được, không phải lấy ra túi. Nút Sắp xếp dồn đồ thuộc tab vào tab rồi xếp phần còn lại. 
+Chuột phải là dùng (mặc đồ, uống đan…), không còn là lấy ra; đá và quặng thì được nhấc lên để bấm vào món. Chuột trái nhấc món lên con trỏ. Đá, quặng, Tinh Hoa nằm ở tab Chế Tác, Ấn ở tab Ấn, cùng trong hộp Chế tác ( Hộp Chế tác ). Đủ cách bấm cho máy tính và điện thoại: Thao tác . 
+Đồ Truyền Kỳ có khung xoay đỏ vàng ở mọi ô đồ (túi, Chợ, thư), dễ nhận ra. Túi đầy thì món rơi nằm lại đất; riêng Truyền Kỳ được gửi vào thư. Cách nhặt đồ: Nhặt đồ . 
+Đồ muốn giữ lâu thì cất Rương chung tài khoản (mở ở Rương đồ trong động phủ: Rương ; từ 24/11 mỗi ngăn của các Rương chuyên dụng như Ấn, Truyền Kỳ, trang bị, Linh Văn đỏ giữ tới 200 món); đồ thừa thì tách ở Thợ rèn lấy quặng, Mảnh Khai Ấn, hoặc bán ( Bán đồ ). 
+15 
+
+Đồ cũ của đạo hữu sau khi làm lại 
+Không ai mất đồ. Đồ cũ vẫn mặc, vẫn giữ dòng, Ấn và cường hóa; chỉ chuyển hẳn sang luật mới khi đạo hữu dùng viên đá chế tác đầu tiên lên nó. 
+Vẫn mặc như cũ Dòng cũ được đọc như dòng mới tương ứng, giữ đúng số. Thủ cũ quy ra Thủ mới. 
+Bù kháng Mỗi món đồ cũ đang mặc cộng thêm một phần mọi kháng; mặc càng nhiều món cũ càng được nhiều (bảng Nhân vật ghi "Đồ cũ (mọi kháng)"). 
+Ấn cũ Ấn cũ đang gắn ở lại và vẫn chạy, nhưng không tháo được. Ấn cũ rời trong túi tự đổi sang Ấn mới. 
+Viên đá đầu tiên Hộp hỏi: "Dùng đá sẽ chuyển món sang luật trang bị mới (không đảo lại được)." Đồng ý thì món thành đồ mới trên Phôi cổ. 
+Khi món cũ sang luật mới 
+
+Phôi cổ : tên món giữ, chỉ số ô và Thủ như cũ, không có dòng gốc. Món vẫn tính là đồ cũ cho phần bù kháng, nên chế tác không làm mất phần bù. 
+Cấp đồ thành Viên mãn của bậc món: dòng ra tới cấp cao nhất bậc cho (bậc 3: cấp V). 
+Dòng đổi sang dòng mới, giữ cấp và vị trí trong khoảng, giữ số. Hai dòng cũ thành cùng một dòng mới thì cộng lại. Ví dụ: % sát thương từng hệ thành "% sát thương hệ của chiêu" (dòng sai hệ cũ nay có ích), Chính xác thành +Né, Thủ phép thành Kháng Thiên Uy, kháng một hệ thành Kháng Nguyên Tố (hạ 1 cấp), giảm thời gian chịu trạng thái thành Kiên Tâm. 
+Quá 3 dòng một bên vẫn giữ hết; đá thêm dòng không thêm vào bên đã đầy. 
+Dòng farm vào ô Phúc Duyên (giữ dòng tốt nhất); mỗi dòng farm thừa trả lại 1 Phúc Duyên Thạch vào túi. 
+Dòng hiếm cũ thành dòng Tà, giữ số. Phẩm tính lại theo số dòng: Cực phẩm cũ 5 dòng thành Hiếm. 
+Ấn : món giữ tối đa 2 ô Ấn cũ, Ấn cũ trong đó vẫn chạy; Ấn cũ thứ ba trả về túi thành Ấn mới; ô trống thành ô Ấn mới. Gắn Ấn mới đè lên ô Ấn cũ thì Ấn cũ mất. 
+
+Đá gắn, Đá tách đã bỏ. Số đá đạo hữu có được hoàn linh thạch qua thư "Hoàn Đá gắn / Đá tách". Thợ rèn không còn gắn hay tách Ấn; thẻ Nghiền đổi tên thành Tách đồ . 
+Nên chuyển hay chưa? Bộ đồ cũ nhiều dòng tốt đang được bù kháng: cứ mặc. Chuyển khi muốn đổ thêm dòng, Tà Hóa hay gắn Ấn mới vào ô trống. Phôi cổ không có dòng gốc, nên về lâu dài đồ mới phôi Hậu vẫn mạnh hơn cùng cấp. 
+16 
+
+Trang bị Nguyên Anh 
+Lên Nguyên Anh, trang bị sang một nhóm mới: phôi Linh phẩm bậc 4. Đồ Kim Đan không tự lên được, mà đem dòng của nó sang phôi Linh phẩm bằng Hoán Phôi . Đất Nguyên Anh còn rơi 16 phôi đặc biệt , ba dòng mới và 10 món đỏ mới . Mỗi món mặc còn có % tinh luyện: xem Tinh Luyện . 
+Phàm phẩm, Linh phẩm, tiên phẩm 
+
+ | Nhóm  | Bậc  | Cảnh giới  | Dáng 
+ | Phàm phẩm  | 1–3  | Luyện Khí, Trúc Cơ, Kim Đan  | phàm khí 
+ | Linh phẩm  | 4–6  | Nguyên Anh, Hóa Thần, Luyện Hư  | linh khí 
+ | Tiên phẩm  | 7–9  | Hợp Thể, Đại Thừa, Độ Kiếp  | tiên khí Hiện mở tới Nguyên Anh, nên đồ Linh phẩm đang có là bậc 4. 
+
+Rèn từ phôi chỉ trong nhóm : món phàm phẩm rèn tới tối đa bậc 3 (Kim Đan), dù đạo hữu đã Nguyên Anh. Tooltip ghi: "Phôi phàm phẩm: tối đa Kim Đan. Lên Nguyên Anh: Hoán Phôi sang phôi Linh phẩm." 
+Tà Hóa không cho "+1 bậc" qua nhóm : món bậc 3 không lên 4, bậc 6 không lên 7. Kết quả đó bị bỏ khỏi bảng quay, áp cho cả đồ thường lẫn đồ đỏ ( Chế tác · Tà Hóa ). 
+Đồ rơi ở đất Nguyên Anh luôn là bậc 4 , kể cả từ yêu thú Kim Đan đứng ở đó. Người Kim Đan nhặt được thì để dành hoặc bán; mặc cần Nguyên Anh Sơ kỳ. 
+Phôi Linh phẩm là đúng phôi đó ở bậc 4: cùng loại phòng thủ, cùng dòng gốc, chỉ đổi tên và hình. 
+
+ | Áo Linh phẩm  | Sơ  | Trung  | Hậu 
+ | Thủ  | Thanh Lân Linh Giáp  | Hàn Lân Linh Giáp  | Huyền Kim Linh Giáp 
+ | Né  | Phong Ảnh Linh Y  | U Ảnh Linh Y  | Huyễn Vân Linh Y 
+ | Hộ Thể  | Lưu Vân Linh Bào  | Thanh Hư Linh Bào  | Tử Tiêu Linh Bào 
+ | Lai  | Ảnh Lân Linh Giáp (Thủ + Né) · Trấn Linh Văn Giáp (Thủ + Hộ Thể) · Phiêu Miểu Linh Bào (Né + Hộ Thể) Thứ tự như bảng phàm phẩm ở mục 3 : Thanh Lân Linh Giáp là Đồng Lân Giáp ở bậc 4, Huyền Kim Linh Giáp là Huyền Thiết Giáp… 
+
+ | Ô  | Thủ (Sơ · Trung · Hậu)  | Né  | Hộ Thể  | Lai (Thủ + Né · Thủ + Hộ Thể · Né + Hộ Thể) 
+ | Nón  | Thanh Lân Linh Khôi · Hàn Lân Linh Khôi · Huyền Kim Linh Khôi  | Phong Ảnh Linh Cân · U Ảnh Linh Cân · Huyễn Vân Linh Cân  | Lưu Vân Linh Quan · Thanh Hư Linh Quan · Tử Tiêu Linh Quan  | Ảnh Lân Linh Khôi · Trấn Linh Văn Khôi · Phiêu Miểu Linh Khôi 
+ | Hộ thủ  | Thanh Lân Linh Thủ · Hàn Lân Linh Thủ · Huyền Kim Linh Thủ  | Phong Ảnh Thủ Sáo · U Ảnh Thủ Sáo · Huyễn Vân Thủ Sáo  | Lưu Vân Linh Thủ · Thanh Hư Linh Thủ · Tử Tiêu Linh Thủ  | Ảnh Lân Linh Thủ · Trấn Linh Văn Thủ · Phiêu Miểu Linh Thủ 
+ | Vân hài  | Thanh Lân Linh Hài · Hàn Lân Linh Hài · Huyền Kim Linh Hài  | Phong Ảnh Linh Hài · U Ảnh Linh Hài · Huyễn Vân Linh Hài  | Lưu Vân Linh Ngoa · Thanh Hư Linh Ngoa · Tử Tiêu Linh Ngoa  | Ảnh Lân Linh Hài · Trấn Linh Văn Hài · Phiêu Miểu Linh Hài 
+
+ | Binh khí Linh phẩm  | Chí mạng (Sơ)  | Tốc độ (Trung)  | Nặng (Trung)  | Hiếm (Hậu) 
+ | Kiếm  | Thanh Sương Linh Kiếm  | Lưu Quang Linh Kiếm  | Trấn Nhạc Linh Kiếm  | Thất Tinh Thần Kiếm 
+ | Đao  | Liệt Diễm Linh Đao  | Phi Vân Linh Đao  | Đoạn Nhạc Linh Đao  | Xích Long Thần Đao 
+ | Trượng  | Thanh Linh Mộc Trượng  | Bích Thủy Linh Trượng  | Hàn Băng Linh Trượng  | Thái Huyền Thần Trượng 
+ | Quyền  | Kim Cương Linh Quyền  | Bôn Lôi Linh Quyền  | Phá Sơn Linh Quyền  | Kim Cang Thần Quyền 
+ | Cung  | Thanh Liễu Linh Cung  | Truy Nguyệt Linh Cung  | Phá Thiên Linh Cung  | Xạ Nhật Thần Cung 
+ | Quạt  | Thanh Vân Linh Phiến  | Lưu Phong Linh Phiến  | Huyền Cốt Linh Phiến  | Ngự Phong Thần Phiến 
+ | Bút  | Tiêm Phong Linh Bút  | Thải Vân Linh Bút  | Huyền Đấu Linh Bút  | Long Hàm Thần Bút 
+ | Liêm  | Huyết Nha Linh Liêm  | Phong Ảnh Linh Liêm  | Trảm Cốt Linh Liêm  | Huyết Ma Thần Liêm 
+ | Hồn Phiên  | Tang Mộc Linh Phiên  | U Phong Linh Phiên  | Trấn Hồn Linh Phiên  | Cửu U Thần Phiên 
+ | Châm  | Bích Lân Linh Châm  | Phi Ảnh Linh Châm  | Thực Cốt Linh Châm  | Vạn Độc Thần Châm 
+
+ | Ô  | Phôi Linh phẩm 
+ | Giới chỉ  | Ngũ Hành Linh Giới · Thiên Kim Linh Giới · Huyết Linh Ngọc Giới · Trấn Tà Linh Giới 
+ | Hạng liên  | Hộ Mệnh Linh Liên · Tỏa Hồn Linh Liên · Thiên Uy Linh Phù · Linh Tuyền Ngọc Bội · Thông Thiên Linh Liên Dòng gốc từng phôi như bảng phàm phẩm cùng chỗ ở mục 3 , số theo bậc 4. 
+Hoán Phôi: đem dòng Kim Đan sang phôi Linh phẩm 
+Thẻ Hoán Phôi của Thợ rèn. Đặt món Kim Đan đã đổ dòng ưng ý (món nguồn) và một món Linh phẩm bậc 4 cùng ô (phôi nhận): ra một món mới mang phôi của món nhận và dòng của món nguồn . 
+
+ |  | Luật 
+ | Món nguồn  | Trang bị mới bậc 1–3. Không đồ đỏ, không món Tà, không món Viên Mãn (đã dùng Phù Viên Mãn). 
+ | Phôi nhận  | Trang bị mới bậc 4 Linh phẩm (kể cả phôi đặc biệt ), cùng ô ; binh khí phải cùng dòng (Kiếm với Kiếm, Quạt với Quạt). Phẩm gì cũng được, đồ trắng cũng được. Không đỏ, không Tà, không Viên Mãn. 
+ | Tốn  | 3 Quặng bậc 4 + 1 Hoán Phôi Thạch + 4.000 linh thạch. 
+ | Ra  | Tên, hình, phòng thủ và dòng gốc đã lăn của phôi nhận. Các dòng Linh tính và dòng Phúc Duyên của món nguồn, mỗi dòng đổi sang số bậc 4 giữ đúng vị trí trong khoảng (dòng đang ở gần đỉnh khoảng bậc 3 thì ra gần đỉnh khoảng bậc 4). Ô Ấn và Ấn đã gắn giữ nguyên. Ô Uyên Văn của món nguồn cũng đi theo: dòng đã hiện giữ cấp và đổi sang số bậc 4, ô còn phong ấn thì vẫn phong ấn. 
+ | Tỉ lệ thành  | Món nguồn từ 5 dòng trở xuống: luôn thành , giữ đủ dòng. Món nguồn Cực phẩm 6 dòng : thành 60% , và ra Hiếm 5 dòng (mất dòng cấp thấp nhất, như rèn). 
+ | Khi thành  | Món nguồn mất , vì dòng đã chuyển sang món mới. Trên món mới: cường hóa về +0 , tinh luyện còn một nửa , cấp đồ giữ kỳ của món nguồn (Kim Đan Hậu kỳ ra Nguyên Anh Hậu kỳ), không theo cấp đồ của phôi nhận. 
+ | Khi hỏng  | Chỉ xảy ra với món 6 dòng. Mất phôi nhận , Quặng, Hoán Phôi Thạch và linh thạch. Món nguồn còn nguyên , cả cường hóa và tinh luyện. Cả hai món phải nằm trong Hành trang: tháo món đang mặc ra trước. Món đang khóa tay ( Ctrl + nhấp) thì mở khóa tay trước. Một trong hai món là đồ khóa (không giao dịch) thì món ra cũng khóa. 
+
+Chọn phôi nhận cho kỹ : phôi Hậu, phôi hiếm, dòng gốc lăn cao, hoặc phôi đặc biệt. Dòng của phôi nhận mất hết, chỉ giữ dòng gốc, nên phôi trắng phôi Hậu là phôi nhận lý tưởng. Ô Uyên Văn của phôi nhận chỉ còn khi món nguồn không có ô; cả hai cùng có thì lấy của món nguồn, game hỏi trước. 
+Dòng giữ cấp, cấp đồ giữ kỳ : đá dùng sau đó ra dòng cao tới đâu là theo kỳ của món nguồn: Sơ kỳ cấp III, Trung kỳ cấp IV, Hậu kỳ và Viên mãn cấp V ( mục 5 ). Nên chọn món nguồn Trung kỳ trở lên. 
+Muốn món Nguyên Anh 6 dòng : Hoán Phôi lúc món nguồn có 5 dòng (chắc chắn thành), rồi dùng Tạo Hóa Thạch thêm dòng thứ 6 trên món mới (cần cấp đồ Trung kỳ trở lên). 
+Đang có món nguồn 6 dòng : đừng Hoán Phôi ngay. Bật Phù Tịnh Tâm rồi dùng Hóa Cốt Thạch để bỏ dòng cấp thấp nhất, món còn 5 dòng thì luôn thành . Kết quả như khi thành ở mức 60%, mà không sợ mất phôi nhận. 
+Món Hoán Phôi trước bản 15/12 đã ra Nguyên Anh Sơ kỳ thì vẫn là Sơ kỳ. 
+Cường hóa về +0 và tinh luyện mất nửa: đừng cường hóa, tinh luyện mạnh món nguồn ngay trước khi Hoán Phôi. 
+Thiếu Hoán Phôi Thạch: tự luyện ở Thợ rèn từ 5 Quặng bậc 4, 2 Địa bảo Nguyên Anh (loại nào cũng được) và 20.000 linh thạch; Bảo Khố bán 1 viên mỗi tuần (khóa); tinh anh, boss, Truyền Thừa Bia ở Thượng Giới cũng rơi. 
+Món đã Tà Hóa không Hoán Phôi được. Món Kim Đan định mang lên Nguyên Anh thì đừng Tà Hóa: Tà Hóa không còn cho "+1 bậc" lên bậc 4, và món Tà cũng không qua được Hoán Phôi. 
+16 phôi Nguyên Anh đặc biệt 
+Tooltip ghi "Phôi Nguyên Anh đặc biệt" . Đây vẫn là đồ bậc 4 Linh phẩm như mọi món rơi ở Thượng Giới, chỉ khác phôi. 
+Rơi ở đâu : từ yêu thú thường và tinh anh trên đất Nguyên Anh (sáu bản đồ Thượng Giới, Huyết Trì Ma Lĩnh, Thiên Ma Cổ Điện, vùng Nguyên Anh của bản đồ có nhiều vùng cảnh giới). Khi một món bậc 4 rơi ra, có một cơ hội nhỏ món đó mang phôi đặc biệt của đúng ô ấy (binh khí: đúng dòng binh khí) thay cho phôi thường. Boss, rương và các nơi khác không ra phôi đặc biệt; Hoán Phôi cũng không biến phôi thường thành phôi đặc biệt. 
+Khác phôi thường : phôi thường có một dòng gốc chung (Thủ, Né, Hộ Thể, Công…). Phôi đặc biệt có dòng gốc riêng của Nguyên Anh (Thần thức, Khí vận nhận, Uy lực linh thú, sát thương lên tinh anh và boss…) mà phôi thường không có, và nhiều phôi còn thêm dòng gốc phụ . Binh khí Thượng Giới là phôi nặng: Công cao hơn, đánh chậm hơn. 
+Phần còn lại như món thường : phẩm, dòng Linh tính, Phúc Duyên, Ấn, cường hóa, tinh luyện, rèn và đá chế tác đều như đồ bậc 4 khác. 
+Từ bản cập nhật sau 14/12 phôi đặc biệt mới bắt đầu rơi. 
+
+ | Phôi  | Ô  | Phòng thủ / Công  | Dòng gốc  | Dòng gốc phụ 
+ | Thần Thức Quan  | Nón  | Hộ Thể  | +Thần thức  | — 
+ | Khí Vận Bội  | Hạng liên  | —  | +% Khí vận nhận  | — 
+ | Ngự Thú Hoàn  | Giới chỉ  | —  | +% Uy lực linh thú  | — 
+ | Anh Giáp  | Áo  | Hộ Thể (như phôi Hậu)  | Hộ Thể hồi nhanh, chờ ngắn  | +Thần thức 
+ | 
+Thượng Giới Kiếm, Đao, Trượng, Quyền, Cung, Phiến, Bút, Liêm, Hồn Phiên, Châm  | Binh khí (mỗi dòng một phôi; Liêm, Hồn Phiên, Châm chỉ rơi ở vùng Nguyên Anh của Ma Vực)  | Như phôi nặng: Công gốc cao, đánh chậm hơn  | +% sát thương lên tinh anh và boss  | +% Uy lực linh thú 
+ | Thuấn Bộ Hài  | Vân hài  | Né (như phôi Hậu)  | +% tốc chạy  | Giảm hồi chiêu Thần Thức Tảo 
+ | Ngự Linh Thủ  | Hộ thủ  | Thủ (như phôi Hậu)  | +% Công  | +Thần thức Số của dòng gốc lăn trong khoảng, giữ Alt trên tooltip để xem. Anh Dẫn của Tinh Luyện nâng cả dòng gốc và dòng gốc phụ của các phôi này. 
+Phôi đặc biệt cũng là phôi nhận của Hoán Phôi. Một Thần Thức Quan trắng nhận trọn dòng của chiếc nón Kim Đan tốt nhất, giữ dòng gốc Thần thức của nó. Nhặt được phôi đặc biệt phẩm thấp thì đừng tách vội. 
+Đồ Thiên Tứ: món Nguyên Anh cực hiếm 
+Tên món màu thiên lam , ngay dưới tên ghi "Thiên Tứ" . Đây là món bậc 4 Linh phẩm (phẩm Hiếm) mang thêm hai thứ mà không món nào khác có: 
++1 cấp mọi chiêu binh khí (dòng chữ vàng): mọi chiêu của binh khí đang cầm được thêm 1 cấp, đổi binh khí vẫn giữ. Không tính đòn thường. Vẫn chung trần với các nguồn khác: tối đa cấp 12 (chiêu lỏm cấp 5). Mặc nhiều món Thiên Tứ thì cộng dồn, tới trần thì dừng. 
+Một dòng gốc phụ (chip "Gốc phụ"): lăn ngẫu nhiên từ dòng gốc của các phôi khác cùng ô (binh khí: cùng dòng binh khí; vân hài lấy dòng gốc của hộ thủ). Ví dụ một chiếc áo phôi Thủ có thể mang thêm dòng gốc của áo Né hay áo Hộ Thể. Tinh luyện nâng dòng này như dòng gốc. 
+Rơi ở đâu : yêu thú thường và tinh anh trên đất Nguyên Anh, cực kỳ hiếm (hiếm hơn đồ đỏ rất nhiều), không nhờ khí vận hay quẻ xăm. Boss, rương, bí cảnh, Tiên Khư không ra. Nhặt được thì cả máy chủ được báo. 
+Giữ mãi : đá chế tác, Tà Hóa, rèn lên bậc cao hơn đều không lấy mất +1 cấp chiêu và dòng gốc phụ. Dùng làm phôi nhận của Hoán Phôi thì món mới vẫn là Thiên Tứ. 
+Không khóa : bán ở chợ, đấu giá, giao dịch, gửi thư, cất rương như đồ rơi thường. 
+Ba dòng mới (chỉ trên đồ bậc 4 trở lên) 
+
+ | Dòng  | Bên  | Ra trên ô  | Làm gì 
+ | +Thần thức  | Nhu  | Nón, hạng liên, giới chỉ  | Thêm điểm thần thức: linh thú ra trận tốn thần thức, Thần Thức Tảo dùng nó. 
+ | +% Uy lực linh thú  | Cương  | Giới chỉ, hạng liên, hộ thủ  | Linh thú đang ra trận đánh mạnh hơn. 
+ | +% Khí vận nhận  | Phúc Duyên  | Mọi ô (ô Phúc Duyên)  | Nhận thêm khí vận từ mọi nguồn. Đồ bậc 1–3 không bao giờ ra ba dòng này. Đá chế tác đổ ra chúng như mọi dòng khác khi món đủ bậc. Cương Dẫn, Nhu Dẫn của Tinh Luyện không nâng chúng; Anh Dẫn thì có. 
+Đồ đỏ ở Nguyên Anh 
+
+Đồ đỏ bậc 1–3 không bao giờ lên bậc 4 : Tà Hóa không cho "+1 bậc" qua nhóm, Hoán Phôi không nhận đồ đỏ, rèn vốn đã cấm. Tooltip ghi: "Không thể lên Nguyên Anh. Tìm bản bậc 4 ở Thượng Giới." 
+Bản Nguyên Anh của một món đỏ là chính món đó rơi ở bậc 4 khi đạo hữu đã Nguyên Anh: cùng dòng đỏ, dòng chỉ số theo bậc 4. 
+Đỏ cũ có chỗ tiêu : cho món đang mặc ăn ở Tinh Luyện (100 × bậc điểm, trả 1 Truyền Kỳ Tàn Hồn), hoặc gom 10 Tàn Hồn với 1 Hoán Phôi Thạch để Truyền Kỳ Tế Luyện ra một món đỏ ngẫu nhiên hợp cảnh giới; thẻ Tế Luyện của Thợ rèn liệt kê mọi món có thể ra ( Tinh Luyện · Tế Luyện ). 
+#66–#69 là đồ riêng của boss Nguyên Anh: chỉ rơi từ đúng boss đó, không ra từ lượt đỏ ngẫu nhiên, Thiện duyên hay Tế Luyện. #70–#75 vào bảng đỏ chung, chỉ rơi ở đất Nguyên Anh cho người đã Nguyên Anh. 
+
+ | #  | Món  | Ô  | Hạng  | Dòng đỏ, nói gọn  | Rơi từ 
+ | 66  | Côn Bằng Cửu Vạn Lý  | Vân hài  | S  | +% tốc chạy. Chạy liên tục 3 s không bị đánh trúng: đòn kế tiếp thuấn di tới mục tiêu trong 6 ô, +60% sát thương (hồi 9 s).  | Côn Bằng Tàn Hồn 
+ | 67  | Bạch Trạch Thông Linh Ấn  | Hạng liên  | S  | +Thần thức. Uy lực linh thú trên món tính cho mỗi linh thú đang ra trận; linh thú phẩm thấp nhất đang ra trận không tốn thần thức.  | Bạch Trạch Yêu Hoàng 
+ | 68  | Quy Khư Hải Hoàng Miện  | Nón  | A  | +25% kháng Thủy. Mỗi 12 s tạo Quy Khư Toàn (bán kính 4 ô, 3 s): kéo yêu thú thường về tâm (không kéo boss, tinh anh); trong lúc đó nhận ít hơn 15% sát thương.  | Quy Khư Hải Hoàng 
+ | 69  | Huyết Anh Đoạt Xá Bào  | Áo  | S  | Dưới 20% sinh lực: Nguyên Anh xuất khiếu, miễn mọi sát thương 3 s rồi hồi 30% sinh lực (hồi 180 s; PvP 300 s, hồi 15%).  | Huyết Anh Lão Tổ (boss thế giới) 
+ | 70  | Thái Hư Tinh Hà Kiếm  | Binh khí (Kiếm)  | A  | Chí mạng để lại Tinh Ấn (tối đa 3, 6 s). Đủ 3 thì nối thành Tinh Đồ, nổ 180% Công lên mọi kẻ địch trong tam giác.  | Đất Nguyên Anh 
+ | 71  | Hư Không Liệt Thiên Đao  | Binh khí (Đao)  | A  | Chiêu có hồi chiêu từ 8 s mở Liệt Phùng 4 s ở mục tiêu: kéo yêu thú thường trong 3 ô, mỗi 0,5 s gây 25% Công.  | Đất Nguyên Anh 
+ | 72  | Thiên Mệnh Khí Vận Giới  | Giới chỉ  | B  | +(khí vận ÷ 100)% sát thương lên tinh anh và boss (tối đa +10%). Khí vận từ 800 (Thiên Mệnh): may mắn rơi đồ ×1,05 (chỉ PvE).  | Đất Nguyên Anh 
+ | 73  | Phệ Kim Trùng Thủ  | Hộ thủ  | B  | Mỗi đòn 15% thả một Phệ Kim Trùng bám mục tiêu: mỗi con −2% Thủ của nó (tối đa 5 con, 4 s).  | Đất Nguyên Anh 
+ | 74  | Thuấn Di Linh Văn  | Linh Văn đỏ  | A  | Sau khi dùng chiêu gắn nó, thuấn di 3 ô theo hướng đang đi (hồi 6 s; không qua tường).  | Đất Nguyên Anh 
+ | 75  | Nguyên Thần Xuất Khiếu Linh Văn  | Linh Văn đỏ  | S  | 1 s sau khi dùng chiêu gắn nó, một phân thân Nguyên Anh dùng lại chiêu đó với 35–45% sát thương (hồi 4 s).  | Đất Nguyên Anh Đồ mặc rơi ở bậc 4. Nguyên Thần Xuất Khiếu không gắn được lên chiêu lướt, tụ lực hay vận công. Số đầy đủ và luật đánh người (PvP) đọc trong tooltip. 
+17 
+
+Lỗi hay gặp 
+Bán hết đồ trắng. Món Thường phôi Hậu, cấp đồ Hậu kỳ trở lên là nền tốt để chế tác. Nhìn dòng phôi trước khi bán. 
+Săn ở bản đồ Sơ kỳ rồi chờ dòng cấp V. Cấp đồ Sơ kỳ chỉ ra dòng tới cấp III và phôi Sơ. Lên bản đồ Hậu kỳ, Viên mãn của cảnh giới mình. 
+Gắn Ấn Kim Cương vào áo Né, Ấn Phong Ảnh vào áo Hộ Thể. Phần giáp của ba Ấn này cần phôi có đúng loại phòng thủ, không thì không có tác dụng. 
+Gắn đè mất Ấn tốt. Hộp xác nhận ghi tên Ấn sẽ mất: đọc trước khi bấm. Ấn không tháo được. 
+Cường hóa Cực phẩm từ +9 mà không dán Hộ Khí Phù. Hỏng tụt 2 nấc. 
+Dùng đá lên đồ cũ đang được bù kháng rồi hối. Chuyển sang luật mới không đảo lại được (phần bù kháng vẫn giữ, nhưng dòng cũ đổi sang dòng mới). 
+Quên khóa tay món đang mặc rồi tách hàng loạt nhầm khi đã cởi ra. Ctrl + nhấp để khóa món quý. 
+Tà Hóa món Kim Đan mong lên bậc 4. Tà Hóa không còn cho "+1 bậc" qua nhóm, và món Tà không Hoán Phôi được. Món định mang lên Nguyên Anh: Hoán Phôi, đừng Tà Hóa ( mục 16 ). 
+Tà Hóa món chưa xong dòng. Món Tà Hóa không dùng đá nào được nữa, không rèn được (vẫn cường hóa, gắn Ấn). Đổ dòng xong mới Tà Hóa. 
+Đọc tiếp 
+Chế tác Đá, Tinh Hoa, Phù, Tà Hóa, rèn, Linh Văn Tinh Luyện Cho đồ thừa ăn, +20%, Linh Dẫn Pháp bảo Ô riêng, tế luyện Động phủ Phủ riêng, rương chung Min-max sát thương Mọi cách tăng sát thương Bách khoa · Trang bị Bảng số, cường hóa, Thợ rèn Bách khoa · Rơi đồ Quái nào rơi gì

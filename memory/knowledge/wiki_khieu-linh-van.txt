@@ -1,0 +1,720 @@
+Khiếu và Linh Văn — Bách khoa Bát Hoang Lục
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Nhập môn
+
+ 
+Nhiệm vụ
+
+ 
+Bản đồ
+
+ 
+Thí Kiếm Đài
+
+ 
+Xếp hạng
+
+ 
+
+ 
+
+ 
+Đăng nhập
+
+ 
+Đạo hữu 
+
+ 
+Đăng xuất
+
+ 
+Chơi ngay
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Cập nhật
+
+ 
+Hướng dẫn
+
+ 
+Bách khoa
+
+ 
+Xếp hạng
+
+ 
+Thí Kiếm Đài
+
+ 
+Tải app
+
+ 
+
+
+
+
+ 
+
+ 
+Trang chủ
+ › 
+Bách khoa
+ › Khiếu và Linh Văn
+
+ 
+Khiếu và Linh Văn
+
+ 
+Mỗi chiêu của binh khí có ba khiếu như ba huyệt đạo. Khai khiếu rồi khắc Linh Văn vào để đổi cách chiêu vận hành: thêm mục tiêu, thêm nhát, đổi hệ, biến chiêu đơn thành chiêu vùng…
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Khai khiếu
+
+ 
+
+ 
+Mở Kỹ năng (
+K
+), chọn một chiêu của binh khí (không phải đòn thường, không phải chiêu công pháp).
+
+ 
+Kéo Khai Khiếu Châm (hoặc Thiên Cơ Châm) từ Hành trang thả lên ô khiếu còn đóng kế tiếp, hoặc chuột phải châm rồi bấm vào khiếu; bấm thẳng vào khiếu cũng mở hộp chọn châm. Cần linh thạch.
+
+ 
+Thành công thì khiếu mở vĩnh viễn. Thất bại mất châm và linh thạch, chiêu không hề hấn gì.
+
+ 
+
+ 
+
+ 
+
+ 
+Khai Khiếu Châm
+: rơi từ yêu thú bậc 3 trở lên (hiếm), boss, thưởng nhiệm vụ (chương 2, việc của Thợ rèn Thiết Ngưu và Giáo đầu Lôi Chấn), bảng truy nã; đổi ở Bảo Khố bằng Chiến Lợi Bài đánh boss; mua bán trên Hoán Bảo Đài. Thợ rèn Thiết Ngưu không bán.
+
+ 
+Thiên Cơ Châm
+: tăng tỷ lệ thành công cho khiếu 1 và 2; khiếu 3 chỉ khai được bằng loại này. Rơi từ tinh anh bậc 9 trở lên và bí cảnh; cũng đổi ở Bảo Khố bằng Chiến Lợi Bài và mua bán trên Hoán Bảo Đài.
+
+ 
+Khiếu 2 cần thuần thục dòng binh khí tầng 5 (Trúc Cơ), khiếu 3 cần tầng 9 (Kim Đan).
+
+ 
+
+ 
+
+
+ 
+
+ 
+Khắc Linh Văn
+
+ 
+Có khiếu mở rồi thì kéo Linh Văn từ Hành trang vào ô khiếu (hoặc chuột phải vào Linh Văn khi đang mở khiếu của chiêu ở cửa sổ 
+K
+). Khắc Linh Văn mới vào khiếu đã có Linh Văn thì Linh Văn cũ trở về túi (túi phải còn chỗ), nên thay đổi bao nhiêu lần cũng được.
+
+ 
+
+ 
+Từ 22/12: tháo binh khí hoặc đổi sang dòng khác thì Linh Văn trên chiêu của dòng đó 
+tự về Hành trang
+, hết chỗ thì gửi qua thư. Khiếu đã khai giữ nguyên; đổi binh khí cùng dòng thì Linh Văn ở yên.
+
+ 
+Mỗi Linh Văn chỉ khắc được vào chiêu đúng loại (cột 
+Khắc cho chiêu
+): 
+Đơn
+ (một mục tiêu, không lan), 
+Vùng
+ (nhiều mục tiêu), 
+Có trạng thái
+, 
+Nổ tầng
+, 
+Sát thương
+, 
+Sét
+ (lan sét), 
+Có hệ
+, 
+Buff
+ (vài loại chỉ nhận buff có nhịp hoặc buff tự thân; Hồn Kỳ Chấn Khí và Huyết Ma Pháp Thân, buff đi đường riêng, chỉ nhận 
+Kéo dài
+ và 
+Tuần Hoàn
+). Nhãn của mỗi chiêu hiện trong cửa sổ Kỹ năng. Chiêu công pháp không có khiếu riêng: chúng dùng Kinh Văn trong khiếu của quyển (xem dưới).
+
+ 
+Một chiêu không nhận hai Linh Văn cùng loại; năm Linh Văn Chuyển hệ tính chung là một loại. Chuyển sang đúng hệ đang có thì không có tác dụng.
+
+ 
+Linh Văn đổi chiêu thì cũng đổi linh lực: cột 
+Linh lực
+ là hệ số nhân vào linh lực của chiêu.
+
+ 
+Giới hạn:
+ thêm mục tiêu tối đa +
+2
+ (Thêm mục tiêu Thượng phẩm: +
+3
+), thêm nhát tối đa +
+1
+, lan sét tối đa +
+1
+ (Lan Sét Thượng phẩm: +
+2
+). Các hệ số "nhân" sát thương của cả ba Linh Văn gộp lại không vượt ×
+2,7
+; một Linh Văn thường không vượt ×
+1,4
+, một Linh Văn Thượng phẩm không vượt ×
+1,5
+.
+
+ 
+Thượng phẩm
+ (từ 05/12) mạnh hơn bản thường 25%: điểm cộng xa ×1 thêm 25%, điểm trừ nhẹ đi 25% (Chí Mạng +15 → +18,8, Đơn Lực ×1,4 → ×1,5 và hồi chiêu ×1,5 → ×1,375); số nguyên +1 (Thêm mục tiêu +3, Lan Sét +2, Chất Tầng +2 tầng); Chuyển hệ Thượng phẩm không tốn thêm linh lực và sát thương ×1,1; mọi viên Thượng phẩm tốn ít hơn 30% phần linh lực tăng thêm (×1,3 → ×1,21). Rơi từ tinh anh bậc 8 trở lên và bí cảnh.
+
+ 
+
+ 
+
+ 
+Chí Mạng và trần 50%
+
+ 
+Linh Văn 
+Chí Mạng
+ cộng thẳng vào chí mạng của chiêu được khắc (+15, Thượng phẩm +18,8), rồi game mới chặn ở trần. Trần là 
+50%
+ cho tổng chí mạng từ mọi nguồn, Linh Văn cũng tính chung, nên Linh Văn không đẩy chiêu vượt 50%.
+
+ 
+
+ 
+Còn dưới trần thì Linh Văn bù tới trần: chí mạng 30% + 15 = 
+45%
+; chí mạng 40% + 15 = 55, chiêu đó chỉ được 
+50%
+.
+
+ 
+Chí mạng đã đủ 50% thì Linh Văn Chí Mạng không thêm gì; khắc Linh Văn khác sẽ lợi hơn.
+
+ 
+Đồ đỏ 
+Thiên Vũ Kim Quan
+ nâng trần lên tối đa 
+55%
+, chỉ khi đánh quái và boss. Đánh người chơi thì trần luôn là 50%.
+
+ 
+Chỉ hai thứ cộng sau khi đã chặn trần nên vượt được 50%: đồ đỏ 
+Hoàng Sa Mê Nhãn Khôi
+ (+5 chí mạng lên kẻ bị Mù) và 
+Lôi Phạt
+ của 
+Mạch Cục
+ hệ Kim (Tê đủ 5 tầng thì vài giây sau chí mạng lên mục tiêu đó tăng thêm).
+
+ 
+
+ 
+Giảm hồi chiêu và trần 25%
+
+ 
+Mọi nguồn giảm hồi chiêu được 
+cộng lại
+ rồi game chặn ở trần 
+−
+25%
+. Đã chạm trần thì thêm nguồn nào cũng không nhanh hơn. Các nguồn tính chung trần:
+
+ 
+
+ 
+dòng giảm hồi chiêu trên trang bị (kể cả dòng 
+Uyên Văn
+) và Ấn Tốc Thủ;
+
+ 
+điểm 
+Trí
+ (tối đa −20%);
+
+ 
+Linh Văn 
+Tuần Hoàn
+ (−10%, Thượng phẩm −12,5%) và 
+Nhanh tay
+ (−10%, Thượng phẩm −12,5%) khắc trên chiêu đó;
+
+ 
+Kinh Văn 
+Tốc Chuyển
+, chỉ cho chiêu công pháp;
+
+ 
+nội tại 
+Pháp Tướng
+: −20% cho riêng Kiếm Khí Trảm trong lúc Pháp Tướng còn.
+
+ 
+
+ 
+
+ 
+Bảng Nhân vật chỉ ghi một phần.
+ Dòng "Giảm hồi chiêu" trong bảng Nhân vật (
+C
+) chỉ cộng trang bị và Trí. Các khoản riêng từng chiêu (Linh Văn, Kinh Văn, Pháp Tướng) không hiện ở đó nhưng vẫn cộng vào dưới cùng trần. Con số đúng của từng chiêu là dòng "hồi chiêu" trong tooltip của chiêu.
+
+ 
+Linh Văn Dồn lực nằm ngoài trần.
+ Dồn lực làm hồi chiêu chậm đi ×1,5 (Thượng phẩm ×1,375), nhân sau khi đã tính trần, nên không khoản giảm nào bù lại được.
+
+ 
+Ví dụ, Kiếm Khí Trảm
+ (hồi chiêu gốc 4,275 giây): giảm đủ 25% còn 
+3,2 giây
+; khắc thêm Dồn lực Thượng phẩm thì 3,2 × 1,375 = 
+4,4 giây
+. Người có −17,5% ở bảng Nhân vật và người có −25% cùng ra 4,4 giây khi đang bật Pháp Tướng, vì 17,5% + 20% đã vượt trần. Tắt Pháp Tướng thì người −17,5% là 3,5 giây (có Dồn lực Thượng phẩm: 4,8 giây).
+
+ 
+Vài đồ đỏ và pháp bảo Thời Sa Lậu rút hồi chiêu vượt trần 25%, nhưng không chiêu nào hồi nhanh hơn 
+một nửa
+ hồi chiêu của nó ở cấp hiện tại, cũng không dưới 0,5 giây.
+
+ 
+Trong Kính Hoa Khư, giảm hồi chiêu từ trang bị, Trí và Linh Văn không tính. Thân Hóa Thần ở Thần Giới có trần riêng −80%.
+
+ 
+
+ 
+Lắp Kinh Văn Tốc Chuyển mà chiêu không hồi nhanh hơn?
+
+ 
+Tốc Chuyển vẫn chạy, nhưng nó nằm chung trần 25% ở trên. Xem lần lượt ba chỗ:
+
+ 
+
+ 
+Đồ và Trí đã đủ 25% chưa?
+ Dòng "Giảm hồi chiêu" trong bảng Nhân vật ghi −25% thì Tốc Chuyển không thêm được gì; nên thay bằng Kinh Văn khác. Đang có −20% thì chỉ thêm được 5%.
+
+ 
+Chiêu có thuộc quyển đó không?
+ Lắp ở 
+phụ tu
+ (−15%, Thượng phẩm −18%) chỉ chiêu của chính quyển đó hồi nhanh hơn. Lắp ở 
+chủ tu
+ (−6%, Thượng phẩm −8%) thì mọi chiêu công pháp của các quyển đang vận. Chiêu binh khí không ăn.
+
+ 
+Đang ở Kính Hoa Khư?
+ Ở đó Kinh Văn không tính.
+
+ 
+
+ 
+Ví dụ Canh Kim Phá Giáp (hồi 8 giây), quyển làm phụ tu, lắp Tốc Chuyển Thượng phẩm: đồ không có giảm hồi chiêu thì còn 
+6,56 giây
+; đồ đã −25% thì trước và sau đều là 
+6 giây
+.
+
+ 
+Giảm hồi chiêu có làm buff ngắn đi không?
+
+ 
+Không, nếu là dòng trên trang bị.
+ Dòng giảm hồi chiêu, Ấn Tốc Thủ và Trí chỉ rút thời gian chờ của chiêu; buff vẫn chạy đủ giây. Đã thử mọi chiêu buff của 11 dòng binh khí và công pháp (23/12): cùng một chiêu, có và không có −25% hồi chiêu, buff tắt đúng cùng lúc. Đeo vào hay tháo ra khi buff đang chạy cũng không đổi thời gian còn lại.
+
+ 
+Buff ngắn đi thường do một trong các trường hợp sau:
+
+ 
+
+ 
+Linh Văn Tuần Hoàn
+ trên chiêu buff: hồi chiêu −10% (Thượng phẩm −12,5%) nhưng 
+thời gian buff −5%
+ (Thượng phẩm −3,75%). Đây là cái giá ghi sẵn của viên này. 
+Thâm Hậu
+ cũng vậy: buff mạnh hơn, thời gian −20% (Thượng phẩm −15%).
+
+ 
+Đổi mất món có dòng +% thời gian buff.
+ Dòng này và dòng giảm hồi chiêu cùng ra trên nón và dây chuyền. Thay món có +20% thời gian buff bằng món giảm hồi chiêu thì buff về lại mức gốc.
+
+ 
+Hải Long Thuẫn, Huyền Thủy Hộ Thân cạn linh lực:
+ hai khiên này lấy linh lực ra đỡ đòn, cạn linh lực là tắt ngay dù còn bao nhiêu giây.
+
+ 
+Mỏi Khiên khi đánh người chơi:
+ khiên vừa hết chưa quá 15 giây mà dựng lại thì Hải Long Thuẫn và Huyền Thủy Hộ Thân chỉ còn nửa thời gian. Khi đang PK, hồi chiêu khiên bị khóa ở mức gốc 30 giây, có đồ giảm hồi chiêu hay không cũng vậy.
+
+ 
+Hình tắt nhưng buff còn (đã sửa 23/12):
+ Nghịch Lân Long Giáp, Lôi Long Chiến Thể, Nghịch Huyết Hoàn Thân và Bách Độc Bất Xâm lên cấp cao thì hình trên người từng tắt trước buff vài giây; hình buff của người chơi khác cũng vậy. Giờ hình của mọi chiêu buff hiện đủ tới lúc buff hết, của mình và của người khác. Muốn biết chắc còn bao lâu thì nhìn số giây ở ô buff.
+
+ 
+Vật đặt dưới đất chỉ được một cái
+ (mây Huyền Vân Kinh Lôi, Ngưng Lộ Vi Kính…): thả cái mới thì cái cũ tan ngay. Hồi chiêu ngắn thì thay sớm hơn, nhưng cái mới đứng thay nên không mất tác dụng.
+
+ 
+
+ 
+
+ 
+Hỏa thân (gốc: buff 20 giây, hồi 30 giây)
+Buff
+Hồi chiêu
+
+ 
+
+ 
+Đồ và Trí giảm đủ 25%
+20 giây
+22,5 giây
+
+ 
+Chỉ khắc Tuần Hoàn
+19 giây
+27 giây
+
+ 
+Đồ và Trí đủ 25%, khắc thêm Tuần Hoàn
+19 giây
+22,5 giây (đã chạm trần, không nhanh thêm)
+
+ 
+Đồ và Trí đủ 25%, khắc Kéo dài
+23 giây
+22,5 giây
+
+ 
+
+ 
+
+ 
+Nên làm:
+ đồ và Trí đã gần đủ −25% thì gỡ Tuần Hoàn ra, khắc Kéo dài hoặc Linh Văn khác. Lúc đó Tuần Hoàn chỉ còn làm buff ngắn đi.
+
+ 
+Hộ Thân trên nhiều buff: có cộng dồn
+
+ 
+Linh Văn 
+Hộ Thân
+ giảm 10% sát thương nhận (Thượng phẩm 12,5%) trong lúc buff của chiêu được khắc còn tác dụng. Khắc Hộ Thân lên nhiều chiêu buff thì 
+mỗi buff đang chạy tính riêng một phần và nhân với nhau
+, không phải chỉ tính một viên:
+
+ 
+
+ 
+Số buff đang chạy có Hộ Thân
+Hộ Thân thường
+Hộ Thân Thượng phẩm
+
+ 
+
+ 
+1
+−10%
+−12,5%
+
+ 
+2
+−19% (0,9 × 0,9)
+−23,4%
+
+ 
+3
+−27,1% (0,9 × 0,9 × 0,9)
+−33%
+
+ 
+
+ 
+
+ 
+
+ 
+Chỉ tính buff 
+đang còn
+: buff nào hết thì phần giảm của buff đó mất, các buff khác vẫn giữ. Muốn đủ mức trên phải giữ các buff chạy cùng lúc.
+
+ 
+Một chiêu không khắc được hai viên Hộ Thân; phải là các chiêu buff khác nhau.
+
+ 
+Mỗi viên làm chiêu buff đó tốn linh lực ×1,4 (Thượng phẩm ×1,28).
+
+ 
+Chỉ giảm cho bản thân người thi triển; giảm cả đòn của người chơi khác. Đồng đội nhận buff qua Linh Văn Phổ Độ không được phần giảm này. Không giảm loại sát thương bỏ qua mọi phòng thủ.
+
+ 
+Không có tác dụng trong Kính Hoa Khư.
+
+ 
+Xem tổng đang có ở bảng Nhân vật (
+C
+), dòng "Giảm sát thương nhận".
+
+ 
+
+ 
+
+
+ 
+
+ 
+Linh Văn đỏ
+
+ 
+Linh Văn đỏ là đồ Truyền Kỳ: khắc vào khiếu như Linh Văn thường, nhưng dòng đỏ đổi hẳn cách chiêu vận hành. Mỗi chiêu một viên; mỗi nhân vật dùng cùng lúc tối đa 2 viên khác tên (đeo Thất Khiếu Linh Lung Giới: 3). Có 36 viên (26 viên tới 16/11; #74, #75 ở Nguyên Anh; #90, #91 của Bút; #92–#97 của ba dòng Ma); rơi ngẫu nhiên như mọi đồ đỏ hợp cảnh giới, không theo boss. Tà Hóa Huyết Ngọc dùng được lên Linh Văn đỏ chưa khắc. Danh sách: 
+Trang bị · Linh Văn đỏ
+; cách khắc và Tà Hóa: 
+Chế tác
+.
+
+ 
+
+ 
+
+ 
+Ảnh Độn Phản Kích có chạy khi đánh người không?
+
+ 
+Có.
+ Trước đây có lỗi: né đòn của quái thì chiêu tự tung, né đòn của người chơi thì không. Nay đã sửa.
+
+ 
+
+ 
+Đánh với người chơi
+: né được đòn thì chiêu tự tung lên người vừa đánh, nhiều nhất 2 giây một lần, sát thương bằng một nửa so với khi phản quái. Đánh quái: 1 giây một lần.
+
+ 
+Đang ở Hòa bình
+: phải đánh trả người đó trước một nhát (để người đó là mục tiêu), từ đó né được mới tự phản. Đang đánh quái hay boss mà bị đánh lén thì chiêu không tự bay vào người. Sát lục, tỷ thí và các trận đấu thì không cần.
+
+ 
+Chỉ tính cú né theo chỉ số Né
+ (hiện chữ né trên đầu). Chạy hay lướt ra khỏi đường đạn không tính là né.
+
+ 
+Hai người cùng gắn
+: né được chiêu phản của đối phương thì không phản lại chiêu đó, nên không có cảnh hai bên tự đánh qua lại mãi.
+
+ 
+
+ 
+
+ 
+
+ 
+Ngũ Hành Hỗn Nguyên có kích Ngũ Hành Quy Nhất không?
+
+ 
+Có, từ bản cập nhật 26/12.
+ Trước đó là lỗi: thẻ ghi chiêu mang cả năm hệ, nhưng Quy Nhất chỉ đếm hệ gốc của chiêu nên đánh mãi vẫn 1/5.
+
+ 
+
+ 
+Cách tính bây giờ
+: đang vận 
+Ngũ Hành Tề Tu
+, một đòn trúng của chiêu gắn Linh Văn này tính là đủ năm hệ, Quy Nhất bật ngay: mục tiêu nhận thêm 12% sát thương từ mình trong 5 giây (người chơi một nửa). Đòn kế tiếp sau 5 giây đó bật lại.
+
+ 
+Vẫn phải là Tề Tu
+: đủ bốn phụ tu, năm quyển năm hệ, quyển nào cũng từ tầng 3. Chỉ có Linh Văn mà không Tề Tu thì không có Quy Nhất.
+
+ 
+Gắn vào chiêu nào?
+ Quy Nhất chỉ dài 5 giây, nên gắn vào chiêu hồi nhanh thì nó bật thường xuyên hơn. Gắn vào chiêu hồi 20–30 giây thì phần lớn thời gian không có.
+
+ 
+Không có Linh Văn này
+ thì phải tự đánh đủ năm hệ lên cùng một mục tiêu trong 8 giây. Chỉ đòn đánh trúng mới tính: chiêu hồi máu, chiêu buff và sát thương theo nhịp (Độc, Thiêu) không tính. Ví dụ Thanh Mộc Trường Sinh Công chỉ có chiêu hồi máu và buff, nên dùng nó làm quyển Mộc thì thiếu hệ Mộc.
+
+ 
+
+ 
+
+ 
+
+ 
+Kinh Văn (Linh Văn của công pháp)
+
+
+Kinh Văn đỏ
+
+
+Gợi ý khắc
+
+ 
+
+ 
+Chiêu đơn mạnh
+ (Lôi điện pháp, Bạo viêm, Toái thạch quyền…): 
+Lan vùng
+ biến thành chiêu vùng nhỏ để đánh bầy, hoặc 
+Nhiều nhát
+ + 
+Chí mạng
+ để dồn một mục tiêu như boss (Chí mạng chỉ có ích khi chí mạng còn dưới trần: 
+trần chí mạng
+).
+
+ 
+Chiêu vùng
+: 
+Thêm mục tiêu
+ rất đáng khi chiêu đã ở cấp cao; ở cấp thấp chiêu vùng còn bị giới hạn số mục tiêu (xem 
+cấp chiêu
+).
+
+ 
+Chiêu gây trạng thái
+: 
+Chất tầng
+ để đầy 5 tầng nhanh, rồi chiêu nổ có 
+Nổ sâu
+.
+
+ 
+Đi một mình mà muốn phản ứng
+: khắc 
+Chuyển hệ
+ lên một chiêu để có hệ thứ hai (Chuyển Thủy lên chiêu Đao để có cả Thiêu lẫn Lạnh → Sốc nhiệt).
+
+ 
+Hay cạn linh lực
+: 
+Hút phép
+ trả lại linh lực theo sát thương.
+
+ 
+Buff
+ (Lôi thể, Hỏa thân, Kim cang thể…): 
+Kéo dài
+; 
+Hộ Thân
+ trên nhiều buff thì 
+cộng dồn
+.
+
+ 
+Quạt
+: chiêu Quạt hệ Phong nhận được Linh Văn Chuyển hệ (từ 05/11): chiêu đổi sang hệ mới, gây trạng thái hệ đó (chiêu vốn không gây trạng thái thì 1 tầng mỗi lần thi triển), nhưng mất Cuồng Phong và Phong Quyển. Hợp nhất là Linh Văn sát thương (
+Thêm mục tiêu
+ cho chiêu vùng, 
+Dồn lực
+, 
+Chí mạng
+); Lưu Phong Liên Phiến nảy như sét nên nhận 
+Lan sét
+.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Lấy Linh Văn ở đâu
+
+ 
+Linh Văn thường rơi ngẫu nhiên từ mọi yêu thú (rất hiếm ngoài bí cảnh, nhiều hơn trong bí cảnh); thượng phẩm từ tinh anh bậc 8 trở lên và bí cảnh; Thợ rèn Thiết Cốt ở Vạn Độc Cốc, Vạn Ma Thành tinh luyện 1 Linh Văn thường thành 1 thượng phẩm cùng loại, mỗi tuần một lần (
+Chế tác
+). Nhiệm vụ cũng tặng Linh Văn: chương 2 (Dồn lực, Chí mạng), các việc Thử binh khí của Giáo đầu Lôi Chấn mỗi dòng một loại, và vài việc vùng. Tất cả trao đổi được với người chơi khác. Tỷ lệ cụ thể ở 
+Rơi đồ
+.
+
+ 
+
+
+ 
+
+
+
+
+ 
+bathoangluc.online · Bách khoa
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Tài khoản
+
+ 
+Chơi ngay
+
+ 
+Bảo mật
+
+ 
+Điều khoản

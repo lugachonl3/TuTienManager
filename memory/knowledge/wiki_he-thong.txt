@@ -1,0 +1,1355 @@
+Hệ thống — Bách khoa Bát Hoang Lục
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Nhập môn
+
+ 
+Nhiệm vụ
+
+ 
+Bản đồ
+
+ 
+Thí Kiếm Đài
+
+ 
+Xếp hạng
+
+ 
+
+ 
+
+ 
+Đăng nhập
+
+ 
+Đạo hữu 
+
+ 
+Đăng xuất
+
+ 
+Chơi ngay
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Cập nhật
+
+ 
+Hướng dẫn
+
+ 
+Bách khoa
+
+ 
+Xếp hạng
+
+ 
+Thí Kiếm Đài
+
+ 
+Tải app
+
+ 
+
+
+
+
+ 
+
+ 
+Trang chủ
+ › 
+Bách khoa
+ › Hệ thống
+
+ 
+Hệ thống
+
+ 
+Những thứ đạo hữu dùng hằng ngày ngoài đánh quái: hái thuốc, vào bí cảnh, thuê người đi cùng, để nhân vật tự đánh, bế quan khi vắng mặt, và chuyện sống chết. Phe Tiên / Ma, PK hai phe, Hộ Tướng Phá Doanh: xem 
+Ma Vực
+.
+
+ 
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Linh thảo
+
+ 
+Mỗi vùng săn có linh thảo của riêng vùng đó. Từ 22/10 linh thảo 
+mọc ngẫu nhiên
+, không còn chỗ cố định. Linh thảo là nguyên liệu luyện đan và hàng trao đổi.
+
+ 
+Bụi linh thảo (của riêng đạo hữu)
+
+ 
+
+ 
+Mỗi vùng có 
+5
+ bụi của riêng đạo hữu, ở chỗ ngẫu nhiên (xa cửa ra vào, NPC, trận và chỗ boss). Bản đồ nhỏ chỉ hiện bụi trong khoảng gần hoặc bụi đã thấy.
+
+ 
+Nhấp vào bụi (ở xa thì nhân vật tự đi tới rồi hái), đứng yên 
+5
+ giây (bước đi là hỏng; bị đánh không sao). Hồn phách không hái được.
+
+ 
+Nhận 
+1
+–
+2
+ cây thường, đôi khi thêm một cây 
+Bách Niên
+.
+
+ 
+Bụi đã hái mọc lại sau 
+15
+–
+20
+ phút, ở 
+chỗ khác
+.
+
+ 
+
+ 
+Linh dược (chung, có canh giữ)
+
+ 
+
+ 
+Mỗi vùng có tối đa 
+2
+ cây 
+linh dược
+ ở chỗ ngẫu nhiên, ai trên bản đồ cũng thấy (chấm viền vàng trên bản đồ nhỏ, chữ ghi tuổi trên đất). Ai hái trước được trước; cây mới mọc chỗ khác sau 
+30
+–
+60
+ phút.
+
+ 
+Để lâu không ai hái thì 
+già đi
+: thường → 
+Bách Niên
+ sau 
+3
+ giờ → 
+Thiên Niên
+ sau 
+24
+ giờ. Hái được: thường 3 cây thường; Bách Niên 1 Bách Niên + 2 thường; Thiên Niên 1 Thiên Niên + 1 Bách Niên + 2 thường.
+
+ 
+Tinh anh canh giữ
+: 1 con, Bách Niên 2, Thiên Niên 3. Còn con canh giữ nào (tinh anh, Yêu vương) sống trong khoảng 
+10
+ ô quanh cây thì chưa hái được. Lúc cây hóa Bách Niên hay Thiên Niên có khi có 
+Hộ Dược Yêu Vương
+ (Yêu vương cấp của vùng) tới canh, rơi đồ như boss map; hóa Thiên Niên thì dễ gặp hơn.
+
+ 
+Thông báo thế giới
+: khi một cây hóa Thiên Niên, khi Yêu vương tới canh, và khi có người hái được Thiên Niên.
+
+ 
+
+ 
+Yêu thú của vùng có linh thảo thỉnh thoảng rơi linh thảo thường của vùng; đang làm nhiệm vụ cần loại linh thảo đó thì rơi thường hơn; trong bí cảnh cũng rơi.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Bí cảnh
+
+ 
+Ba loại khe, phân biệt bằng màu: 
+Tử Hư Bí Cảnh
+ (khe tím, phần dưới đây: khe tự mở, Bí Cảnh Đồ, Dẫn Lộ Bí Cảnh Đồ; bên trong là Cổ Mộ, Địa Hỏa, Lâm Uyên, Sa Uyên hay Trạch Uyên Bí Cảnh), 
+Kim Quang Linh Vực
+ (khe vàng, sự kiện bản đồ có báo tin, vào Linh Vực của hệ bản đồ) và 
+Thanh Ảnh Mật Môn
+ (khe xanh, mở âm thầm không báo, dẫn vào cùng Linh Vực ấy).
+
+ 
+Cứ 
+20
+–
+40
+ phút, 
+2
+ 
+khe không gian
+ mở ra cùng lúc, mỗi khe ở chỗ ngẫu nhiên của một vùng săn khác nhau, và đứng đó 
+30
+ phút (cùng lúc tối đa 
+4
+ khe). Kênh chat chỉ giữ dòng báo khe mở mới nhất. Bản đồ thế giới (
+M
+) báo vùng đang có khe; tới gần khe tỏa sáng.
+
+ 
+
+ 
+Vào
+: bước lên khe, xác nhận. Cần từ 
+Trúc Cơ
+; vào bao nhiêu lần cũng được (bỏ giới hạn lượt từ 21/10).
+
+ 
+Vượt qua một lần là khe khép
+ (từ 23/10): hạ boss bí cảnh xong thì khe đó biến mất khỏi bản đồ ngay, không ai vào được nữa; người đang ở trong vẫn đi cổng ra như thường. Vào rồi ra, hết giờ hay gục ngã thì khe vẫn mở. Khe khép sớm nhường chỗ cho lượt mở sau, lịch mở khe không đổi.
+
+ 
+Bên trong
+: một bản đồ mới sinh ra mỗi lần, gồm nhiều phòng; yêu thú cao hơn người vào một bậc nhưng không bao giờ vượt cấp của người vào (Viên mãn gặp yêu thú cùng bậc mình), đi bầy, boss và tinh anh cũng vậy; có một phòng tinh anh, một phòng rương; boss ở phòng xa nhất. Quái chết không sống lại.
+
+ 
+Thời gian
+: 
+30
+ phút. Hết giờ, hạ boss rồi đi qua cổng ra, hoặc gục ngã (bị khe đẩy ra ngoài dưới dạng hồn phách) là ra.
+
+ 
+Phần thưởng
+: tu vi ×
+2
+ (tinh anh ×
+4
+, boss ×
+20
+), linh thạch ×
+1,5
+, đồ rơi theo bảng bí cảnh (xem 
+Rơi đồ
+), rương (mỗi rương chắc chắn có 4–6 nắm linh thạch như của yêu thú thường cùng bậc, phần chắc của các nắm không dưới 400 linh thạch, phần ngẫu nhiên cộng thêm: bậc 5 khoảng 400–470, bậc 12 khoảng 400–519; ngoài ra có thể ra): thêm một nắm linh thạch, quặng đúng bậc, Bí Cảnh Đồ (mảnh), Linh Tủy, Linh Dịch, Ngộ Đạo Thạch, đan đột phá cảnh giới tiếp theo (không bao giờ đan vào cảnh giới chưa mở, như Nguyên Anh Quả), từ Nguyên Anh thêm Thần sa và Ấn.
+
+ 
+Rương cần Chìa khóa bí cảnh
+ (từ 23/10): hai rương trong phòng rương chỉ mở bằng chìa, mỗi chìa mở một rương rồi mất. Yêu thú trong bí cảnh có thể rơi chìa. Chìa là của riêng lượt bí cảnh ấy (tên theo nơi, ví dụ "Chìa khóa · Trạch Uyên Bí Cảnh"): nhặt lên không vào hành trang, không mang sang bí cảnh khác hay lượt khác, không giao dịch, bán hay vứt được; rời bí cảnh là mất. Thanh trên đầu màn hình đếm số chìa đang có. Không có chìa thì đứng cạnh rương sẽ báo "Cần Chìa khóa bí cảnh". Giết hết yêu thú của lượt thì chắc chắn đủ chìa cho cả hai rương: khi số yêu thú còn lại chỉ vừa đủ, mỗi con chắc chắn rơi một chìa còn thiếu.
+
+ 
+Cổng ra hỏi trước
+ (từ 23/10): bước lên cổng ra hiện hộp hỏi "Rời …?", bấm Đồng ý mới rời; lỡ bước vào thì bấm Hủy. Muốn rời sau khi đã Hủy thì bước ra khỏi cổng rồi bước vào lại. Rương thưởng của boss nằm ở chỗ boss ngã, cách xa cổng ra.
+
+ 
+Hạ boss trong vòng 
+10
+ phút: thêm một rương ở chỗ boss ngã (rương này không cần chìa).
+
+ 
+Boss bí cảnh có thể rơi Ngộ Đạo Thạch, Ấn chỉ có trong bí cảnh (Huyễn Ảnh, Linh Tuyền, Trấn Hồn) và một vật liệu boss để lên phẩm Trúc Cơ; Sơn Tiêu Lão Tổ rơi Lão Tổ Yêu Đan.
+
+ 
+Bí Cảnh Đồ
+: gom 
+5
+ mảnh rồi nhấp để ghép, nhấp Bí Cảnh Đồ để tự mở một khe riêng ngay chỗ đứng.
+
+ 
+Qua 
+200
+ lượt bí cảnh (có hạ boss) được ngoại trang 
+Bí Cảnh Hành Giả Bào
+.
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Đồng đạo thuê
+
+ 
+Đi một mình mà cần người cùng đánh boss: vào 
+Túy Tiên Tửu Quán
+ (cửa quán ở Thanh Khê Thôn) gặp 
+Hộ pháp Trương Thanh Sơn
+, chọn 
+Thuê đồng đạo
+.
+
+ 
+
+ 
+Thuê tối đa 
+2
+ người cùng lúc, mỗi lần thuê 
+30 phút, 1 giờ, 10 giờ
+ (tối đa 
+10
+ giờ mỗi người). Giờ chỉ trôi khi đang ở trong game.
+
+ 
+Đồng đạo cùng cảnh giới với người thuê, mặc đồ tân thủ nên yếu hơn người có trang bị. Họ đi theo, đánh mục tiêu của đạo hữu, né vùng chiêu boss khoảng 
+70%
+ lần, không bước qua cổng vùng.
+
+ 
+Gục ngã thì 
+60
+ giây sau đứng dậy; gục ngã lần thứ 2 trong một lần thuê là rời đi luôn, giờ còn lại không hoàn.
+
+ 
+Không nhặt đồ, không chia tu vi: phần sát thương của họ được tính vào bảng công boss nhưng phần thưởng của họ bỏ đi. Nghĩa là họ giúp đạo hữu hạ boss nhanh hơn mà không lấy gì; muốn có phần góp sức thì đạo hữu vẫn phải tự đánh liên tục tới lúc boss gục.
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+Tự động
+
+ 
+Bật trong Cài đặt (
+Esc
+):
+
+ 
+
+ 
+Tự đánh
+ (không chạy trong thành và làng): đứng yên giây lát là nhân vật tự tìm yêu thú đang chọn hoặc yêu thú hung hãn trong khoảng 
+200
+ px, bước tới đánh thường và tung các chiêu trên thanh khi đã hồi và đủ linh lực; bộ kỹ năng đang dùng hết chiêu dùng được thì tự chuyển sang bộ còn lại. Không đuổi xa khỏi chỗ đứng, không đi qua cổng vùng. Bật / tắt nhanh bằng 
+H
+ (đổi phím được).
+
+ 
+Tự đánh không tự tắt
+ (từ 05/11): đi bằng phím, chuột hay cần gạt thì nó không lái nhân vật nhưng vẫn ra chiêu và đánh thường vào quái trong tầm dọc đường, đứng lại là đánh tiếp từ chỗ mới. Bấm vào người chơi khác cũng không tắt (bấm lần nữa vẫn mở menu của họ); quái chọn mà không tới được thì bỏ qua, đánh con kế; chết rồi hồi sinh thì chạy lại. Chỉ tắt khi bấm tắt.
+
+ 
+Kiểu tự đánh
+: 
+Liên tục
+ đánh hết con này sang con khác; 
+Một con
+ đánh từng con một: con đang chọn trước (chưa chọn thì con gần nhất), không đổi con giữa chừng, hạ xong tự tìm con kế trong tầm và đánh tiếp cho tới khi tắt Tự đánh (từ 30/11; trước đó hạ xong một con là đứng chờ). Bấm chọn con khác thì đánh con đó trước.
+
+ 
+Cách di chuyển khi tự đánh
+: 
+Mặc định
+ đuổi theo mục tiêu, bước tới đánh; 
+Đứng yên
+ đứng nguyên chỗ, chỉ đánh quái đã vào tầm; 
+Săn quái
+ (chỉ với Liên tục) hết quái gần thì tự chạy tới con gần nhất trên bản đồ, không thấy con nào thì sang bãi quái khác, không qua cổng chuyển map. Trong Tiên Khư Tự đánh luôn chỉ đánh quanh mình (Săn quái tạm tắt, ra Khư dùng lại).
+
+ 
+Tránh boss / Tránh tinh anh
+ (từ 23/11, làm lại 25/11, mặc định tắt): bật thì Tự đánh (Liên tục, Một con, đánh dọc đường) và Săn quái không tự chọn boss (boss thế giới, boss bản đồ, Yêu vương, boss thú triều, bí cảnh, Tiên Khư...) hay yêu thú tinh anh. Mỗi con có một vòng nguy hiểm bằng tầm phát hiện của nó cộng thêm 5 ô (tinh anh: 190 px ban ngày, 220 px ban đêm): không đánh quái trong vòng, không đi xuyên qua vòng, đứng trong vòng thì bước ra. Tinh anh vẫn lao vào thì đánh trả; sinh lực dưới 35% mà nó còn trên một phần tư máu thì uống đan nếu bật Tự hồi sinh lực, không uống được thì chạy ra xa tới khi nó bỏ (chỉ khi mình chạy nhanh hơn nó). Boss vẫn lao vào thì không đánh trả, chạy ra khỏi vùng giữ của nó (kể cả Đứng yên) tới khi nó bỏ, rồi không quay lại cho tới khi boss về chỗ; đứng trong vùng cảnh báo dưới đất của boss thì bước ra. Bấm chọn hoặc khóa nó thì Tự đánh đánh như thường. Tâm Ma của chính mình và Uyên Hạch Độc Tôn trong phòng Uyên Hạch (từ 09/12) vẫn đánh; chiêu diện rộng vẫn có thể trúng con đứng cạnh.
+
+ 
+Tự nhặt
+: hút đồ rơi của mình trong khoảng 
+250
+ px (cộng 
+tầm nhặt
+ của trang bị và nhẫn trữ vật) vào người, không cần chạy tới, cả lúc đang đi hay đang đánh. Từ 12/11 món phải 
+nằm trên đất đủ 1 giây
+ mới tự nhặt (cả đi ngang qua); bấm nhặt tay thì lấy ngay; trong Tiên Khư giữ luật cũ. Đồ của người khác không đụng tới. Bộ lọc nhặt ở Cài đặt → Nhặt đồ.
+
+ 
+Tự hồi sinh lực / linh lực
+: tụt dưới ngưỡng phần trăm tự chọn (10–90%) thì tự uống đan như bấm 
+Q
+/
+E
+; chọn được loại đan ưu tiên. Chạy cả khi tắt Tự đánh. Hết đan thì báo một lần.
+
+ 
+Tự tìm đường
+: nút 
+Tìm đường
+ ở bảng nhiệm vụ tự đi tới mục tiêu, qua cổng vùng và Truyền Tống Trận.
+
+ 
+Tiết kiệm pin
+ (từ 24/11, Cài đặt → Tự động → 
+Treo máy
+, trên điện thoại là nhóm đầu tiên): bấm 
+Bật
+ là Tự đánh bật theo các mục trên, Cài đặt đóng và màn hình gần như tắt: không vẽ bản đồ, nhân vật, hiệu ứng, không nhạc, không tiếng, khung hình thấp để treo máy đỡ tốn pin. Màn hình đen chỉ còn vài dòng mờ (giờ, tên, cảnh giới, sinh lực, linh lực, Tự đánh đang làm gì, tu vi, linh thạch, yêu thú đã hạ, thời gian treo; gục ngã, bị người chơi đánh, hành trang đầy, tin nhắn riêng). Mạng, Tự đánh, Tự nhặt, Tự hồi, Tự hồi sinh, bế quan vẫn chạy; lời mời tỷ thí, tổ đội, giao dịch tự từ chối. Chạm hay bấm phím chỗ nào cũng không làm gì: muốn chơi tiếp bấm nút 
+Thoát
+ ở góc dưới bên phải rồi chọn 
+Có
+; Tự đánh vẫn bật sau khi thoát.
+
+ 
+
+ 
+Cài đặt được nhớ cả khi tải lại trang. Trong lúc tỷ thí không uống đan được.
+
+ 
+
+
+ 
+
+ 
+Hồi phục và ngồi nghỉ
+
+ 
+
+ 
+Ra khỏi giao chiến, cứ 
+2
+ giây hồi 
+2%
+ sinh lực. Linh lực hồi 
+10%
+ mỗi 2 giây khi đang đánh, 
+20%
+ khi đã ngưng.
+
+ 
+Ngồi nghỉ
+ (
+V
+, sau khi đứng yên 
+3
+ giây): hồi nhanh gấp 
+3
+. Bấm lại hoặc đi là đứng dậy.
+
+ 
+Mỗi đòn thường trúng hồi 
+3%
+ linh lực.
+
+ 
+Đan uống bằng 
+Q
+/
+E
+, mỗi loại hồi 
+1 s
+.
+
+ 
+Y sư Bạch Viễn
+ ở Thanh Khê Thôn chữa lành đầy máu, đầy linh lực miễn phí.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Bế quan
+
+ 
+Ngồi yên tu luyện ngay tại chỗ (được một nửa tu vi của người đang đánh quái), hoặc đơn giản là thoát game (một phần tư).
+
+ 
+
+ 
+Ở bất kỳ bản đồ nào trừ bí cảnh, không đang giao chiến, không cưỡi thú: mở Nhân vật (
+C
+) bấm 
+Bế quan
+ (nhiệm vụ cần bế quan thì bấm nút 
+Bế quan
+ ngay trên dòng nhiệm vụ). Nhân vật ngồi lơ lửng tại chỗ, linh khí xung quanh tụ về.
+
+ 
+Mỗi giờ ngồi được 
+50%
+ lượng tu vi một giờ đánh quái cùng bậc (
+60
+ con mỗi giờ; xem cột "Bế quan mỗi giờ" ở 
+Cảnh giới
+), tu vi vào dần trong lúc ngồi. Ngồi bế quan khi đang online không giới hạn giờ (từ 02/12).
+
+ 
+Thoát game
+ (còn sống, ngoài bí cảnh) cũng tính là bế quan, mỗi giờ 
+25%
+ tu vi một giờ đánh quái (nửa mức ngồi): vào lại game thì nhận ngay tu vi của số giờ vắng mặt, báo trong khung chat. Phần thoát game (vắng mặt, hay thân ngồi lại khi đã thoát) tính tối đa 12 giờ mỗi ngày (qua 0:00 giờ Việt Nam là ngày mới). Thoát khi đang là hồn ma hay đang trong bí cảnh thì không được gì.
+
+ 
+Đi lại, ra chiêu, bấm 
+V
+ hay nút 
+Xuất quan
+ là đứng dậy. Bị yêu thú đánh trúng là bế quan bị cắt ngang (vẫn giữ phần tu vi đã ngồi).
+
+ 
+Thoát game khi đang bế quan: thân vẫn ngồi lại trên bản đồ, người khác nhìn thấy, tu luyện tiếp tới hết giờ trong ngày. Bị đánh hay bị giết là thân biến mất; vào lại game khi thân còn ngồi thì về đúng chỗ đó, vẫn đang bế quan. Đổi nhân vật thì đứng dậy, không để thân lại (thời gian sau đó tính như thoát game).
+
+ 
+Tự bế quan khi thoát game
+ (chỉ người đã có 
+động phủ
+; tắt ở Cài đặt › Tự động): thoát game, tắt trang hay rớt mạng ở làng, thành, sơn môn Ngự Phong Tông hay trong phủ của mình thì nhân vật về phủ bế quan, không để thân lại trên bản đồ. Vào lại game là đang ở trong phủ cạnh bồ đoàn; số giờ vắng tính như ngồi bồ đoàn Tĩnh thất (cấp 1 / 2 / 3 gấp 1,5 / 2 / 3 lần bế quan thường), chung 12 giờ mỗi ngày, tự dừng sau 24 giờ không vào game. Đang đánh, tỷ thí, Sát lục, câu cá hay ở ngoài bãi thì không tính.
+
+ 
+Tụ Linh Đan
+ (ăn trước khi bế quan): 12 giờ tới bế quan được gấp đôi. Mua ở Dược sư Liễu Nhi hoặc cửa hàng Tiên Thạch.
+
+ 
+Công pháp đang vận nhận thêm 
+50%
+ lượng tu vi bế quan để luyện tầng.
+
+ 
+
+ 
+Ở Viên mãn thì tu vi bế quan dư cũng vào Căn Cơ. Vừa ngồi xuống là đã tính là đã bế quan (cho nhiệm vụ). Ngồi ở bãi yêu thú thì yêu thú hung hãn vẫn tới đánh: nơi an toàn mới yên.
+
+ 
+
+
+ 
+
+ 
+Chết và hồi sinh
+
+ 
+Sinh lực về 0 là gục ngã: xác nằm lại thành mộ, đạo hữu thành 
+hồn phách
+ đi lại được trong vùng đó (không qua cổng, không hái thuốc, không vào bí cảnh). Một bảng hiện ra cho chọn:
+
+ 
+
+ 
+Về làng
+: tỉnh dậy ở Thanh Khê Thôn với đầy sinh lực, linh lực. Luôn miễn phí.
+
+ 
+Hồi sinh tại chỗ
+ (ngay chỗ mộ):
+ 
+
+ 
+Luyện Khí, Trúc Cơ: miễn phí, 50% sinh lực.
+
+ 
+Kim Đan tới Hóa Thần: một 
+Hoàn Hồn Phù
+ hoặc 300 linh thạch × bậc cao nhất của vùng, 50% sinh lực. Tiên Ma Chiến Trường tính theo bậc của mình (
+Ma Vực
+).
+
+ 
+Từ Luyện Hư: chỉ bằng Hoàn Hồn Phù, 30% sinh lực.
+
+ 
+
+ 
+
+ 
+
+ 
+Mất gì:
+ Luyện Khí và Trúc Cơ không mất gì. Kim Đan mất 
+0,1% tu vi đang có
+ (làm tròn xuống, cả khi đang ở bình cảnh; từ 05/11, trước đó 10%). Nguyên Anh và Hóa Thần mất 2% thanh tu vi của kỳ; từ Luyện Hư mất 5% và bị 
+mệt mỏi
+ 
+5
+ phút (−20% Công, Thủ). Không bao giờ tụt kỳ; đồ đạc không rơi. Gục ngã giữa đột phá là đột phá thất bại.
+
+ 
+Chết ở đâu, vì ai và vì sao được ghi trong 
+Sổ Thù Hận
+ (Menu → Nhân vật &amp; tu luyện).
+
+ 
+Công pháp Chu Tước Niết Bàn Kinh (tầng 7) có chiêu Chu Tước Hộ Hồn: gục ngã trong lúc buff còn là sống lại tại chỗ với 30% sinh lực.
+
+ 
+Tự hồi sinh
+ (Cài đặt, mặc định tắt): gục ngã mà quá số giây đã chọn không bấm gì (chỉnh bằng − / + từ 5 đến 300 giây, mặc định 300, lưu riêng từng nhân vật) thì tự hồi sinh tại chỗ, tốn như bấm tay (Hoàn Hồn Phù, không có thì linh thạch); không đủ thì tự về nơi an toàn, không tốn gì. Không áp trong Tiên Khư, Công thành, bí cảnh, phó bản, Thiên Lao và khi đang mang sát khí. Tiên Khư có luật chết riêng (Ngã Quỵ, Khư Hồn): xem 
+Hướng dẫn Tiên Khư
+.
+
+ 
+
+
+ 
+
+ 
+Hành trang
+
+ 
+
+ 
+Túi là 
+một lưới chung
+ 
+300
+ ô cho mọi loại đồ (từ 12/11; năm tab Trang bị, Dược liệu, Tiêu thụ, Đột phá, Linh Văn đã bỏ), lăn chuột (điện thoại: vuốt) để xem hết. Món mới vào ô trống đầu tiên. 
+Sắp xếp
+ gom cả túi theo loại; nút 
+Lọc theo phẩm
+ làm mờ trang bị dưới phẩm đã chọn.
+
+ 
+Mở rộng túi
+: túi gốc 
+300 ô
+. Đeo 
+nhẫn trữ vật
+ thêm 50 / 100 / 200 / 400 / 700 ô theo bậc nhẫn. 
+Mở rộng Hành trang
+ ở Cửa hàng › trang Rương đồ (từ 24/11): mỗi lần 
++10 ô
+, 5 Tiên Thạch, mỗi nhân vật tối đa 10 lần. Cả túi tối đa 
+1.000 ô
+. Nút 
++
+ mở rộng bằng Tu Di Thạch đã bỏ từ 13/11; ô đã mở trước đó giữ lại thành ô kế thừa, tính số lớn hơn giữa ô kế thừa và ô của nhẫn (không cộng dồn).
+
+ 
+Tab rương chuyên dụng
+: các 
+Rương chuyên dụng
+ tài khoản đã mở hiện thành tab màu ở đầu Hành trang (kiểu PoE2; mũi tên trái / phải khi hàng tab dài hơn khung). Ngay sau tab cuối là tab 
++
+: bấm vào hiện các tab chưa mua kèm giá Tiên Thạch, bấm một dòng có bước xác nhận mới mua; mua đủ thì tab + ẩn. Kéo một món lên tab của nó để cất; trong tab, nhấp để lấy ra túi, chuột phải để lấy ra và dùng ngay, có nút Cất hết. Danh sách của tab + lăn chuột (điện thoại: vuốt). Lưới túi và lưới trong tab có thanh lăn bên phải: kéo con trượt, bấm vào rãnh để lật một trang.
+
+ 
+Hộp Chế tác
+ (13/11): tab Chế Tác gộp Rương Chế Tác, quặng bậc 1–9 và Hồn Ấn, cùng Thần Sa, Hộ Khí Phù; Ấn ở tab Ấn riêng; châm và Tinh thạch sang tab Linh Văn. Các tab đã mở hiện thành icon trên một hàng; bấm icon Chế Tác để mở / đóng hộp bên trái Hành trang. Đồ chế tác nhận được (nhặt, thưởng, mua, thư) tự vào hộp, Ấn vào tab Ấn; lần đầu vào game, đồ chế tác trong túi cũng tự vào. Máy tính: chuột trái nhấc / kéo (thả lên món trong túi, đang mặc hay ô giữa: dùng; thả ra ngoài: lấy ra túi, Shift nhập số), chuột phải dùng (Phù: bật / tắt). Điện thoại: chạm xem, chạm giữ rồi kéo để nhấc, chạm hai lần để dùng (các món dùng được sáng nhấp nháy). Đá chỉ bị trừ khi đập. Từ 08/12 hộp có thêm một hàng đá Uyên và Huyết Tinh Thạch; khung 
+Phù · Uyên · Nguyên Anh
+ giữ đồ của giếng Uyên Nhãn và đồ rèn Nguyên Anh. Từ 05/12 công tắc 
+Nguyên liệu
+ dưới ô giữa chọn dùng đồ 
+Chưa khóa
+ (món giữ nguyên, bán được) hay 
+Khóa
+ (món bị khóa theo); thẻ Chế tác của Thợ rèn dùng chung công tắc (
+Chế tác
+).
+
+ 
+Giá tab
+: mỗi rương chuyên dụng và mỗi trang rương tự đặt tên 50 Tiên Thạch không khóa, mua một lần cho cả tài khoản (thời gian thử nghiệm mở miễn phí; từ khi Open Server phải mua).
+
+ 
+Vẻ ngoài mở cho cả tài khoản
+ (07/12): ngoại trang, cánh, hào quang, lưng, dù, dấu chân, da bế quan và thú cưỡi 
+Khóa
+ mua hay nhận một lần là 
+mọi nhân vật trong tài khoản đều dùng được cùng lúc
+, nhân vật này mặc không lấy mất của nhân vật kia. Món đã mở nằm trong Tủ Linh Thú &amp; Ngoại Trang (không cần mua tab) và hiện là đã có trong ô Ngoại trang: bấm một lần để mặc, bấm R để cưỡi lại thú vừa cưỡi; cởi ra không sinh thêm món nào. Món đã mở không lấy ra khỏi tủ, không bán, không giao dịch, không lên sạp; Cửa hàng ghi 
+Đã có
+ cho cả tài khoản. Nhận thêm một món Khóa đã mở (bất kể nhân vật nào nhận) vẫn đổi thành 500 linh thạch như trước. Món 
+không Khóa
+ vẫn là vật phẩm thường: một người mặc, bán và giao dịch được, không mở cho tài khoản. Trứng linh thú Khóa ấp một lần là hết, thú nở ra mở cho cả tài khoản. Những gì tài khoản có từ trước được mở ở lần đăng nhập đầu sau cập nhật; món Khóa trùng nhau giữa các nhân vật được đổi 500 linh thạch mỗi món, một lần. Xóa nhân vật không làm mất món đã mở. Trong Tiên Khư và khi đang giao dịch không mặc từ tủ được (cởi thì được). Ở các rương khác, chồng Khóa vẫn là của riêng nhân vật đã cất.
+
+ 
+Đồ mới nhận
+ (nhặt, thưởng, mua, luyện đan, chế ra) vào thẳng tab của nó nếu tab đã mở và còn chỗ, kể cả đan và phù đang gắn phím; món không có tab thì vào túi. Trang bị thường luôn vào túi. Trong Tiên Khư, khi là hồn phách hay đang giao dịch thì không vào tab nào. Luyện đan xong không thấy đan: xem 
+bên dưới
+.
+
+ 
+Khóa món
+: Ctrl + nhấp một món (cả đồ đang mặc) để khóa hay mở khóa; điện thoại chạm món rồi bấm nút Khóa / Mở khóa. Món khóa có ổ khóa nhỏ ở góc ô, không bán cho NPC, không nghiền (cả Nghiền tất cả), không vứt hay hủy, không lên Hoán Bảo Đài hay sạp, không giao dịch, không làm vật liệu rèn hay luyện, không dùng hết (đan khóa không uống được); trang bị khóa vẫn mặc, cởi bình thường và cởi ra vẫn khóa. Khác với 
+Khóa
+ (ràng buộc) của đồ nhận từ nhiệm vụ. Đồ cùng loại (trừ trang bị) xếp chồng. Vật phẩm nhiệm vụ không chiếm ô.
+
+ 
+Linh thạch tối đa 
+100.000.000
+; vượt quá là mất phần dư.
+
+ 
+Chuột phải để dùng nhanh; kéo ra ngoài để vứt (
+Shift
+ để vứt một cái). Đồ có giá trị (trang bị Hiếm trở lên hoặc đã cường hóa, hay cả chồng đáng từ 100 linh thạch) sẽ hỏi lại trước khi vứt.
+
+ 
+Mỗi tài khoản tối đa 
+3
+ nhân vật; túi đồ riêng từng nhân vật.
+
+ 
+
+ 
+Thu đan xong không thấy đan, cũng không thấy Phế Đan
+
+ 
+Đan không mất: nó vào thẳng tab của nó trong Hành trang, nên lưới túi không có gì mới. Tìm ở những chỗ này:
+
+ 
+
+ 
+Mẻ thành
+: đan nằm ở tab 
+Đan Dược
+. Tụ Linh Đan mỗi mẻ 2 viên, ở nhóm Đan khác &amp; trà. Đan đột phá ở tab 
+Đột Phá
+.
+
+ 
+Mẻ hỏng
+: 1 Phế Đan nằm ở tab 
+Dược Liệu
+, nhóm Phụ liệu luyện đan. Nguyên liệu mất dù mẻ thành hay hỏng, vì lò lấy lúc bấm Khai lô.
+
+ 
+Hết chỗ chứa
+: lò báo cần mấy ô trống và chưa cho thu, đan vẫn nằm trong lò. Hiếm khi thiếu chỗ giữa chừng thì phần dư gửi qua thư.
+
+ 
+
+ 
+Từ 26/12 dòng báo lúc thu ghi luôn nơi đan về, ví dụ "Mẻ Tụ Linh Đan thành: 2 viên (2 Vô văn). Đã vào tab Đan Dược của Hành trang."
+
+ 
+Nếu các chỗ trên đều không có, nhiều khả năng đã bấm nhầm 
+Hủy
+. Khi mẻ chưa xong, nút Hủy nằm đúng chỗ nút Thu (trên điện thoại nút này hiện đồng hồ đếm ngược và dấu ×); hủy mẻ đang luyện là mất nguyên liệu và không ra gì. Mẻ đã xong thì không hủy được nữa: từ 26/12 bấm Hủy cũng thành thu đan.
+
+ 
+Lò trong động phủ có thể bị khách lấy trộm một phần, nhưng luôn còn lại ít nhất nửa mẻ, và chủ phủ có tin báo.
+
+ 
+Hai ô cùng món mà không chồng lên nhau
+
+ 
+Một món chỉ chồng với ô giống nó ở mọi điểm sau. Khác một điểm là thành hai ô riêng:
+
+ 
+
+ 
+Khóa và không khóa
+: ô có dải đỏ góc dưới trái là đồ 
+khóa
+; ô không có dải là đồ thường. Hai loại không bao giờ chồng, để đồ khóa không lọt ra chợ hay giao dịch.
+
+ 
+Đồ quà sự kiện Tuyết Dạ
+: rê chuột thấy dòng "Đồ quầy Tuyết Ông: không bán cho cửa hàng". Trông giống hệt đồ khóa thường nhưng không bán được cho NPC, nên đứng riêng.
+
+ 
+Đồ mua ở Hoán Bảo Đài đang chờ 7 ngày
+ (dải xanh biển góc dưới phải), đồ 
+khóa tay
+ (ổ khóa nhỏ), đan khác đan văn: mỗi loại đứng riêng.
+
+ 
+
+ 
+Gộp ô (từ 19/12)
+
+ 
+Hai ô giống hệt nhau mà đã tách (do chia chồng, lấy từ rương, hết hạn chờ 7 ngày…) giờ gộp lại được:
+
+ 
+
+ 
+Kéo
+ ô này thả lên ô giống hệt nó: hai ô thành một, nằm ở ô được thả lên. Thả lên ô khác loại thì vẫn đổi chỗ như cũ.
+
+ 
+Sắp xếp
+ trong Hành trang gộp mọi ô giống hệt rồi mới xếp (cả khi chỉ xếp một thẻ lọc).
+
+ 
+Chỉ gộp ô giống ở 
+mọi
+ điểm phía trên: khóa với khóa, không khóa với không khóa. Đồ khóa tay không gộp (mở khóa tay trước). Ví dụ 4 ô Kim Hoàn Xà Đảm (6 khóa, 2 không khóa, 1 khóa, 1 khóa) sau Sắp xếp còn 2 ô: 8 khóa và 2 không khóa.
+
+ 
+Rương (kho phủ) vẫn gộp như trước: thả lên ô giống nó là cộng vào.
+
+ 
+
+ 
+Muốn dùng mảnh khóa cùng mảnh không khóa thì dùng 
+Ghép chung
+ ở bàn Ghép mảnh, không gộp trong túi.
+
+ 
+Ghép mảnh nguyên liệu đột phá: Diệp Hoàn và Liễu Nhi
+
+ 
+10 Mảnh của một nguyên liệu đột phá (Trúc Cơ, Ngũ Hành Tinh Hoa, Kim Đan) ghép thành 1 nguyên liệu. Mảnh tự ghép khi trong Hành trang đủ 10 mảnh cùng loại (cùng khóa hoặc cùng không khóa); bàn Ghép mảnh dùng cho lúc tự ghép chưa làm được.
+
+ 
+
+ 
+Ở đâu
+: 
+Đan sư Diệp Hoàn
+ (Thanh Vân Thành; có cả Tinh luyện) và từ 19/12 cả 
+Dược sư Liễu Nhi
+ (Thanh Khê Thôn; chỉ có Ghép mảnh). Nói chuyện, chọn "Ghép mảnh nguyên liệu đột phá".
+
+ 
+Chỉ tính Hành trang
+ (túi và các thẻ rương chuyên dụng), không tính Rương thường của phủ.
+
+ 
+Khóa và không khóa
+: đủ 10 mảnh khóa thì ra đồ khóa; đủ 10 không khóa thì ra đồ không khóa. Riêng lô nào cũng chưa đủ nhưng gộp hai lô thì đủ: nút thành 
+Ghép chung (ra đồ khóa)
+. Bấm vào sẽ 
+hiện thông báo hỏi trước
+: lấy hết mảnh khóa trước, thêm mảnh không khóa cho đủ 10, nguyên liệu ra là 
+đồ khóa
+; mảnh không khóa còn dư vẫn không khóa. Đồng ý mới ghép, Hủy thì không mất gì.
+
+ 
+Túi đầy thì không ghép, báo "Hành trang đã đầy".
+
+ 
+
+ 
+Tinh luyện với đồ khóa (chỉ ở Diệp Hoàn)
+
+ 
+Tinh luyện: 3 Tinh Hoa thường cùng hệ + linh thạch thành 1 Tinh Hoa thuần. Đồ khóa đi theo cùng luật như Ghép mảnh:
+
+ 
+
+ 
+Đủ 3 khóa
+: bàn lấy 3 khóa trước, ra thuần 
+khóa
+, Tinh Hoa không khóa giữ nguyên để bán. Không có hộp hỏi, vì không có đồ không khóa nào bị biến thành khóa; dưới bàn có dòng "· Thành phẩm khóa" và số đếm tô màu khóa.
+
+ 
+Không đủ 3 khóa nhưng đủ 3 không khóa
+: dùng 3 không khóa, ra thuần không khóa.
+
+ 
+Phải trộn khóa với không khóa mới đủ 3
+: nút thành 
+Luyện chung (ra đồ khóa)
+. Từ 19/12 bấm vào 
+hiện hộp hỏi trước
+ (lô khóa có mấy, lô không khóa có mấy, thuần ra sẽ khóa); Đồng ý mới luyện, Hủy thì không mất gì. Đây là lúc duy nhất đồ không khóa bị dùng để ra đồ khóa.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Thư
+
+ 
+Hộp thư nhận quà và đền bù từ ban quản trị, và đồ boss của mình khi đã thoát game trước lúc nhặt. Mở bằng biểu tượng 
+Thư
+ ở hàng menu góc trên phải; cửa sổ Thư mở bên trái, Hành trang bên phải.
+
+ 
+
+ 
+Thư nằm trong hộp tới khi bấm 
+Nhận
+; không tự vào túi.
+
+ 
+Nhận cả lá hoặc không: túi phải đủ chỗ cho mọi món trong thư và linh thạch, Tiên Thạch không vượt trần, không thì báo lý do.
+
+ 
+Nhận hết
+ (nút xanh cạnh Nhận, từ 05/11): nhận lần lượt mọi thư còn đồ và đánh dấu đọc mọi thư. Lá nào túi hay trần tiền không chứa nổi thì giữ nguyên trong hộp, thử tiếp lá sau; xong báo đã nhận mấy thư, còn mấy thư chưa nhận.
+
+ 
+Quà của boss lang thang Thanh Tiêu Tinh Long, quà đền bù hay quà bảo trì cũng tới bằng thư khi lúc đó đạo hữu đang offline.
+
+ 
+Thư tới cả khi đang offline; lần vào sau vẫn còn.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Góp ý
+
+ 
+Nút 
+Góp ý
+ ở góc dưới bên trái màn hình: viết điều muốn báo (lỗi, ý tưởng, chỗ khó hiểu; tối đa 1.000 chữ) rồi Gửi, lời nhắn tới thẳng người làm game. Cần đang chơi trực tuyến; gửi liền tay được vài lần, sau đó phải chờ một lúc giữa hai lần.
+
+ 
+
+
+ 
+
+ 
+Cài đặt
+
+ 
+Esc
+ mở Cài đặt khi không có cửa sổ nào đang mở. Đang Tự đánh hay đang giao chiến thì 
+Esc
+ mở thẳng Cài đặt, không bỏ chọn mục tiêu; đã gục ngã hay đang làm Khư Hồn cũng mở được.
+
+ 
+Thẻ bên trái, từ trên xuống: 
+Ngôn ngữ
+, 
+Tự động
+, 
+Nhặt đồ
+, 
+Hiển thị
+, 
+Đồ hoạ
+, 
+Âm thanh
+, 
+Phím tắt
+ (chỉ máy tính), 
+Chung
+.
+
+ 
+
+ 
+Ngôn ngữ
+ (thẻ đầu tiên): chọn giữa 
+Tiếng Việt
+, 
+English
+, 
+Tiếng Trung Phồn thể (繁體中文)
+ và 
+Tiếng Thái Lan (ภาษาไทย)
+ (thêm từ 13/12), ô đang dùng có dấu tích. Bấm ngôn ngữ khác rồi đồng ý là trang tự tải lại sang ngôn ngữ mới; nhân vật, đồ và tiến độ giữ nguyên. Màn đăng nhập cũng có nút đổi ngôn ngữ ở góc.
+
+ 
+Âm thanh
+: tiếng trong game (tiếng rơi đồ quý), nhạc nền bật / tắt (phím 
+N
+) và âm lượng nhạc. Từ 05/11 có nhạc riêng cho Tiên Khư, cho từng vùng Ngự Phong Tông và nhạc boss (Trúc Cơ, Kim Đan, boss lớn).
+
+ 
+Hiển thị
+: tên trên đầu (
+Alt
+), số sát thương, rung màn hình, đồ hoạ nhẹ (điện thoại bật sẵn), 
+Chiêu người khác
+ và 
+Chiêu của mình
+ (từ 09/12 chọn độ rõ Ẩn / 25 / 50 / 75 / 100: 100 là rõ hẳn, chiêu người khác rõ như chính họ thấy, không phụ thuộc họ chỉnh máy họ thế nào; càng nhỏ hiệu ứng chiêu càng mờ, Ẩn là không vẽ; hai dòng tính riêng, đổi mức thì hình đang hiện cũng đổi ngay; vùng nguy hiểm của quái và boss, số sát thương, vòng ngắm, dấu trên mục tiêu luôn rõ), 
+Người chơi khác
+ (Tất cả / 20 / 10 / 5 / Ẩn: bao nhiêu người khác vẽ cùng lúc, tổ đội trước, rồi bang, rồi người gần nhất; tổ đội, đối thủ PvP và mọi người ở Võ Đài, Công thành, Tiên Khư luôn hiện), ngày đêm, đêm sáng hơn, thu phóng màn hình, hiện FPS.
+
+ 
+Tự động
+: các tùy chọn ở mục 
+Tự động
+, Tự hồi sinh, nút 
+Tiết kiệm pin
+ để treo máy.
+
+ 
+Phím tắt
+: đổi phím mở cửa sổ và phím hành động (phím đã có việc khác thì hai việc đổi phím cho nhau), nút đưa mọi phím về mặc định.
+
+ 
+Về làng
+ khi kẹt ở góc map, 
+Mã quà tặng
+ (cũng có ở Menu → Giftcode), 
+Lưu tài khoản
+ (tài khoản khách), 
+Đổi nhân vật
+, 
+Đăng xuất
+.
+
+ 
+
+ 
+Cài đặt được nhớ trên trình duyệt.
+
+ 
+
+
+ 
+
+ 
+Khu
+
+ 
+Mỗi bản đồ đông người chia thành nhiều 
+khu
+ (bản sao của cùng bản đồ). Người ở khu khác không thấy nhau, không đánh nhau.
+
+ 
+
+ 
+Bản đồ săn
+: 
+30
+ khu, cả 
+30
+ khu luôn có trong bảng chọn (khu trống mở khi có người vào, hết người thì đóng). Mỗi khu 
+40
+ người (Vong Hồn Cổ Thành 
+20
+), thêm 
+10
+ chỗ cho người vào cùng tổ đội.
+
+ 
+Làng
+ (Thanh Khê Thôn, Lạc Hà Thôn, Huyết Sát Thôn): có sẵn 
+10
+ khu, mỗi khu 
+100
+ người; người về làng vào khu ít người nhất (có tổ đội ở làng thì vào khu của tổ đội), cả 10 khu đầy mới mở khu kế, tới Khu 
+50
+.
+
+ 
+Thành
+ (Thanh Vân Thành, Huyền Thiên Thành, Huyền Quy Thành, Vạn Ma Thành): có sẵn Khu 1, mỗi khu 
+100
+ người, đầy thì mở khu kế, tới Khu 
+50
+.
+
+ 
+Không chia khu: Thiên Lao, Chiến Trường Công Thành, Phá Quân Trường, Tiên Ma Chiến Trường, bí cảnh và phó bản, động phủ, Tiên Khư.
+
+ 
+Boss theo lịch
+ (boss bản đồ, boss thế giới) mỗi lượt ra ở 6 khu ngẫu nhiên của map (từ 12/12, trước đó 4; khu trống cũng có thể được chọn; từ 09/12 1 trong số khu đó là một 
+Khu Ưu Tiên
+ của map: khu đông nhất đang có người, từ 10/12 không ai thì Khu Ưu Tiên đầu tiên), mỗi khu một con, mỗi con trả quà riêng (
+ba lần đầu mỗi ngày
+). 
+Khu 1
+ giữ boss chặn đường, thú triều và linh dược. Mục tiêu 
+bảng truy nã
+ (từ 05/12) mỗi lần xuất hiện ra ở một khu ngẫu nhiên đang có người của map (không ra ở Khu Ưu Tiên), bảng ghi "đang ở Khu N"; khu đó đóng lại thì mục tiêu ra ngay ở khu khác còn mở. 
+Sự kiện bản đồ
+ mỗi lượt ra ở 2–3 khu ngẫu nhiên đang có người (Khu 1 cũng như mọi khu), mỗi khu một bản riêng, dòng báo ghi khu, mỗi nhân vật một phần mỗi lượt. Hồn Thú Loạn Thành chạy ở mọi khu của Thanh Vân Thành có người; Vọng Nguyệt Trúc Hồ mỗi khu một boss hồ.
+
+ 
+Đổi khu
+: nút khu trên HUD, nút khu ở bản đồ thế giới (
+M
+) hoặc hộp truyền tống mở bảng ô chọn khu (Trống, Vắng, Vừa, Đông, Đầy). Đổi xong phải chờ 
+60
+ giây mới đổi tiếp; không đổi được trong 
+60
+ giây sau một đòn PvP (đánh hay bị người chơi đánh), còn đánh quái hay bị quái đánh thì đổi tự do. Vừa đổi khu có 
+30
+ giây không đánh và không bị người chơi đánh.
+
+ 
+Quay lại bản đồ săn trong 
+10
+ phút thì về khu cũ. Tổ đội: 
+Triệu tập
+ đưa đồng đội về đúng khu của đội trưởng.
+
+ 
+
+ 
+Khu Ưu Tiên
+
+ 
+Từ 09/12 mọi map có khu có thêm 
+Khu Ưu Tiên
+ ở cuối bảng khu, ô viền khung đỏ: bản đồ săn 
+10
+ khu, làng, thành và hồ 
+2
+ khu. Ai cũng thấy trong bảng chọn khu; chỉ tài khoản có 
+Lệnh Bài Khu Ưu Tiên
+ vào được. Không bớt khu thường nào.
+
+ 
+
+ 
+Số khu
+: bản đồ săn Khu 
+31
+–
+40
+; làng, thành và Vọng Nguyệt Trúc Hồ Khu 
+51
+–
+52
+.
+
+ 
+Ai vào được
+: mọi nhân vật của tài khoản đã nạp đủ 
+1.000
+ Tiên Thạch (Mốc Nạp 
+1.000
+ trong Bảo Các Ưu Đãi), hoặc nhân vật giữ Lệnh Bài Khu Ưu Tiên (trong túi hay trong tab của nó). Không cần bấm dùng: lệnh bài tự có tác dụng.
+
+ 
+Lệnh bài
+: quà Mốc Nạp 
+1.000
+, khóa, không bán, không vứt, không giao dịch, không cất kho bang, giữ mãi. Tài khoản đã nhận Mốc Nạp 
+1.000
+ trước 09/12 được gửi lệnh bài qua Thư một lần. Tab 
+Khu Ưu Tiên
+ trong Bảo Các Ưu Đãi ghi tài khoản đã mở chưa.
+
+ 
+Chưa có lệnh bài
+: bấm ô khung đỏ thì hiện bảng lý do, bấm OK để tắt (nút Xem ưu đãi mở tab Khu Ưu Tiên). Game không tự đưa người chưa có lệnh bài vào Khu Ưu Tiên: vào map, về làng, hồi sinh, khu của tổ đội đều chọn khu thường; Triệu tập báo thành viên đó chưa đi được; Truy Tung Phù tới người đang ở Khu Ưu Tiên báo không đi được và không bị trừ.
+
+ 
+Trong khu
+: quái, đồ rơi, số người mỗi khu như khu thường của map; khu trống bấm là mở (lúc máy chủ quá đông vẫn mở được), hết người thì đóng sau khoảng một phút; khu vắng cũng không bị nhắc dời sang khu đông hơn.
+
+ 
+Boss và sự kiện
+: boss theo lịch mỗi lượt chắc chắn có 1 trong 6 khu là Khu Ưu Tiên: Khu Ưu Tiên đang có người (nhiều khu có người thì khu đông nhất); từ 10/12 không ai ở Khu Ưu Tiên thì boss vẫn ra ở 
+Khu Ưu Tiên đầu tiên
+ (bãi săn Khu 21, Kinh Cức Lâm và Vong Hồn Cổ Thành Khu 31, làng, thành, hồ Khu 51). Sự kiện bản đồ có thể ra ở Khu Ưu Tiên đang có người như mọi khu; bảng truy nã không ra ở Khu Ưu Tiên.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Câu cá: vùng nước
+
+ 
+Mỗi bản đồ có nước câu thuộc một 
+vùng nước
+ (Khê, Đầm, Hồ núi, Biển, Băng…); vùng nước quyết định cá nào cắn câu. Đồ giám cá ghi chỗ câu bằng tên vùng nước, không ghi tên bản đồ. Bảng đủ mọi bản đồ ở 
+Hướng dẫn câu cá › Nước câu
+.
+
+ 
+Khê
+
+ 
+Khê
+ là 
+suối
+: khe nước nhỏ chảy qua rừng, qua làng (chữ "khê" trong Thanh Khê Thôn). Nước ngọt, không có cá huyền thoại.
+
+ 
+
+ 
+Nước Khê ở
+: Thanh Khê Thôn (cần bậc 1, chỉ cá Phàm), Lạc Hà Thôn (cần bậc 1, tới cá Linh), Thiên Lao, ao Ngục Trì (cần bậc 1, tới cá Linh, từ 09/12), Kinh Cức Lâm (cần bậc 1), Thiên Niên Cổ Lâm (cần bậc 2), Tử Trúc Lâm (cần bậc 3).
+
+ 
+Cá của Khê
+: Thanh Lân Ngư và Linh Lý (Phàm, có ở mọi nước ngọt); Ngân Tuyết Ngư (Linh, ban đêm, mọi nước ngọt); 
+Bích Khê Ngư
+ (Linh, ban ngày, chỉ ở Khê và Vọng Nguyệt Trúc Hồ); 
+Thất Thải Lý
+ (Bảo, ban ngày, lúc Sau Mưa, chỉ ở Khê); 
+Đào Hoa Ngư
+ (Bảo, chỉ tuần mùa Xuân, chỉ ở Khê); cùng vật trôi.
+
+ 
+Ở Kinh Cức Lâm, Thiên Niên Cổ Lâm, Tử Trúc Lâm còn câu được hai cá Thiên Tượng 
+Hô Vũ Linh Quy
+ và 
+Thái Dương Kim Ngư
+ (bình minh, ban ngày), cần từ bậc 2 trở lên. Ba bến làng và Thiên Lao không có cá Bảo, cá Thiên Tượng.
+
+ 
+Vân Khê Ngư
+ trùng chữ "Khê" nhưng không ở suối: chỉ câu ở nước Thượng Giới (Huyền Quy Thành, Quy Khư Hải Nhãn, Thái Hư Tinh Hà).
+
+ 
+
+ 
+
+
+ 
+
+ 
+Hồn hoàn
+
+ 
+Sáu bậc Hồn hoàn là ngoại hình: đeo ở ô Hào quang của Ngoại trang, một vòng bay quanh người, 
+không có chỉ số
+. Hồn hoàn chỉ ra từ 
+Hồn Hoàn Bảo Hạp
+ (
+100
+ 
+Hồn Điểm
+ một lượt, xem 
+Hồn Thú Loạn Thành
+), không rơi ở đâu khác.
+
+ 
+
+ 
+
+ 
+Ngưng Hồn Đài
+ ở 
+Thiên Cơ lão nhân
+, Thanh Vân Thành (đóng khi Hồn Thú Loạn Thành đang diễn ra ở đó).
+
+ 
+Nâng bậc
+: 10 Hồn hoàn một bậc trong Hành trang thành 1 Hồn hoàn bậc kế. Có viên khóa thì viên mới khóa.
+
+ 
+Lục Hợp Hồn Luân
+: đủ một viên mỗi bậc trong Hành trang (không tính Rương, không tính viên đang đeo) là ghép chắc chắn, không tốn gì thêm. Luôn khóa, không chỉ số, không danh hiệu, không tách lại; sáu vòng hiện dưới chân thay vì quanh người.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Đan Độc
+
+ 
+Mỗi viên đan buff (và vài linh thảo dùng được) cộng Đan Độc theo bảng dưới; đan văn càng cao càng ít độc.
+
+ 
+
+ 
+Thanh 0–
+100
+, tràn được tới 
+130
+. Từ 
+70
+: mọi buff đan chỉ còn 
+75%
+. Từ 
+100
+: không ăn thêm đan buff được. Đan Độc không gây sát thương.
+
+ 
+Tự giảm 
+1
+ mỗi phút (cả lúc offline), 
+3
+ mỗi phút khi bế quan. Đan hồi tức thì, Tụ Linh Đan và đan đột phá không cộng Đan Độc.
+
+ 
+Giải Độc Đan
+ (luyện được) bớt Đan Độc theo đan văn, mỗi 
+1
+ giờ một viên.
+
+ 
+Trong 
+15
+ giây sau một đòn PvP (cho hay nhận) không uống được đan buff và đan hồi sinh lực (giờ Kho ở 
+Chướng Khí Khoáng Mạch
+: đan hồi sinh lực và linh lực chờ 
+5
+ giây, đan buff vẫn 15 giây). Trong Công thành, Tiên Khư và trận Võ Đài, buff đan tạm dừng (không trôi giờ), ra là chạy tiếp.
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 
+bathoangluc.online · Bách khoa
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Tài khoản
+
+ 
+Chơi ngay
+
+ 
+Bảo mật
+
+ 
+Điều khoản

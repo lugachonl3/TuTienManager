@@ -1,0 +1,271 @@
+[
+  {
+    "changed": true,
+    "prev_hash": "",
+    "build_hash": "916c5c9915f2",
+    "at": "2026-12-26T07:11:17",
+    "added_items": 405,
+    "added_bosses": 33,
+    "added_uniques": 90,
+    "added_skills": 379,
+    "stats": {
+      "vi_json_assets": 307,
+      "items": 405,
+      "bosses": 33,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 50,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "916c5c9915f2",
+    "build_hash": "916c5c9915f2",
+    "at": "2026-12-26T07:32:42",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 67,
+    "stats": {
+      "vi_json_assets": 307,
+      "items": 405,
+      "bosses": 33,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 50,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "916c5c9915f2",
+    "build_hash": "916c5c9915f2",
+    "at": "2026-12-26T07:53:28",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 67,
+    "symbols_extracted": 2154,
+    "added_symbols_count": 0,
+    "added_symbols_sample": [],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 307,
+      "items": 405,
+      "bosses": 33,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 50,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "916c5c9915f2",
+    "build_hash": "916c5c9915f2",
+    "at": "2026-12-26T08:37:51",
+    "added_items": 9,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 67,
+    "symbols_extracted": 2154,
+    "added_symbols_count": 0,
+    "added_symbols_sample": [],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 307,
+      "items": 414,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 50,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "916c5c9915f2",
+    "build_hash": "916c5c9915f2",
+    "at": "2026-12-26T08:38:15",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 67,
+    "symbols_extracted": 2154,
+    "added_symbols_count": 0,
+    "added_symbols_sample": [],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 307,
+      "items": 414,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 50,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "916c5c9915f2",
+    "build_hash": "916c5c9915f2",
+    "at": "2026-12-26T08:45:56",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 67,
+    "symbols_extracted": 2154,
+    "added_symbols_count": 0,
+    "added_symbols_sample": [],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 307,
+      "items": 414,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 50,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "916c5c9915f2",
+    "build_hash": "3ad99e0ee0a2",
+    "at": "2026-12-27T14:47:26",
+    "added_items": 35,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 70,
+    "symbols_extracted": 2160,
+    "added_symbols_count": 6,
+    "added_symbols_sample": [
+      "MakeTideBoss",
+      "OverBoss",
+      "TideBossMade",
+      "VuBringBoss",
+      "VuRemoveBoss",
+      "get_VuBossShown"
+    ],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 316,
+      "items": 449,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 53,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "3ad99e0ee0a2",
+    "build_hash": "09e297221421",
+    "at": "2026-12-27T22:54:07",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 70,
+    "symbols_extracted": 2160,
+    "added_symbols_count": 0,
+    "added_symbols_sample": [],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 316,
+      "items": 449,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 53,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "09e297221421",
+    "build_hash": "a3ee2b55d2cc",
+    "at": "2026-12-28T12:09:56",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 70,
+    "symbols_extracted": 2163,
+    "added_symbols_count": 3,
+    "added_symbols_sample": [
+      "GrowSiegeBoss",
+      "MeterLinhThuBuff",
+      "get_LinhThuPartyDamage"
+    ],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 316,
+      "items": 449,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 53,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "a3ee2b55d2cc",
+    "build_hash": "25e47bb2d86f",
+    "at": "2026-12-29T01:40:54",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 70,
+    "symbols_extracted": 2164,
+    "added_symbols_count": 2,
+    "added_symbols_sample": [
+      "SealRoars",
+      "soundSkill"
+    ],
+    "removed_symbols_count": 1,
+    "stats": {
+      "vi_json_assets": 316,
+      "items": 449,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 53,
+      "affix_templates": 51
+    }
+  },
+  {
+    "changed": true,
+    "prev_hash": "25e47bb2d86f",
+    "build_hash": "51b00e0e59d5",
+    "at": "2026-12-29T13:36:13",
+    "added_items": 0,
+    "added_bosses": 0,
+    "added_uniques": 0,
+    "added_skills": 0,
+    "maps_extracted": 70,
+    "symbols_extracted": 2164,
+    "added_symbols_count": 0,
+    "added_symbols_sample": [],
+    "removed_symbols_count": 0,
+    "stats": {
+      "vi_json_assets": 316,
+      "items": 449,
+      "bosses": 24,
+      "skills": 379,
+      "uniques": 90,
+      "maps": 53,
+      "affix_templates": 51
+    }
+  }
+]

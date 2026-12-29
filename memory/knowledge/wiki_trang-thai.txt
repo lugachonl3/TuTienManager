@@ -1,0 +1,521 @@
+Trạng thái và phản ứng — Bách khoa Bát Hoang Lục
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Nhập môn
+
+ 
+Nhiệm vụ
+
+ 
+Bản đồ
+
+ 
+Thí Kiếm Đài
+
+ 
+Xếp hạng
+
+ 
+
+ 
+
+ 
+Đăng nhập
+
+ 
+Đạo hữu 
+
+ 
+Đăng xuất
+
+ 
+Chơi ngay
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Cập nhật
+
+ 
+Hướng dẫn
+
+ 
+Bách khoa
+
+ 
+Xếp hạng
+
+ 
+Thí Kiếm Đài
+
+ 
+Tải app
+
+ 
+
+
+
+
+ 
+
+ 
+Trang chủ
+ › 
+Bách khoa
+ › Trạng thái và phản ứng
+
+ 
+Trạng thái và phản ứng
+
+ 
+Mỗi hệ ngũ hành để lại một trạng thái trên kẻ địch. Chất nhiều tầng, kích nổ, hoặc cho hai hệ gặp nhau để gây phản ứng: đó là cách đánh mạnh nhất trong Bát Hoang.
+
+ 
+
+
+
+
+ 
+
+ 
+
+
+ 
+
+ 
+Năm trạng thái
+
+ 
+Chiêu có hệ đặt tầng trạng thái của hệ đó lên yêu thú trúng đòn (cột "+N" trong bảng chiêu). Một yêu thú mang được nhiều loại cùng lúc, mỗi loại tối đa 
+5
+ tầng.
+
+ 
+
+ 
+Cuồng Phong (Quạt, hệ Phong)
+
+ 
+Quạt mang hệ Phong, không thuộc ngũ hành. Từ 06/11 hệ Phong có trạng thái riêng, 
+Cuồng Phong
+ (dòng cuối của bảng trên):
+
+ 
+
+ 
+Mỗi 
+lượt trúng
+ của chiêu Quạt còn hệ Phong (cả phần ẩn và nhịp của chiêu) gây 
+1 tầng
+ lên mỗi kẻ trúng. Các đòn của cùng một lần thi triển trúng cùng một kẻ trong vòng 
+0,3
+ giây tính là một lượt; hai nhát của Lạc Hoa Phong Nhận cách nhau 0,45 giây vẫn chỉ được 1 tầng, đợt sóng sau của chiêu nhiều đợt được thêm 1 tầng (ba lần cắt sau của Phong Nhãn Tụ Hồn thì không), mỗi lần đánh thường là một lượt mới.
+
+ 
+Tối đa 
+5
+ tầng, mỗi tầng 
+4
+ giây, tầng mới làm mới thời gian cả chồng. Mỗi tầng làm kẻ trúng chậm đi 
+4%
+ và chậm đánh 
+3%
+.
+
+ 
+Đủ 5 tầng: yêu thú bị 
+cuốn lên
+ 
+0,8
+ giây (không đi, không đánh), hạ xuống thì mất hết tầng. Mỗi con bị cuốn nhiều nhất một lần mỗi 
+8
+ giây; trong lúc chờ, tầng vẫn chồng và vẫn làm chậm, đủ 5 thì giữ 5.
+
+ 
+Boss không bị cuốn lên
+: đủ 5 tầng thì boss 
+lộ sơ hở
+, chịu thêm 
+10%
+ sát thương từ mọi người trong 
+4
+ giây, rồi mất hết tầng; cũng mỗi 8 giây một lần.
+
+ 
+PvP
+: tầng nằm trên người bị đánh, làm chậm đi và chậm đòn thường như trên (tỷ thí, đồ sát); cuốn lên tính như choáng theo luật khống chế PvP (một nửa thời gian, rồi miễn khống chế; áp chế cảnh giới làm ngắn thêm). Trong Tiên Khư và Công thành không có làm chậm, như Lạnh.
+
+ 
+Trong lúc bị cuốn lên (hoặc lộ sơ hở), 5 tầng vẫn còn: đồng đội đánh một đòn hệ khác vào lúc đó là kích được phản ứng Phong mạnh nhất.
+
+ 
+
+ 
+Phong Quyển (Quạt, hệ Phong)
+
+ 
+Bên cạnh Cuồng Phong, phản ứng 
+Phong Quyển
+ của Quạt lan trạng thái ngũ hành đã có trên yêu thú sang cả bầy:
+
+ 
+
+ 
+Đòn quạt trúng một yêu thú đang mang Thiêu, Tê, Lạnh hoặc Độc: lấy loại có nhiều tầng nhất, đặt +1 tầng loại đó lên 4 yêu thú gần nhất trong 130 px, và gây thêm 40% sát thương của đòn (tối đa 120% Công) lên con bị trúng và cả 4 con đó, theo hệ của trạng thái, tính kháng hệ ấy.
+
+ 
+Mỗi yêu thú kích hoặc chịu Phong Quyển nhiều nhất một lần mỗi 1,5 giây. Vỡ giáp và Cuồng Phong không bao giờ bị lan. Chiêu Quạt đã khắc Chuyển hệ thì mất cả Phong Quyển lẫn Cuồng Phong.
+
+ 
+Đòn quạt trúng con đang mang cả Cuồng Phong và trạng thái khác: Phong Quyển nổ trước (đòn quạt là hệ Phong nên không kích phản ứng Phong), rồi đòn đó mới cộng tầng Cuồng Phong.
+
+ 
+Phong Quyển cuốn được cả 
+ba trạng thái Ma
+ (Xuất Huyết, Nhiếp Hồn, Cổ Trùng).
+
+ 
+Tầng lan sang vẫn là tầng thật: gặp trạng thái khác trên con mới thì phản ứng như thường. Quạt hợp đứng cạnh đồng đội có hệ, hoặc tự mang 
+công pháp
+ có hệ để có trạng thái mà lan.
+
+ 
+
+ 
+Ngũ sắc (Bút, hệ Mặc)
+
+ 
+Hệ Mặc của 
+Bút
+ không thuộc ngũ hành và không có trạng thái riêng: mỗi chiêu Bút gây đúng trạng thái ghi trong bảng chiêu (Lạnh hoặc Tê; 
+Không Cốc U Lan
+ kéo dài Độc). Một mình Bút đặt được cả Lạnh lẫn Tê nên tự kích được Dẫn điện; Dẫn điện do chiêu Bút gây chỉ xóa một nửa tầng Tê (làm tròn xuống, ít nhất 1), Dẫn điện từ nguồn khác vẫn xóa hết. 
+Vĩnh Tự Bát Pháp
+ nổ hết tầng Lạnh, Tê, Độc trên mục tiêu.
+
+ 
+
+
+ 
+
+ 
+Nổ tầng
+
+ 
+Một số chiêu (bảng chiêu ghi 
+Nổ …
+) 
+tiêu hết
+ tầng trạng thái trên mục tiêu để cộng sát thương: mỗi tầng bị nổ cộng phần trăm ghi ở cột cuối bảng trên. Ví dụ Đao chất 5 tầng Thiêu rồi tung 
+Bạo viêm
+: đòn nổ được cộng 5 × 20% = +100%.
+
+ 
+
+ 
+Vỡ giáp
+ chỉ bị nổ bởi chiêu ghi Nổ Vỡ giáp (
+Huyết Diễm Bạo Quyền
+ của Quyền): từ 26/11 mỗi tầng nổ cộng 
+15%
+ như Tê, Lạnh, Độc (trước đó chiêu này ăn mất tầng mà không cộng gì). Chiêu nổ trạng thái khác không đụng tới Vỡ giáp, và mỗi tầng Vỡ giáp còn trên mục tiêu làm lần nổ đó mạnh thêm 
+10%
+. Quyền phá giáp trước, dòng khác nổ sau vẫn là phối hợp chuẩn; muốn nổ cả Vỡ giáp thì để Huyết Diễm Bạo Quyền ra sau cùng.
+
+ 
+Linh Văn 
+Nổ sâu
+ cộng thêm phần trăm cho mỗi tầng nổ; công pháp Huyền giai trở lên của từng hệ cũng tăng nổ hoặc kéo dài trạng thái hệ đó.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Phản ứng ngũ hành
+
+ 
+Khi một trạng thái mới đặt lên yêu thú đang mang một trạng thái 
+khác hệ phù hợp
+, hai bên phản ứng với nhau. Không phải cặp nào cũng phản ứng: các cặp còn lại chỉ tồn tại song song.
+
+ 
+
+ 
+Phản ứng Phong (Cuồng Phong + đòn ngũ hành)
+
+ 
+Đòn của một hệ ngũ hành (Hỏa, Kim, Thủy, Mộc, Thổ) trúng kẻ đang mang Cuồng Phong thì nổ phản ứng Phong của hệ đó và 
+xóa hết tầng Cuồng Phong
+. Đòn của bất kỳ ai cũng kích được: đồng đội, công pháp, phù, Dư Uy, cả chiêu Quạt đã Chuyển hệ. Đòn hệ Phong thì không (nó cộng tầng). Sát thương phản ứng = 
+60%
+ sát thương của đòn kích × số tầng / 5, tối đa 
+150%
+ Công người đánh, theo hệ của đòn (tính kháng hệ, hệ số PvP, áp chế cảnh giới và Khư Áp như mọi đòn). Mỗi kẻ kích tối đa một lần mỗi 
+1,5
+ giây (đang chờ thì tầng giữ nguyên); sát thương phản ứng không kích phản ứng khác.
+
+ 
+
+ 
+Gợi ý phối hợp
+
+ 
+
+ 
+Đao + Trượng
+ (Thiêu + Lạnh): Sốc nhiệt nổ quanh con bị trúng, càng nhiều tầng càng đau. Hợp đánh bầy.
+
+ 
+Kiếm + Trượng
+ (Tê + Lạnh): Dẫn điện phóng sét sang mọi con đang Lạnh trong tầm.
+
+ 
+Cung + Đao
+ (Độc + Thiêu): Khí độc cháy lan Thiêu ra cả đám.
+
+ 
+Trượng + Quyền
+ (Lạnh + Vỡ giáp): Đóng băng giữ chân con nguy hiểm.
+
+ 
+Kiếm + Cung
+ (Tê + Độc): Tê liệt làm chậm cả đi lẫn đánh.
+
+ 
+Quạt + bất kỳ hệ nào
+: Quạt gom quái lại rồi Phong Quyển lan trạng thái của đồng đội sang cả bầy, nên một phản ứng ở một con lan thành phản ứng ở nhiều con.
+
+ 
+Quạt chất Cuồng Phong, đồng đội kích
+: Quạt dồn đủ 5 tầng (yêu thú bị cuốn lên), Đao nổ Hỏa Long Quyển cả bầy, Kiếm Lôi Bạo, Trượng Băng Phong giữ chân, Cung Độc Vụ, Quyền Sa Bạo cho boss yếu đi.
+
+ 
+
+ 
+Đi một mình vẫn phối được hai hệ: dùng 
+công pháp
+ khác hệ với binh khí, hoặc khắc Linh Văn 
+Chuyển hệ
+ đổi hệ của một chiêu. Tổ đội nhiều dòng binh khí thì phản ứng tự nhiên xảy ra liên tục. Nhiệm vụ ngày 
+Thử lửa
+ yêu cầu gây phản ứng.
+
+ 
+
+
+ 
+
+ 
+Ba hệ Ma: Huyết, Âm, Cổ
+
+ 
+Ba dòng binh khí chỉ ma tu cầm: 
+Liêm
+ (Huyết), 
+Hồn Phiên
+ (Âm), 
+Châm
+ (Cổ). Mỗi hệ một trạng thái, tối đa 
+5
+ tầng, bị nổ +
+15%
+ mỗi tầng. Cách chơi từng phái: 
+hướng dẫn Ba phái Ma
+.
+
+ 
+
+ 
+Phản ứng Ma (trạng thái Ma + đòn ngũ hành)
+
+ 
+Mỗi trạng thái Ma gặp đúng hai hệ ngũ hành. Dễ nhớ như phản ứng Phong: 
+Hỏa nổ vòng, Kim nhảy sét, Thủy làm chậm, Mộc tỏa mây, Thổ làm yếu
+. Khác phản ứng Phong: 
+không xóa tầng
+.
+
+ 
+
+ 
+Ba cặp Ma
+
+ 
+Trạng thái Ma thứ hai đặt lên kẻ đang mang trạng thái Ma khác thì nổ, như cặp ngũ hành (chung thời gian hồi). Huyết + Âm hồi máu cả đội, Âm + Cổ giữ kẻ địch đứng im, Cổ + Huyết lan cả hai trạng thái ra bầy.
+
+ 
+
+ 
+Vòng khắc (chỉ PvP)
+
+ 
+
+ 
+
+
+ 
+
+ 
+Khống chế
+
+ 
+
+ 
+Đóng băng
+: không đi, không đánh. Đóng băng xong yêu thú miễn đóng băng một lúc (xem bảng phản ứng). Một số chiêu Thủy đóng băng thẳng mục tiêu, bỏ qua thời gian miễn.
+
+ 
+Choáng
+: không đi, không đánh trong vài giây (một số chiêu Thổ, công pháp).
+
+ 
+Trói
+ (Đằng mạn triền của Cung…): không đi được nhưng vẫn đánh nếu đứng sát.
+
+ 
+Đẩy lùi
+: Hải Triều Phá của Trượng hất yêu thú ra rồi kéo về sát mình; Bát Phương Thôi Phong của Quạt hất văng mọi yêu thú quanh mình (tường chặn lại, boss không văng); một số chiêu Thổ hất văng khi trúng.
+
+ 
+Hút, kéo vào
+: Phong Nhãn Tụ Hồn và Thu Phong Trận của Quạt, Lưu Thủy Liên Hoàn của Trượng kéo yêu thú vào một chỗ để chiêu vùng trúng cả đám.
+
+ 
+
+ 
+
+
+ 
+
+ 
+Trạng thái lên người mình
+
+ 
+Yêu thú có hệ (từ Thạch Xà Lĩnh trở đi) và boss cũng gây trạng thái lên đạo hữu: đòn cận chiến có tỷ lệ gây một tầng trạng thái hệ của nó, yêu thú đánh xa thì mỗi viên đạn trúng gây một tầng (xem cột Kiểu đánh ở trang 
+Yêu thú
+). Tinh anh 
+Hỏa Nộ
+ đốt người. Chiêu boss có thể gây trạng thái, choáng hoặc trói chân.
+
+ 
+
+ 
+Thiêu, Độc trên người: mất máu theo thời gian. Rút khỏi trận, uống đan.
+
+ 
+Lạnh: đi chậm lại, khó né vòng chiêu boss.
+
+ 
+Tê: nhận thêm sát thương. Vỡ giáp: mất Thủ.
+
+ 
+Độc của yêu thú Kim Đan (và Độc của người khác khi tỷ thí, PK) giảm 60% hút máu của người đang mang nó.
+
+ 
+Trạng thái Ma (PvP, từ ma tu): Xuất Huyết cho kẻ đánh mình hút máu, Nhiếp Hồn làm mình gây ít hơn 
+2%
+ mỗi tầng, Cổ Trùng cắn theo giây.
+
+ 
+
+ 
+Trí (tiềm năng) chỉ kéo dài trạng thái mình gây ra, không giảm trạng thái lên người.
+
+ 
+
+
+ 
+
+ 
+Sát thương tính thế nào
+
+ 
+Một đòn của người lên yêu thú:
+
+ 
+
+ 
+Công × hệ số của chiêu × ngẫu nhiên 90–110%.
+
+ 
+Nhân (1 + phần nổ tầng × (1 + 10% × số tầng Vỡ giáp)).
+
+ 
+Chí mạng (theo % Chí mạng): ×
+1,5
+, cộng thêm Sát thương chí mạng từ Linh tính trang bị.
+
+ 
+Trừ một nửa Thủ của yêu thú (sau khi Vỡ giáp và xuyên giáp giảm Thủ).
+
+ 
+Nhân (1 + 4% × số tầng Tê). Ít nhất 1 sát thương.
+
+ 
+
+ 
+Các phần trăm từ bộ đồ, Ấn, Linh Văn, buff và cấp chiêu nhân thêm vào đó. Vì Thủ trừ thẳng nên yêu thú cao cảnh giới hơn vẫn bị trầy, nhưng sinh lực và Công của chúng gấp đôi mỗi cảnh giới nên vượt cấp đánh rất khổ.
+
+ 
+
+
+ 
+
+
+
+
+ 
+bathoangluc.online · Bách khoa
+
+ 
+
+ 
+Trang chủ
+
+ 
+Bách khoa
+
+ 
+Tài khoản
+
+ 
+Chơi ngay
+
+ 
+Bảo mật
+
+ 
+Điều khoản
